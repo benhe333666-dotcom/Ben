@@ -1,25 +1,30 @@
 {
-  "generatedAt": "2026-11-30T21:07:57.534Z",
+  "generatedAt": "2026-11-30T21:37:54.769Z",
   "cadenceMinutes": 30,
-  "nextUpdateHint": "2026-11-30T21:30:00.000Z",
+  "nextUpdateHint": "2026-11-30T22:00:00.000Z",
   "stats": {
     "total": 140,
     "sourceCount": 26,
     "sourcesSucceeded": 24,
     "sourcesFailed": 2,
     "windowHours": 168,
-    "latestPublishedAt": "2026-11-30T20:32:52.000Z"
+    "latestPublishedAt": "2026-11-30T21:17:40.000Z"
   },
   "topics": [
     {
       "name": "产品应用",
-      "count": 65,
+      "count": 66,
       "heat": 78
     },
     {
       "name": "模型发布",
-      "count": 45,
+      "count": 46,
       "heat": 82
+    },
+    {
+      "name": "监管安全",
+      "count": 25,
+      "heat": 89
     },
     {
       "name": "算力芯片",
@@ -27,13 +32,8 @@
       "heat": 85
     },
     {
-      "name": "监管安全",
-      "count": 24,
-      "heat": 89
-    },
-    {
       "name": "人工智能动态",
-      "count": 21,
+      "count": 20,
       "heat": 75
     },
     {
@@ -43,8 +43,8 @@
     },
     {
       "name": "投融资",
-      "count": 13,
-      "heat": 86
+      "count": 12,
+      "heat": 85
     },
     {
       "name": "端侧智能",
@@ -53,8 +53,8 @@
     },
     {
       "name": "开源生态",
-      "count": 10,
-      "heat": 76
+      "count": 11,
+      "heat": 78
     },
     {
       "name": "多模态",
@@ -80,7 +80,7 @@
       "fallback": false,
       "fallbackReason": "",
       "itemCount": 12,
-      "displayedCount": 7,
+      "displayedCount": 6,
       "latestFetchedAt": "2026-11-30T08:00:00.000Z",
       "latestDisplayedAt": "2026-11-30T08:00:00.000Z"
     },
@@ -143,10 +143,10 @@
       "liveOk": true,
       "fallback": false,
       "fallbackReason": "",
-      "itemCount": 7,
-      "displayedCount": 3,
-      "latestFetchedAt": "2026-11-30T19:59:59.000Z",
-      "latestDisplayedAt": "2026-11-30T19:59:59.000Z"
+      "itemCount": 8,
+      "displayedCount": 4,
+      "latestFetchedAt": "2026-11-30T21:12:27.000Z",
+      "latestDisplayedAt": "2026-11-30T21:12:27.000Z"
     },
     {
       "id": "nvidia-blog",
@@ -209,8 +209,8 @@
       "fallbackReason": "",
       "itemCount": 10,
       "displayedCount": 9,
-      "latestFetchedAt": "2026-11-30T20:09:28.000Z",
-      "latestDisplayedAt": "2026-11-30T20:09:28.000Z"
+      "latestFetchedAt": "2026-11-30T21:17:40.000Z",
+      "latestDisplayedAt": "2026-11-30T21:17:40.000Z"
     },
     {
       "id": "ars-technica-ai",
@@ -491,6 +491,40 @@
   ],
   "items": [
     {
+      "id": "techcrunch-ai-开放人工智能公司人工智能安全公司呼吁向人工智能",
+      "title": "开放人工智能公司人工智能安全公司呼吁向人工智能",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "source": "科技创投媒体人工智能",
+      "sourceId": "techcrunch-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-11-30T21:17:40.000Z",
+      "summary": "人工智能安全公司向人工智能，开放人工智能公司和呼吁面向限制在政府。",
+      "topics": [
+        "监管安全"
+      ],
+      "heat": 99,
+      "image": ""
+    },
+    {
+      "id": "github-changelog-克劳德模型旗舰模型-4-8-在-30-2026",
+      "title": "克劳德模型旗舰模型 4.8 在 30，2026",
+      "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
+      "source": "代码托管平台更新日志",
+      "sourceId": "github-changelog",
+      "sourceType": "official",
+      "language": "zh",
+      "publishedAt": "2026-11-30T21:12:27.000Z",
+      "summary": "作为，30，2026，我们克劳德模型旗舰模型 4.8 代码托管平台智能编程助手智能副驾，和智能体模式，和代码。… 克劳德模型旗舰模型 4.8 在 30，2026 首个在代码托管平台。",
+      "topics": [
+        "模型发布",
+        "产品应用",
+        "开源生态"
+      ],
+      "heat": 99,
+      "image": ""
+    },
+    {
       "id": "the-verge-ai-数据借助帮助来自人工智能",
       "title": "数据借助帮助来自人工智能",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
@@ -503,7 +537,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 90,
+      "heat": 89,
       "image": ""
     },
     {
@@ -519,24 +553,8 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 90,
+      "heat": 89,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/AWS-logo-1024x648.jpg"
-    },
-    {
-      "id": "techcrunch-ai-开放人工智能公司模型神秘-面向未来",
-      "title": "开放人工智能公司模型神秘。面向未来。",
-      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-      "source": "科技创投媒体人工智能",
-      "sourceId": "techcrunch-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-11-30T20:09:28.000Z",
-      "summary": "开放人工智能公司模型 1808。",
-      "topics": [
-        "模型发布"
-      ],
-      "heat": 98,
-      "image": ""
     },
     {
       "id": "the-decoder-人工智能解码媒体发布人工智能相关动态",
@@ -551,25 +569,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 89,
-      "image": ""
-    },
-    {
-      "id": "github-changelog-和在代码托管平台智能编程助手面向",
-      "title": "和在代码托管平台智能编程助手面向",
-      "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
-      "source": "代码托管平台更新日志",
-      "sourceId": "github-changelog",
-      "sourceType": "official",
-      "language": "zh",
-      "publishedAt": "2026-11-30T19:59:59.000Z",
-      "summary": "更新带来，模型，和扩展评测向代码托管平台智能编程助手面向。信息技术向和。新… 和在代码托管平台智能编程助手面向首个在代码托管平台。",
-      "topics": [
-        "模型发布",
-        "产品应用",
-        "开源生态"
-      ],
-      "heat": 99,
+      "heat": 88,
       "image": ""
     },
     {
@@ -585,7 +585,7 @@
       "topics": [
         "研究论文"
       ],
-      "heat": 92,
+      "heat": 91,
       "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/GenFocal0-Hero_cropped.jpg"
     },
     {
@@ -601,7 +601,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 88,
+      "heat": 87,
       "image": ""
     },
     {
@@ -634,7 +634,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 86,
+      "heat": 85,
       "image": ""
     },
     {
@@ -702,7 +702,7 @@
         "投融资",
         "端侧智能"
       ],
-      "heat": 93,
+      "heat": 92,
       "image": ""
     },
     {
@@ -753,7 +753,7 @@
       "topics": [
         "投融资"
       ],
-      "heat": 81,
+      "heat": 80,
       "image": "https://media.wired.com/photos/6b05d02b06fb65b683c9ce3c/master/pass/Trump-Media-Business-2305544656.jpg"
     },
     {
@@ -819,7 +819,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 78,
+      "heat": 77,
       "image": ""
     },
     {
@@ -859,6 +859,40 @@
       "image": ""
     },
     {
+      "id": "techcrunch-ai-开放人工智能公司模型神秘-面向未来",
+      "title": "开放人工智能公司模型神秘。面向未来。",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "source": "科技创投媒体人工智能",
+      "sourceId": "techcrunch-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-11-30T20:09:28.000Z",
+      "summary": "开放人工智能公司模型 1808。",
+      "topics": [
+        "模型发布"
+      ],
+      "heat": 98,
+      "image": ""
+    },
+    {
+      "id": "github-changelog-和在代码托管平台智能编程助手面向",
+      "title": "和在代码托管平台智能编程助手面向",
+      "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+      "source": "代码托管平台更新日志",
+      "sourceId": "github-changelog",
+      "sourceType": "official",
+      "language": "zh",
+      "publishedAt": "2026-11-30T19:59:59.000Z",
+      "summary": "更新带来，模型，和扩展评测向代码托管平台智能编程助手面向。信息技术向和。新… 和在代码托管平台智能编程助手面向首个在代码托管平台。",
+      "topics": [
+        "模型发布",
+        "产品应用",
+        "开源生态"
+      ],
+      "heat": 99,
+      "image": ""
+    },
+    {
       "id": "the-decoder-开放人工智能公司控制来自",
       "title": "开放人工智能公司控制来自",
       "url": "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/",
@@ -890,39 +924,6 @@
         "产品应用"
       ],
       "heat": 99,
-      "image": ""
-    },
-    {
-      "id": "github-changelog-代码托管平台更新日志发布人工智能相关动态",
-      "title": "代码托管平台更新日志发布人工智能相关动态。",
-      "url": "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
-      "source": "代码托管平台更新日志",
-      "sourceId": "github-changelog",
-      "sourceType": "official",
-      "language": "zh",
-      "publishedAt": "2026-11-30T17:36:51.000Z",
-      "summary": "向，进入单个和发布相关型号。… 发布面向首个在代码托管平台。",
-      "topics": [
-        "产品应用",
-        "开源生态"
-      ],
-      "heat": 93,
-      "image": ""
-    },
-    {
-      "id": "techcrunch-ai-新人工智能-向科学",
-      "title": "新人工智能，向科学",
-      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-      "source": "科技创投媒体人工智能",
-      "sourceId": "techcrunch-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-11-30T17:00:00.000Z",
-      "summary": "谷歌和使用人工智能向，面向自动化向来自向科学。",
-      "topics": [
-        "人工智能动态"
-      ],
-      "heat": 96,
       "image": ""
     },
     {
@@ -1038,7 +1039,7 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 99,
+      "heat": 98,
       "image": ""
     },
     {
@@ -1054,7 +1055,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 80,
+      "heat": 79,
       "image": ""
     },
     {
@@ -1086,7 +1087,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 83,
+      "heat": 82,
       "image": ""
     },
     {
@@ -1136,7 +1137,7 @@
         "模型发布",
         "产品应用"
       ],
-      "heat": 79,
+      "heat": 78,
       "image": ""
     },
     {
@@ -1242,20 +1243,36 @@
       "image": ""
     },
     {
-      "id": "techcrunch-ai-谷歌在人工智能训练政策",
-      "title": "谷歌在人工智能训练政策",
-      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "id": "github-changelog-代码托管平台更新日志发布人工智能相关动态",
+      "title": "代码托管平台更新日志发布人工智能相关动态。",
+      "url": "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
+      "source": "代码托管平台更新日志",
+      "sourceId": "github-changelog",
+      "sourceType": "official",
+      "language": "zh",
+      "publishedAt": "2026-11-30T17:36:51.000Z",
+      "summary": "向，进入单个和发布相关型号。… 发布面向首个在代码托管平台。",
+      "topics": [
+        "产品应用",
+        "开源生态"
+      ],
+      "heat": 93,
+      "image": ""
+    },
+    {
+      "id": "techcrunch-ai-新人工智能-向科学",
+      "title": "新人工智能，向科学",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-11-30T16:44:41.000Z",
-      "summary": "来自和进入谷歌人工智能训练。",
+      "publishedAt": "2026-11-30T17:00:00.000Z",
+      "summary": "谷歌和使用人工智能向，面向自动化向来自向科学。",
       "topics": [
-        "监管安全",
-        "投融资"
+        "人工智能动态"
       ],
-      "heat": 99,
+      "heat": 95,
       "image": ""
     },
     {
@@ -1373,7 +1390,7 @@
       "topics": [
         "投融资"
       ],
-      "heat": 75,
+      "heat": 74,
       "image": ""
     },
     {
@@ -1405,7 +1422,7 @@
       "topics": [
         "算力芯片"
       ],
-      "heat": 79,
+      "heat": 78,
       "image": ""
     },
     {
@@ -1492,23 +1509,6 @@
       "image": "https://media.wired.com/photos/6b073e1d34813a006d725bef/master/pass/QANT-CEO-QandA-Business.jpg"
     },
     {
-      "id": "github-changelog-智能副驾代码评测向组织",
-      "title": "智能副驾代码评测向组织",
-      "url": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
-      "source": "代码托管平台更新日志",
-      "sourceId": "github-changelog",
-      "sourceType": "official",
-      "language": "zh",
-      "publishedAt": "2026-11-25T22:18:03.000Z",
-      "summary": "向法案智能副驾代码评测面向借助智能副驾许可，向组织 30，2026。向持续… 智能副驾代码评测向组织首个在代码托管平台。",
-      "topics": [
-        "产品应用",
-        "开源生态"
-      ],
-      "heat": 56,
-      "image": ""
-    },
-    {
       "id": "github-blog-代码托管平台官方博客发布人工智能相关动态",
       "title": "代码托管平台官方博客发布人工智能相关动态。",
       "url": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
@@ -1558,19 +1558,20 @@
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Gemini_1.max-600x600.format-webp.webp"
     },
     {
-      "id": "techcrunch-ai-英伟达芯片控制借助新和",
-      "title": "英伟达芯片控制借助新和",
-      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "id": "techcrunch-ai-谷歌在人工智能训练政策",
+      "title": "谷歌在人工智能训练政策",
+      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-11-30T16:15:45.000Z",
-      "summary": "我们向借助和向和，公司。",
+      "publishedAt": "2026-11-30T16:44:41.000Z",
+      "summary": "来自和进入谷歌人工智能训练。",
       "topics": [
-        "算力芯片"
+        "监管安全",
+        "投融资"
       ],
-      "heat": 95,
+      "heat": 99,
       "image": ""
     },
     {
@@ -1638,7 +1639,7 @@
         "算力芯片",
         "投融资"
       ],
-      "heat": 86,
+      "heat": 85,
       "image": ""
     },
     {
@@ -1654,7 +1655,7 @@
       "topics": [
         "端侧智能"
       ],
-      "heat": 83,
+      "heat": 82,
       "image": ""
     },
     {
@@ -1670,7 +1671,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 81,
+      "heat": 80,
       "image": ""
     },
     {
@@ -1704,7 +1705,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 75,
+      "heat": 74,
       "image": ""
     },
     {
@@ -1721,7 +1722,7 @@
         "研究论文",
         "端侧智能"
       ],
-      "heat": 88,
+      "heat": 87,
       "image": ""
     },
     {
@@ -1811,6 +1812,23 @@
       "image": "https://media.wired.com/photos/6b07201067745997b8ffd8ed/master/pass/Meta-Refused-to-Share-Muse-for-Testing-Business-2300550254.jpg"
     },
     {
+      "id": "github-changelog-智能副驾代码评测向组织",
+      "title": "智能副驾代码评测向组织",
+      "url": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
+      "source": "代码托管平台更新日志",
+      "sourceId": "github-changelog",
+      "sourceType": "official",
+      "language": "zh",
+      "publishedAt": "2026-11-25T22:18:03.000Z",
+      "summary": "向法案智能副驾代码评测面向借助智能副驾许可，向组织 30，2026。向持续… 智能副驾代码评测向组织首个在代码托管平台。",
+      "topics": [
+        "产品应用",
+        "开源生态"
+      ],
+      "heat": 56,
+      "image": ""
+    },
+    {
       "id": "ars-technica-ai-技术深度媒体人工智能发布人工智能相关动态",
       "title": "技术深度媒体人工智能发布人工智能相关动态。",
       "url": "https://arstechnica.com/ai/2026/11/whats-going-on-with-the-riemann-hypothesis/",
@@ -1843,20 +1861,19 @@
       "image": ""
     },
     {
-      "id": "techcrunch-ai-人工智能安全公司人工智能模型作为呼吁面向向",
-      "title": "人工智能安全公司人工智能模型作为呼吁面向向",
-      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "id": "techcrunch-ai-英伟达芯片控制借助新和",
+      "title": "英伟达芯片控制借助新和",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-11-30T15:59:45.000Z",
-      "summary": "人工智能安全公司模型，公司和法案。",
+      "publishedAt": "2026-11-30T16:15:45.000Z",
+      "summary": "我们向借助和向和，公司。",
       "topics": [
-        "模型发布",
-        "监管安全"
+        "算力芯片"
       ],
-      "heat": 99,
+      "heat": 94,
       "image": ""
     },
     {
@@ -1889,7 +1906,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 82,
+      "heat": 81,
       "image": ""
     },
     {
@@ -1906,7 +1923,7 @@
         "产品应用",
         "投融资"
       ],
-      "heat": 89,
+      "heat": 88,
       "image": ""
     },
     {
@@ -1922,7 +1939,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 81,
+      "heat": 80,
       "image": ""
     },
     {
@@ -1940,7 +1957,7 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 97,
+      "heat": 96,
       "image": ""
     },
     {
@@ -1972,7 +1989,7 @@
       "topics": [
         "模型发布"
       ],
-      "heat": 86,
+      "heat": 85,
       "image": ""
     },
     {
@@ -2109,19 +2126,20 @@
       "image": ""
     },
     {
-      "id": "techcrunch-ai-英伟达据报道在交付向",
-      "title": "英伟达据报道在交付向",
-      "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+      "id": "techcrunch-ai-人工智能安全公司人工智能模型作为呼吁面向向",
+      "title": "人工智能安全公司人工智能模型作为呼吁面向向",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-11-30T15:45:19.000Z",
-      "summary": "英伟达人工智能据报道在交付向客户。",
+      "publishedAt": "2026-11-30T15:59:45.000Z",
+      "summary": "人工智能安全公司模型，公司和法案。",
       "topics": [
-        "算力芯片"
+        "模型发布",
+        "监管安全"
       ],
-      "heat": 94,
+      "heat": 99,
       "image": ""
     },
     {
@@ -2138,7 +2156,7 @@
         "算力芯片",
         "监管安全"
       ],
-      "heat": 95,
+      "heat": 94,
       "image": ""
     },
     {
@@ -2154,7 +2172,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 84,
+      "heat": 83,
       "image": ""
     },
     {
@@ -2170,7 +2188,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 92,
+      "heat": 91,
       "image": ""
     },
     {
@@ -2188,7 +2206,7 @@
         "研究论文",
         "机器人"
       ],
-      "heat": 91,
+      "heat": 90,
       "image": ""
     },
     {
@@ -2204,7 +2222,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 79,
+      "heat": 78,
       "image": ""
     },
     {
@@ -2236,7 +2254,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 76,
+      "heat": 75,
       "image": ""
     },
     {
@@ -2344,21 +2362,19 @@
       "image": ""
     },
     {
-      "id": "techcrunch-ai-苹果借助新闻向人工智能",
-      "title": "苹果借助新闻向人工智能",
-      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "id": "techcrunch-ai-英伟达据报道在交付向",
+      "title": "英伟达据报道在交付向",
+      "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-11-30T15:05:53.000Z",
-      "summary": "作为人工智能公司使用新闻，苹果借助重要和本地。",
+      "publishedAt": "2026-11-30T15:45:19.000Z",
+      "summary": "英伟达人工智能据报道在交付向客户。",
       "topics": [
-        "产品应用",
-        "监管安全",
-        "端侧智能"
+        "算力芯片"
       ],
-      "heat": 96,
+      "heat": 94,
       "image": ""
     },
     {
@@ -2376,7 +2392,7 @@
         "投融资",
         "端侧智能"
       ],
-      "heat": 92,
+      "heat": 91,
       "image": ""
     },
     {
@@ -2411,7 +2427,7 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 99,
+      "heat": 98,
       "image": ""
     },
     {
@@ -2429,7 +2445,7 @@
         "算力芯片",
         "监管安全"
       ],
-      "heat": 89,
+      "heat": 88,
       "image": ""
     },
     {
@@ -2551,36 +2567,21 @@
       "image": "https://media.wired.com/photos/6b05ac8615bd092ec9b638cd/master/pass/GettyImages-2279157190.jpg"
     },
     {
-      "id": "openai-news-开放人工智能公司和思科",
-      "title": "开放人工智能公司和思科",
-      "url": "https://openai.com/index/introducing-shirudo",
-      "source": "开放人工智能公司",
-      "sourceId": "openai-news",
-      "sourceType": "official",
-      "language": "zh",
-      "publishedAt": "2026-11-23T21:20:00.000Z",
-      "summary": "开放人工智能公司和思科，打开，来源面向。信息技术帮助团队保护。",
-      "topics": [
-        "人工智能动态"
-      ],
-      "heat": 63,
-      "image": ""
-    },
-    {
-      "id": "techcrunch-ai-创业公司使用人工智能向构建和来自",
-      "title": "创业公司使用人工智能向构建和来自",
-      "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+      "id": "techcrunch-ai-苹果借助新闻向人工智能",
+      "title": "苹果借助新闻向人工智能",
+      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-11-30T14:23:06.000Z",
-      "summary": "使用人工智能和图像向。",
+      "publishedAt": "2026-11-30T15:05:53.000Z",
+      "summary": "作为人工智能公司使用新闻，苹果借助重要和本地。",
       "topics": [
-        "投融资",
-        "多模态"
+        "产品应用",
+        "监管安全",
+        "端侧智能"
       ],
-      "heat": 90,
+      "heat": 95,
       "image": ""
     },
     {
@@ -2598,7 +2599,7 @@
         "算力芯片",
         "机器人"
       ],
-      "heat": 92,
+      "heat": 91,
       "image": ""
     },
     {
@@ -2615,7 +2616,7 @@
         "监管安全",
         "机器人"
       ],
-      "heat": 86,
+      "heat": 85,
       "image": ""
     },
     {
@@ -2633,7 +2634,7 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 96,
+      "heat": 95,
       "image": ""
     },
     {
@@ -2755,19 +2756,20 @@
       "image": "https://media.wired.com/photos/6b04bcaa13580ca4e2bfb763/master/pass/Business_Anthropic%20Created%20a%20Honeypot%20to%20Lure%20AI%20Agents%20Into%20Misbehaving_v1.jpg"
     },
     {
-      "id": "techcrunch-ai-中央处理器创业公司-2-2-十亿",
-      "title": "中央处理器创业公司 $2.2 十亿",
-      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+      "id": "techcrunch-ai-创业公司使用人工智能向构建和来自",
+      "title": "创业公司使用人工智能向构建和来自",
+      "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-11-30T14:11:43.000Z",
-      "summary": "月，创业公司 $200 百万序列由。",
+      "publishedAt": "2026-11-30T14:23:06.000Z",
+      "summary": "使用人工智能和图像向。",
       "topics": [
-        "投融资"
+        "投融资",
+        "多模态"
       ],
-      "heat": 85,
+      "heat": 90,
       "image": ""
     },
     {
@@ -2800,7 +2802,7 @@
       "topics": [
         "投融资"
       ],
-      "heat": 81,
+      "heat": 80,
       "image": ""
     },
     {
