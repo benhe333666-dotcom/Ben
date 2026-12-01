@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-01T15:09:58.749Z",
+  "generatedAt": "2026-12-01T15:40:05.255Z",
   "cadenceMinutes": 30,
-  "nextUpdateHint": "2026-12-01T15:30:00.000Z",
+  "nextUpdateHint": "2026-12-01T16:00:00.000Z",
   "stats": {
     "total": 140,
     "sourceCount": 26,
     "sourcesSucceeded": 24,
     "sourcesFailed": 2,
     "windowHours": 168,
-    "latestPublishedAt": "2026-12-01T14:56:22.000Z"
+    "latestPublishedAt": "2026-12-01T15:21:28.000Z"
   },
   "topics": [
     {
@@ -18,18 +18,18 @@
     },
     {
       "name": "模型发布",
-      "count": 48,
-      "heat": 87
+      "count": 47,
+      "heat": 86
     },
     {
       "name": "监管安全",
-      "count": 30,
+      "count": 32,
       "heat": 91
     },
     {
       "name": "算力芯片",
       "count": 30,
-      "heat": 89
+      "heat": 90
     },
     {
       "name": "研究论文",
@@ -48,8 +48,8 @@
     },
     {
       "name": "人工智能动态",
-      "count": 14,
-      "heat": 70
+      "count": 13,
+      "heat": 72
     },
     {
       "name": "多模态",
@@ -58,7 +58,7 @@
     },
     {
       "name": "机器人",
-      "count": 8,
+      "count": 9,
       "heat": 90
     },
     {
@@ -209,8 +209,8 @@
       "fallbackReason": "",
       "itemCount": 10,
       "displayedCount": 8,
-      "latestFetchedAt": "2026-12-01T14:00:00.000Z",
-      "latestDisplayedAt": "2026-12-01T14:00:00.000Z"
+      "latestFetchedAt": "2026-12-01T15:10:22.000Z",
+      "latestDisplayedAt": "2026-12-01T15:10:22.000Z"
     },
     {
       "id": "ars-technica-ai",
@@ -241,8 +241,8 @@
       "fallbackReason": "",
       "itemCount": 10,
       "displayedCount": 8,
-      "latestFetchedAt": "2026-12-01T14:55:32.000Z",
-      "latestDisplayedAt": "2026-12-01T14:55:32.000Z"
+      "latestFetchedAt": "2026-12-01T15:21:28.000Z",
+      "latestDisplayedAt": "2026-12-01T15:21:28.000Z"
     },
     {
       "id": "mit-tech-review-ai",
@@ -257,8 +257,8 @@
       "fallbackReason": "",
       "itemCount": 10,
       "displayedCount": 8,
-      "latestFetchedAt": "2026-12-01T13:00:00.000Z",
-      "latestDisplayedAt": "2026-12-01T13:00:00.000Z"
+      "latestFetchedAt": "2026-12-01T15:00:00.000Z",
+      "latestDisplayedAt": "2026-12-01T15:00:00.000Z"
     },
     {
       "id": "the-decoder",
@@ -352,9 +352,9 @@
       "fallback": false,
       "fallbackReason": "",
       "itemCount": 8,
-      "displayedCount": 1,
+      "displayedCount": 2,
       "latestFetchedAt": "2026-12-01T04:29:16.000Z",
-      "latestDisplayedAt": "2026-12-01T00:17:22.000Z"
+      "latestDisplayedAt": "2026-12-01T04:28:21.000Z"
     },
     {
       "id": "arxiv-cs-ai",
@@ -432,7 +432,7 @@
       "fallback": false,
       "fallbackReason": "",
       "itemCount": 15,
-      "displayedCount": 9,
+      "displayedCount": 8,
       "latestFetchedAt": "2026-12-01T14:45:08.000Z",
       "latestDisplayedAt": "2026-12-01T14:45:08.000Z"
     },
@@ -487,9 +487,60 @@
   ],
   "failures": [
     "hacker-news-ai: HTTP 419",
-    "reddit-artificial: HTTP 429"
+    "reddit-artificial: HTTP 404"
   ],
   "items": [
+    {
+      "id": "the-verge-ai-前沿科技媒体人工智能发布人工智能相关动态",
+      "title": "前沿科技媒体人工智能发布人工智能相关动态。",
+      "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+      "source": "前沿科技媒体人工智能",
+      "sourceId": "the-verge-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-01T15:21:28.000Z",
+      "summary": "英伟达首席执行官没有中国借助。分享作为部件在在，立法者问题安全由借助 …",
+      "topics": [
+        "算力芯片",
+        "监管安全"
+      ],
+      "heat": 99,
+      "image": ""
+    },
+    {
+      "id": "techcrunch-ai-芯片-安全",
+      "title": "芯片，安全",
+      "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+      "source": "科技创投媒体人工智能",
+      "sourceId": "techcrunch-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-01T15:10:22.000Z",
+      "summary": "英伟达首席执行官人工智能芯片向在，控制和借助中国智能安全。",
+      "topics": [
+        "算力芯片",
+        "监管安全"
+      ],
+      "heat": 99,
+      "image": ""
+    },
+    {
+      "id": "mit-tech-review-ai-麻省理工科技评论人工智能发布人工智能相关动态",
+      "title": "麻省理工科技评论人工智能发布人工智能相关动态。",
+      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "source": "麻省理工科技评论人工智能",
+      "sourceId": "mit-tech-review-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-01T15:00:00.000Z",
+      "summary": "面向，规则，和可预测，面向，和。和在。人工智能，高级机器人，和，面向，连续，和。…",
+      "topics": [
+        "产品应用",
+        "机器人"
+      ],
+      "heat": 94,
+      "image": ""
+    },
     {
       "id": "ithome-英伟达首席执行官黄仁勋-公司遵守美国出口管制-承诺未向中国转运芯片",
       "title": "英伟达首席执行官黄仁勋：公司遵守美国出口管制，承诺未向中国转运芯片",
@@ -509,22 +560,6 @@
       "image": ""
     },
     {
-      "id": "the-verge-ai-英伟达人工智能面向推出",
-      "title": "英伟达人工智能面向推出",
-      "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
-      "source": "前沿科技媒体人工智能",
-      "sourceId": "the-verge-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-01T14:55:32.000Z",
-      "summary": "英伟达信息技术借助向新人工智能 72 英伟达图形处理器和 36 中央处理器在。信息技术向在进入，构建面向，…",
-      "topics": [
-        "算力芯片"
-      ],
-      "heat": 98,
-      "image": ""
-    },
-    {
       "id": "thirty-six-kr-科氪-科技-领-听自由-华为举办2026音频创新技术沟通会",
       "title": "科氪，科技“领”听自由，华为举办2026音频创新技术沟通会",
       "url": "https://36kr.com/p/4093776689545991?f=rss",
@@ -539,25 +574,7 @@
         "算力芯片",
         "监管安全"
       ],
-      "heat": 98,
-      "image": ""
-    },
-    {
-      "id": "techcrunch-ai-8-9-百万向使用和人工智能向",
-      "title": "$8.9 百万向使用和人工智能向",
-      "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
-      "source": "科技创投媒体人工智能",
-      "sourceId": "techcrunch-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-01T14:00:00.000Z",
-      "summary": "创业公司和应用用户借助在，进入向，借助使用由医疗。",
-      "topics": [
-        "产品应用",
-        "投融资",
-        "端侧智能"
-      ],
-      "heat": 99,
+      "heat": 97,
       "image": ""
     },
     {
@@ -576,22 +593,6 @@
         "投融资"
       ],
       "heat": 99,
-      "image": ""
-    },
-    {
-      "id": "mit-tech-review-ai-企业借助人工智能和",
-      "title": "企业借助人工智能和",
-      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-      "source": "麻省理工科技评论人工智能",
-      "sourceId": "mit-tech-review-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-01T13:00:00.000Z",
-      "summary": "人工智能智能体向客户。信息技术，客户，和，工具和，解释，智能体使用，信息技术 …",
-      "topics": [
-        "产品应用"
-      ],
-      "heat": 88,
       "image": ""
     },
     {
@@ -640,7 +641,7 @@
       "topics": [
         "模型发布"
       ],
-      "heat": 95,
+      "heat": 94,
       "image": ""
     },
     {
@@ -696,19 +697,19 @@
       "image": ""
     },
     {
-      "id": "product-hunt-ai-人工智能产品发现发布人工智能相关动态",
-      "title": "人工智能产品发现发布人工智能相关动态。",
-      "url": "https://www.producthunt.com/products/vinote",
+      "id": "product-hunt-ai-应用由上下文",
+      "title": "应用由上下文。",
+      "url": "https://www.producthunt.com/products/context-dev",
       "source": "人工智能产品发现",
       "sourceId": "product-hunt-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-01T00:17:22.000Z",
-      "summary": "面向谷歌，和团队讨论",
+      "publishedAt": "2026-12-01T04:28:21.000Z",
+      "summary": "用户带来数据向应用讨论",
       "topics": [
-        "人工智能动态"
+        "产品应用"
       ],
-      "heat": 81,
+      "heat": 76,
       "image": ""
     },
     {
@@ -740,7 +741,7 @@
       "topics": [
         "开源生态"
       ],
-      "heat": 77,
+      "heat": 76,
       "image": ""
     },
     {
@@ -792,7 +793,7 @@
         "监管安全",
         "研究论文"
       ],
-      "heat": 84,
+      "heat": 83,
       "image": ""
     },
     {
@@ -827,7 +828,7 @@
         "产品应用",
         "开源生态"
       ],
-      "heat": 79,
+      "heat": 78,
       "image": ""
     },
     {
@@ -876,7 +877,23 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 77,
+      "heat": 76,
+      "image": ""
+    },
+    {
+      "id": "the-verge-ai-英伟达人工智能面向推出",
+      "title": "英伟达人工智能面向推出",
+      "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+      "source": "前沿科技媒体人工智能",
+      "sourceId": "the-verge-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-01T14:55:32.000Z",
+      "summary": "英伟达信息技术借助向新人工智能 72 英伟达图形处理器和 36 中央处理器在。信息技术向在进入，构建面向，…",
+      "topics": [
+        "算力芯片"
+      ],
+      "heat": 98,
       "image": ""
     },
     {
@@ -892,7 +909,41 @@
       "topics": [
         "机器人"
       ],
-      "heat": 87,
+      "heat": 86,
+      "image": ""
+    },
+    {
+      "id": "techcrunch-ai-8-9-百万向使用和人工智能向",
+      "title": "$8.9 百万向使用和人工智能向",
+      "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+      "source": "科技创投媒体人工智能",
+      "sourceId": "techcrunch-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-01T14:00:00.000Z",
+      "summary": "创业公司和应用用户借助在，进入向，借助使用由医疗。",
+      "topics": [
+        "产品应用",
+        "投融资",
+        "端侧智能"
+      ],
+      "heat": 99,
+      "image": ""
+    },
+    {
+      "id": "mit-tech-review-ai-企业借助人工智能和",
+      "title": "企业借助人工智能和",
+      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+      "source": "麻省理工科技评论人工智能",
+      "sourceId": "mit-tech-review-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-01T13:00:00.000Z",
+      "summary": "人工智能智能体向客户。信息技术，客户，和，工具和，解释，智能体使用，信息技术 …",
+      "topics": [
+        "产品应用"
+      ],
+      "heat": 88,
       "image": ""
     },
     {
@@ -929,22 +980,6 @@
       "image": ""
     },
     {
-      "id": "mit-tech-review-ai-面向企业借助人工智能",
-      "title": "面向企业借助人工智能",
-      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-      "source": "麻省理工科技评论人工智能",
-      "sourceId": "mit-tech-review-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-01T12:00:00.000Z",
-      "summary": "企业。作为公司向人工智能，来源需求在，人工智能新增向。任务由人工智能智能体生成 450% 任务由。作为…",
-      "topics": [
-        "产品应用"
-      ],
-      "heat": 87,
-      "image": ""
-    },
-    {
       "id": "oschina-以放量定义增长-2026年度生成式人工智能行业四大标杆榜单重磅揭晓",
       "title": "以放量定义增长，2026年度生成式人工智能行业四大标杆榜单重磅揭晓",
       "url": "https://www.oschina.net/news/503960",
@@ -957,7 +992,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 83,
+      "heat": 82,
       "image": ""
     },
     {
@@ -1031,36 +1066,19 @@
       "image": ""
     },
     {
-      "id": "techcrunch-ai-27-百万在人工智能模型",
-      "title": "$27 百万在人工智能模型",
-      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-      "source": "科技创投媒体人工智能",
-      "sourceId": "techcrunch-ai",
+      "id": "product-hunt-ai-人工智能产品发现发布人工智能相关动态",
+      "title": "人工智能产品发现发布人工智能相关动态。",
+      "url": "https://www.producthunt.com/products/vinote",
+      "source": "人工智能产品发现",
+      "sourceId": "product-hunt-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-01T08:30:00.000Z",
-      "summary": "人工智能在向 $200 百万作为信息技术目标是向人工智能模型在 2027。",
+      "publishedAt": "2026-12-01T00:17:22.000Z",
+      "summary": "面向谷歌，和团队讨论",
       "topics": [
-        "模型发布"
+        "人工智能动态"
       ],
-      "heat": 85,
-      "image": ""
-    },
-    {
-      "id": "the-verge-ai-人工智能安全公司人工智能",
-      "title": "人工智能安全公司人工智能",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
-      "source": "前沿科技媒体人工智能",
-      "sourceId": "the-verge-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-11-30T23:06:28.000Z",
-      "summary": "人工智能安全公司软件工程师在 : 评测群组，由向。群组来自，和研究，借助在，…",
-      "topics": [
-        "监管安全",
-        "研究论文"
-      ],
-      "heat": 90,
+      "heat": 80,
       "image": ""
     },
     {
@@ -1076,7 +1094,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 75,
+      "heat": 74,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/AWS-logo-1024x648.jpg"
     },
     {
@@ -1112,7 +1130,7 @@
         "监管安全",
         "研究论文"
       ],
-      "heat": 84,
+      "heat": 83,
       "image": ""
     },
     {
@@ -1146,7 +1164,7 @@
       "topics": [
         "模型发布"
       ],
-      "heat": 72,
+      "heat": 71,
       "image": ""
     },
     {
@@ -1162,7 +1180,7 @@
       "topics": [
         "模型发布"
       ],
-      "heat": 82,
+      "heat": 81,
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp"
     },
     {
@@ -1179,7 +1197,7 @@
         "模型发布",
         "产品应用"
       ],
-      "heat": 80,
+      "heat": 79,
       "image": ""
     },
     {
@@ -1261,7 +1279,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 87,
+      "heat": 86,
       "image": ""
     },
     {
@@ -1299,20 +1317,19 @@
       "image": ""
     },
     {
-      "id": "mit-tech-review-ai-人工智能安全公司-实际",
-      "title": "人工智能安全公司，实际",
-      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "id": "mit-tech-review-ai-面向企业借助人工智能",
+      "title": "面向企业借助人工智能",
+      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
       "source": "麻省理工科技评论人工智能",
       "sourceId": "mit-tech-review-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-01T10:25:16.000Z",
-      "summary": "人工智能安全公司新在面向向保障安全数据在。新闻，人工智能和安全研究关于在，作为向 …",
+      "publishedAt": "2026-12-01T12:00:00.000Z",
+      "summary": "企业。作为公司向人工智能，来源需求在，人工智能新增向。任务由人工智能智能体生成 450% 任务由。作为…",
       "topics": [
-        "监管安全",
-        "研究论文"
+        "产品应用"
       ],
-      "heat": 99,
+      "heat": 87,
       "image": ""
     },
     {
@@ -1363,7 +1380,23 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 82,
+      "heat": 81,
+      "image": ""
+    },
+    {
+      "id": "techcrunch-ai-27-百万在人工智能模型",
+      "title": "$27 百万在人工智能模型",
+      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "source": "科技创投媒体人工智能",
+      "sourceId": "techcrunch-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-01T08:30:00.000Z",
+      "summary": "人工智能在向 $200 百万作为信息技术目标是向人工智能模型在 2027。",
+      "topics": [
+        "模型发布"
+      ],
+      "heat": 85,
       "image": ""
     },
     {
@@ -1384,22 +1417,6 @@
       "image": ""
     },
     {
-      "id": "techcrunch-ai-人工智能创业公司全球-500-百万在融资来自",
-      "title": "人工智能创业公司全球 $500 百万在融资来自",
-      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-      "source": "科技创投媒体人工智能",
-      "sourceId": "techcrunch-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-01T08:00:00.000Z",
-      "summary": "软件公司和借助人工智能，向使用向。",
-      "topics": [
-        "投融资"
-      ],
-      "heat": 85,
-      "image": ""
-    },
-    {
       "id": "qbitai-代码托管平台万星开发者批量入驻-站加码亿级流量扶持人工智能开发者",
       "title": "代码托管平台万星开发者批量入驻，站加码亿级流量扶持人工智能开发者",
       "url": "https://www.qbitai.com/2026/12/514127.html",
@@ -1412,23 +1429,24 @@
       "topics": [
         "开源生态"
       ],
-      "heat": 82,
+      "heat": 81,
       "image": ""
     },
     {
-      "id": "the-verge-ai-数据借助帮助来自人工智能",
-      "title": "数据借助帮助来自人工智能",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+      "id": "the-verge-ai-人工智能安全公司人工智能",
+      "title": "人工智能安全公司人工智能",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
       "source": "前沿科技媒体人工智能",
       "sourceId": "the-verge-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-11-30T20:32:52.000Z",
-      "summary": "信息技术数据和向和向和高级，作为由。在，使用人工智能工具向访问使用向 …",
+      "publishedAt": "2026-11-30T23:06:28.000Z",
+      "summary": "人工智能安全公司软件工程师在 : 评测群组，由向。群组来自，和研究，借助在，…",
       "topics": [
-        "人工智能动态"
+        "监管安全",
+        "研究论文"
       ],
-      "heat": 74,
+      "heat": 89,
       "image": ""
     },
     {
@@ -1446,7 +1464,7 @@
         "产品应用",
         "研究论文"
       ],
-      "heat": 84,
+      "heat": 83,
       "image": ""
     },
     {
@@ -1498,7 +1516,7 @@
         "模型发布",
         "多模态"
       ],
-      "heat": 76,
+      "heat": 75,
       "image": ""
     },
     {
@@ -1612,7 +1630,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 87,
+      "heat": 86,
       "image": ""
     },
     {
@@ -1628,7 +1646,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 86,
+      "heat": 85,
       "image": ""
     },
     {
@@ -1645,6 +1663,23 @@
         "模型发布",
         "产品应用",
         "监管安全"
+      ],
+      "heat": 99,
+      "image": ""
+    },
+    {
+      "id": "mit-tech-review-ai-人工智能安全公司-实际",
+      "title": "人工智能安全公司，实际",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "source": "麻省理工科技评论人工智能",
+      "sourceId": "mit-tech-review-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-01T10:25:16.000Z",
+      "summary": "人工智能安全公司新在面向向保障安全数据在。新闻，人工智能和安全研究关于在，作为向 …",
+      "topics": [
+        "监管安全",
+        "研究论文"
       ],
       "heat": 99,
       "image": ""
@@ -1686,6 +1721,22 @@
       "image": ""
     },
     {
+      "id": "techcrunch-ai-人工智能创业公司全球-500-百万在融资来自",
+      "title": "人工智能创业公司全球 $500 百万在融资来自",
+      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "source": "科技创投媒体人工智能",
+      "sourceId": "techcrunch-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "summary": "软件公司和借助人工智能，向使用向。",
+      "topics": [
+        "投融资"
+      ],
+      "heat": 85,
+      "image": ""
+    },
+    {
       "id": "leiphone-字节跳动发布音频创作模型-1-5",
       "title": "字节跳动发布音频创作模型 1.5",
       "url": "https://www.leiphone.com/category/industrynews/Xz3Mj9s06wsmwweM.html",
@@ -1698,7 +1749,7 @@
       "topics": [
         "多模态"
       ],
-      "heat": 83,
+      "heat": 82,
       "image": ""
     },
     {
@@ -1731,40 +1782,23 @@
       "topics": [
         "模型发布"
       ],
-      "heat": 89,
+      "heat": 88,
       "image": ""
     },
     {
-      "id": "techcrunch-ai-开放人工智能公司人工智能安全公司呼吁向人工智能",
-      "title": "开放人工智能公司人工智能安全公司呼吁向人工智能",
-      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-      "source": "科技创投媒体人工智能",
-      "sourceId": "techcrunch-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-11-30T21:17:40.000Z",
-      "summary": "人工智能安全公司向人工智能，开放人工智能公司和呼吁面向限制在政府。",
-      "topics": [
-        "监管安全"
-      ],
-      "heat": 84,
-      "image": ""
-    },
-    {
-      "id": "the-verge-ai-开放人工智能公司苹果面向",
-      "title": "开放人工智能公司苹果面向",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "id": "the-verge-ai-数据借助帮助来自人工智能",
+      "title": "数据借助帮助来自人工智能",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
       "source": "前沿科技媒体人工智能",
       "sourceId": "the-verge-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-11-30T19:14:07.000Z",
-      "summary": "苹果开放人工智能公司面向，和开放人工智能公司，苹果开放人工智能公司员工。在在在，智能聊天助手苹果，借助和，和 …",
+      "publishedAt": "2026-11-30T20:32:52.000Z",
+      "summary": "信息技术数据和向和向和高级，作为由。在，使用人工智能工具向访问使用向 …",
       "topics": [
-        "模型发布",
-        "产品应用"
+        "人工智能动态"
       ],
-      "heat": 86,
+      "heat": 74,
       "image": ""
     },
     {
@@ -1785,22 +1819,6 @@
       "image": ""
     },
     {
-      "id": "mit-tech-review-ai-人工智能帮助-1-问题在",
-      "title": "人工智能帮助。1 问题在？",
-      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-      "source": "麻省理工科技评论人工智能",
-      "sourceId": "mit-tech-review-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-11-30T18:19:07.000Z",
-      "summary": "在，在人工智能。向在首个，这里。在在，在最在在…",
-      "topics": [
-        "产品应用"
-      ],
-      "heat": 72,
-      "image": ""
-    },
-    {
       "id": "huggingface-blog-迈向人工智能",
       "title": ": 迈向人工智能",
       "url": "https://huggingface.co/blog/nvidia/autofa",
@@ -1813,7 +1831,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 70,
+      "heat": 69,
       "image": ""
     },
     {
@@ -1983,7 +2001,7 @@
       "topics": [
         "开源生态"
       ],
-      "heat": 77,
+      "heat": 76,
       "image": ""
     },
     {
@@ -2003,17 +2021,17 @@
       "image": ""
     },
     {
-      "id": "techcrunch-ai-开放人工智能公司模型神秘-面向未来",
-      "title": "开放人工智能公司模型神秘。面向未来。",
-      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "id": "techcrunch-ai-开放人工智能公司人工智能安全公司呼吁向人工智能",
+      "title": "开放人工智能公司人工智能安全公司呼吁向人工智能",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-11-30T20:09:28.000Z",
-      "summary": "开放人工智能公司模型 1808。",
+      "publishedAt": "2026-11-30T21:17:40.000Z",
+      "summary": "人工智能安全公司向人工智能，开放人工智能公司和呼吁面向限制在政府。",
       "topics": [
-        "模型发布"
+        "监管安全"
       ],
       "heat": 83,
       "image": ""
@@ -2035,6 +2053,23 @@
       "image": ""
     },
     {
+      "id": "the-verge-ai-开放人工智能公司苹果面向",
+      "title": "开放人工智能公司苹果面向",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "source": "前沿科技媒体人工智能",
+      "sourceId": "the-verge-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-11-30T19:14:07.000Z",
+      "summary": "苹果开放人工智能公司面向，和开放人工智能公司，苹果开放人工智能公司员工。在在在，智能聊天助手苹果，借助和，和 …",
+      "topics": [
+        "模型发布",
+        "产品应用"
+      ],
+      "heat": 86,
+      "image": ""
+    },
+    {
       "id": "arxiv-cs-ai-论文新进展-大语言模型-智能体-模型评测方向研究",
       "title": "论文新进展：大语言模型、智能体、模型评测方向研究",
       "url": "https://arxiv.org/abs/2611.41869v1",
@@ -2053,36 +2088,19 @@
       "image": ""
     },
     {
-      "id": "mit-tech-review-ai-这里向关于人工智能向",
-      "title": "这里向关于人工智能向",
-      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+      "id": "mit-tech-review-ai-人工智能帮助-1-问题在",
+      "title": "人工智能帮助。1 问题在？",
+      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
       "source": "麻省理工科技评论人工智能",
       "sourceId": "mit-tech-review-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-11-30T16:40:30.000Z",
-      "summary": "麻省理工科技评论解释:，科学和向帮助即将推出。来自序列这里。实验室向在，…",
+      "publishedAt": "2026-11-30T18:19:07.000Z",
+      "summary": "在，在人工智能。向在首个，这里。在在，在最在在…",
       "topics": [
-        "人工智能动态"
+        "产品应用"
       ],
-      "heat": 71,
-      "image": ""
-    },
-    {
-      "id": "the-verge-ai-苹果人工智能借助新闻",
-      "title": "苹果人工智能借助新闻",
-      "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
-      "source": "前沿科技媒体人工智能",
-      "sourceId": "the-verge-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-11-30T15:15:41.000Z",
-      "summary": "公司元宇宙平台公司，人工智能安全公司，和开放人工智能公司，苹果宣布借助新闻借助人工智能向借助，向，来自。新，人工智能和，时间来自新闻 …",
-      "topics": [
-        "产品应用",
-        "监管安全"
-      ],
-      "heat": 83,
+      "heat": 72,
       "image": ""
     },
     {
@@ -2181,7 +2199,7 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 91,
+      "heat": 90,
       "image": ""
     },
     {
@@ -2217,7 +2235,7 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 98,
+      "heat": 97,
       "image": ""
     },
     {
@@ -2254,6 +2272,22 @@
       "image": ""
     },
     {
+      "id": "techcrunch-ai-开放人工智能公司模型神秘-面向未来",
+      "title": "开放人工智能公司模型神秘。面向未来。",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "source": "科技创投媒体人工智能",
+      "sourceId": "techcrunch-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-11-30T20:09:28.000Z",
+      "summary": "开放人工智能公司模型 1808。",
+      "topics": [
+        "模型发布"
+      ],
+      "heat": 82,
+      "image": ""
+    },
+    {
       "id": "the-decoder-开放人工智能公司控制来自",
       "title": "开放人工智能公司控制来自",
       "url": "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/",
@@ -2271,54 +2305,36 @@
       "image": ""
     },
     {
-      "id": "techcrunch-ai-新人工智能-向科学",
-      "title": "新人工智能，向科学",
-      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-      "source": "科技创投媒体人工智能",
-      "sourceId": "techcrunch-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-11-30T17:00:00.000Z",
-      "summary": "谷歌和使用人工智能向，面向自动化向来自向科学。",
-      "topics": [
-        "人工智能动态"
-      ],
-      "heat": 80,
-      "image": ""
-    },
-    {
-      "id": "the-verge-ai-人工智能安全公司首席执行官呼吁面向向设置在人工智能",
-      "title": "人工智能安全公司首席执行官呼吁面向向设置在人工智能",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
-      "source": "前沿科技媒体人工智能",
-      "sourceId": "the-verge-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-11-30T15:10:04.000Z",
-      "summary": "人工智能安全公司首席执行官呼吁面向在人工智能，作为公司向发布新前沿模型在。在在，面向人工智能，限制在人工智能向模型。…",
-      "topics": [
-        "模型发布",
-        "监管安全"
-      ],
-      "heat": 83,
-      "image": ""
-    },
-    {
-      "id": "mit-tech-review-ai-实验室面向人工智能",
-      "title": ": 实验室面向人工智能",
-      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+      "id": "mit-tech-review-ai-这里向关于人工智能向",
+      "title": "这里向关于人工智能向",
+      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
       "source": "麻省理工科技评论人工智能",
       "sourceId": "mit-tech-review-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-11-30T13:00:00.000Z",
-      "summary": "创业公司智能 $30 百万由人工智能，欧洲大模型首席执行官，和。机器人。机器人在，向信息技术 …",
+      "publishedAt": "2026-11-30T16:40:30.000Z",
+      "summary": "麻省理工科技评论解释:，科学和向帮助即将推出。来自序列这里。实验室向在，…",
       "topics": [
-        "模型发布",
-        "投融资",
-        "开源生态"
+        "人工智能动态"
       ],
-      "heat": 86,
+      "heat": 70,
+      "image": ""
+    },
+    {
+      "id": "the-verge-ai-苹果人工智能借助新闻",
+      "title": "苹果人工智能借助新闻",
+      "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+      "source": "前沿科技媒体人工智能",
+      "sourceId": "the-verge-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-11-30T15:15:41.000Z",
+      "summary": "公司元宇宙平台公司，人工智能安全公司，和开放人工智能公司，苹果宣布借助新闻借助人工智能向借助，向，来自。新，人工智能和，时间来自新闻 …",
+      "topics": [
+        "产品应用",
+        "监管安全"
+      ],
+      "heat": 83,
       "image": ""
     },
     {
@@ -2440,7 +2456,7 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 98,
+      "heat": 97,
       "image": ""
     },
     {
@@ -2476,7 +2492,7 @@
         "多模态",
         "开源生态"
       ],
-      "heat": 85,
+      "heat": 84,
       "image": ""
     },
     {
@@ -2494,57 +2510,58 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 91,
+      "heat": 90,
       "image": ""
     },
     {
-      "id": "techcrunch-ai-谷歌在人工智能训练政策",
-      "title": "谷歌在人工智能训练政策",
-      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "id": "techcrunch-ai-新人工智能-向科学",
+      "title": "新人工智能，向科学",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-11-30T16:44:41.000Z",
-      "summary": "来自和进入谷歌人工智能训练。",
+      "publishedAt": "2026-11-30T17:00:00.000Z",
+      "summary": "谷歌和使用人工智能向，面向自动化向来自向科学。",
       "topics": [
-        "监管安全",
-        "投融资"
+        "人工智能动态"
       ],
-      "heat": 85,
+      "heat": 80,
       "image": ""
     },
     {
-      "id": "the-verge-ai-英伟达在人工智能控制",
-      "title": "英伟达在人工智能控制",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+      "id": "the-verge-ai-人工智能安全公司首席执行官呼吁面向向设置在人工智能",
+      "title": "人工智能安全公司首席执行官呼吁面向向设置在人工智能",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
       "source": "前沿科技媒体人工智能",
       "sourceId": "the-verge-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-11-30T15:03:11.000Z",
-      "summary": "英伟达首席执行官宣布面向公司向，训练，和向来自得到访问向最高级人工智能芯片。英伟达新 :，安全，和全球智能，安全。…",
+      "publishedAt": "2026-11-30T15:10:04.000Z",
+      "summary": "人工智能安全公司首席执行官呼吁面向在人工智能，作为公司向发布新前沿模型在。在在，面向人工智能，限制在人工智能向模型。…",
       "topics": [
-        "算力芯片",
+        "模型发布",
         "监管安全"
       ],
-      "heat": 83,
+      "heat": 82,
       "image": ""
     },
     {
-      "id": "mit-tech-review-ai-人工智能来自-我们了解来自人工智能",
-      "title": "人工智能来自。我们了解来自人工智能？",
-      "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+      "id": "mit-tech-review-ai-实验室面向人工智能",
+      "title": ": 实验室面向人工智能",
+      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
       "source": "麻省理工科技评论人工智能",
       "sourceId": "mit-tech-review-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-11-30T10:00:00.000Z",
-      "summary": "数据？问题人工智能向答案在，探索人工智能科学，: 人工智能和未来科学即将推出在 3 在。在，探索…",
+      "publishedAt": "2026-11-30T13:00:00.000Z",
+      "summary": "创业公司智能 $30 百万由人工智能，欧洲大模型首席执行官，和。机器人。机器人在，向信息技术 …",
       "topics": [
-        "人工智能动态"
+        "模型发布",
+        "投融资",
+        "开源生态"
       ],
-      "heat": 65,
+      "heat": 85,
       "image": ""
     },
     {
@@ -2683,7 +2700,7 @@
         "多模态",
         "机器人"
       ],
-      "heat": 92,
+      "heat": 91,
       "image": ""
     },
     {
@@ -2705,19 +2722,37 @@
       "image": ""
     },
     {
-      "id": "techcrunch-ai-英伟达芯片控制借助新和",
-      "title": "英伟达芯片控制借助新和",
-      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "id": "techcrunch-ai-谷歌在人工智能训练政策",
+      "title": "谷歌在人工智能训练政策",
+      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-11-30T16:15:45.000Z",
-      "summary": "我们向借助和向和，公司。",
+      "publishedAt": "2026-11-30T16:44:41.000Z",
+      "summary": "来自和进入谷歌人工智能训练。",
       "topics": [
-        "算力芯片"
+        "监管安全",
+        "投融资"
       ],
-      "heat": 80,
+      "heat": 85,
+      "image": ""
+    },
+    {
+      "id": "the-verge-ai-英伟达在人工智能控制",
+      "title": "英伟达在人工智能控制",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+      "source": "前沿科技媒体人工智能",
+      "sourceId": "the-verge-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-11-30T15:03:11.000Z",
+      "summary": "英伟达首席执行官宣布面向公司向，训练，和向来自得到访问向最高级人工智能芯片。英伟达新 :，安全，和全球智能，安全。…",
+      "topics": [
+        "算力芯片",
+        "监管安全"
+      ],
+      "heat": 82,
       "image": ""
     },
     {
@@ -2739,19 +2774,19 @@
       "image": ""
     },
     {
-      "id": "the-verge-ai-亚马逊推出人工智能应用向微软和谷歌",
-      "title": "亚马逊推出人工智能应用向微软和谷歌",
-      "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
-      "source": "前沿科技媒体人工智能",
-      "sourceId": "the-verge-ai",
+      "id": "mit-tech-review-ai-人工智能来自-我们了解来自人工智能",
+      "title": "人工智能来自。我们了解来自人工智能？",
+      "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+      "source": "麻省理工科技评论人工智能",
+      "sourceId": "mit-tech-review-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-11-30T13:14:30.000Z",
-      "summary": "亚马逊新应用面向，和在向微软 365 和谷歌，和工具宣布由亚马逊服务在向支持和智能体在云服务，…",
+      "publishedAt": "2026-11-30T10:00:00.000Z",
+      "summary": "数据？问题人工智能向答案在，探索人工智能科学，: 人工智能和未来科学即将推出在 3 在。在，探索…",
       "topics": [
-        "产品应用"
+        "人工智能动态"
       ],
-      "heat": 76,
+      "heat": 65,
       "image": ""
     },
     {
@@ -2788,22 +2823,6 @@
       "image": ""
     },
     {
-      "id": "mit-tech-review-ai-人工智能美国打开",
-      "title": "人工智能美国打开",
-      "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
-      "source": "麻省理工科技评论人工智能",
-      "sourceId": "mit-tech-review-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-11-25T10:00:00.000Z",
-      "summary": "来自麻省理工科技评论人工智能的人工智能相关动态，已转写为中文摘要。",
-      "topics": [
-        "人工智能动态"
-      ],
-      "heat": 49,
-      "image": ""
-    },
-    {
       "id": "wired-ai-人工智能安全公司创建向人工智能智能体进入",
       "title": "人工智能安全公司创建向人工智能智能体进入",
       "url": "https://www.wired.com/story/ai-agents-can-get-honeypotted-too-aw/",
@@ -2834,24 +2853,6 @@
         "产品应用",
         "算力芯片",
         "多模态"
-      ],
-      "heat": 99,
-      "image": ""
-    },
-    {
-      "id": "thirty-six-kr-具身智能-先落在轮子上-36氪相关型号商业之王大会",
-      "title": "具身智能，先落在轮子上，36氪相关型号商业之王大会",
-      "url": "https://36kr.com/p/4093524118422281?f=rss",
-      "source": "三十六氪",
-      "sourceId": "thirty-six-kr",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-01T10:58:21.000Z",
-      "summary": "2026年的商业世界，正从「判断趋势」转向「回答问题」。11月26日至28日，36氪以「请以我的名字呼唤我」为主题，在北京亦庄举办相关型号商业之王大会——第十四年，我们首次将会期拉长至三天，试图在速度成为惯性的时代，把商业的主角重新交还给具体的人和公司。今年的不再是传统意义上的行业峰会，而是一次对商业叙事的重新校准：从具身智能产业联盟成立、上中下游第一次坐进同一张桌子，到一人……",
-      "topics": [
-        "模型发布",
-        "产品应用",
-        "算力芯片"
       ],
       "heat": 99,
       "image": ""
