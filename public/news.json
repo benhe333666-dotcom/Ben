@@ -1,24 +1,24 @@
 {
-  "generatedAt": "2026-12-02T17:43:57.210Z",
+  "generatedAt": "2026-12-02T18:13:18.791Z",
   "cadenceMinutes": 30,
-  "nextUpdateHint": "2026-12-02T18:00:00.000Z",
+  "nextUpdateHint": "2026-12-02T18:30:00.000Z",
   "stats": {
     "total": 140,
     "sourceCount": 26,
     "sourcesSucceeded": 24,
     "sourcesFailed": 2,
     "windowHours": 168,
-    "latestPublishedAt": "2026-12-02T17:02:00.000Z"
+    "latestPublishedAt": "2026-12-02T18:09:49.000Z"
   },
   "topics": [
     {
       "name": "产品应用",
-      "count": 76,
+      "count": 77,
       "heat": 84
     },
     {
       "name": "模型发布",
-      "count": 62,
+      "count": 63,
       "heat": 87
     },
     {
@@ -27,14 +27,14 @@
       "heat": 88
     },
     {
-      "name": "研究论文",
-      "count": 24,
-      "heat": 81
+      "name": "监管安全",
+      "count": 21,
+      "heat": 93
     },
     {
-      "name": "监管安全",
-      "count": 20,
-      "heat": 92
+      "name": "研究论文",
+      "count": 23,
+      "heat": 80
     },
     {
       "name": "开源生态",
@@ -48,18 +48,18 @@
     },
     {
       "name": "多模态",
-      "count": 12,
+      "count": 11,
       "heat": 88
     },
     {
       "name": "人工智能动态",
       "count": 13,
-      "heat": 72
+      "heat": 71
     },
     {
       "name": "投融资",
       "count": 10,
-      "heat": 87
+      "heat": 86
     },
     {
       "name": "机器人",
@@ -220,10 +220,10 @@
       "language": "zh",
       "originLanguage": "en",
       "ok": true,
-      "liveOk": false,
-      "fallback": true,
-      "fallbackReason": "This operation was aborted",
-      "itemCount": 3,
+      "liveOk": true,
+      "fallback": false,
+      "fallbackReason": "",
+      "itemCount": 10,
       "displayedCount": 3,
       "latestFetchedAt": "2026-12-01T19:17:08.000Z",
       "latestDisplayedAt": "2026-12-01T19:17:08.000Z"
@@ -273,8 +273,8 @@
       "fallbackReason": "",
       "itemCount": 10,
       "displayedCount": 9,
-      "latestFetchedAt": "2026-12-02T15:01:49.000Z",
-      "latestDisplayedAt": "2026-12-02T15:01:49.000Z"
+      "latestFetchedAt": "2026-12-02T18:09:49.000Z",
+      "latestDisplayedAt": "2026-12-02T18:09:49.000Z"
     },
     {
       "id": "wired-ai",
@@ -447,10 +447,10 @@
       "liveOk": true,
       "fallback": false,
       "fallbackReason": "",
-      "itemCount": 20,
+      "itemCount": 21,
       "displayedCount": 9,
-      "latestFetchedAt": "2026-12-02T15:55:58.000Z",
-      "latestDisplayedAt": "2026-12-02T15:55:58.000Z"
+      "latestFetchedAt": "2026-12-02T17:16:49.000Z",
+      "latestDisplayedAt": "2026-12-02T17:16:49.000Z"
     },
     {
       "id": "oschina",
@@ -487,9 +487,45 @@
   ],
   "failures": [
     "hacker-news-ai: HTTP 419",
-    "reddit-artificial: HTTP 404"
+    "reddit-artificial: HTTP 429"
   ],
   "items": [
+    {
+      "id": "the-decoder-人工智能规则-1-百万面向",
+      "title": "人工智能规则 $1 百万面向",
+      "url": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/",
+      "source": "人工智能解码媒体",
+      "sourceId": "the-decoder",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-02T18:09:49.000Z",
+      "summary": "面向 $1 百万，借助人工智能安全公司克劳德模型在。ö 人工智能，人工智能规则，人工智能规则 $1 百万面向首个在人工智能解码媒体。",
+      "topics": [
+        "模型发布",
+        "产品应用",
+        "监管安全"
+      ],
+      "heat": 99,
+      "image": ""
+    },
+    {
+      "id": "ithome-谷歌发布双子座模型-4-实时-模型-延迟大降-新增-2000-预设语音",
+      "title": "谷歌发布双子座模型 4 实时 / 模型：延迟大降，新增 2000+ 预设语音",
+      "url": "https://www.ithome.com/1/036/051.htm",
+      "source": "科技之家",
+      "sourceId": "ithome",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-02T17:16:49.000Z",
+      "summary": "科技之家 12 月 3 日消息，谷歌正式推出双子座模型 4 实时与双子座模型 4 实时，两款模型基于前代产品迭代，大幅压低实时交互延迟，同时提升语音对话与实时翻译的自然度。双子座模型 4 实时对比前代双子座模型 3.8 实时，首音频输出速度提升 3 倍以上，初始延迟从上一代的 1 秒以上压缩至 0.39 秒。开发者可灵活调节思考等级：简单对话保持高速响应，复杂多步任务自动提升……",
+      "topics": [
+        "模型发布",
+        "产品应用",
+        "监管安全"
+      ],
+      "heat": 99,
+      "image": ""
+    },
     {
       "id": "techcrunch-ai-人工智能软件帮助-首席执行官",
       "title": "人工智能软件帮助，首席执行官",
@@ -519,7 +555,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 89,
+      "heat": 88,
       "image": "https://media.wired.com/photos/6b103afb386974474b215cab/master/pass/120226-EU%20Deepfake%20Porn.jpg"
     },
     {
@@ -536,7 +572,7 @@
         "产品应用",
         "多模态"
       ],
-      "heat": 94,
+      "heat": 93,
       "image": ""
     },
     {
@@ -552,43 +588,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 90,
-      "image": ""
-    },
-    {
-      "id": "ithome-男子与克劳德模型聊天时扬言要炸毁人工智能安全公司总部-跨国通知韩国警方出动",
-      "title": "男子与克劳德模型聊天时扬言要炸毁人工智能安全公司总部，跨国通知韩国警方出动",
-      "url": "https://www.ithome.com/1/036/048.htm",
-      "source": "科技之家",
-      "sourceId": "ithome",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-02T15:55:58.000Z",
-      "summary": "科技之家 12 月 2 日消息，据韩联社今日报道，当地时间 12 月 2 日，韩国警方出动警员前往京畿道南杨州市一名男子的公寓，并安排特警待命。这名 40 多岁的男子于 11 月 24 日与克劳德模型对话时，由于不满克劳德模型给出的答案，宣称自己将炸毁人工智能安全公司公司总部，甚至还给出了自己关于运送炸药的计划。后续，人工智能安全公司将相关聊天内容及用户信息转交美国联邦调查局……",
-      "topics": [
-        "模型发布",
-        "产品应用",
-        "监管安全"
-      ],
-      "heat": 99,
-      "image": ""
-    },
-    {
-      "id": "the-decoder-安全人工智能更智能和",
-      "title": "安全人工智能更智能和",
-      "url": "https://the-decoder.com/us-security-hacker-george-hotz-says-ai-is-now-smarter-than-he-is-and-wont-lose-that-lead-anytime-soon/",
-      "source": "人工智能解码媒体",
-      "sourceId": "the-decoder",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-02T15:01:49.000Z",
-      "summary": "在，人工智能模型作为 6.2，双子座模型，和 5.2 更好代码。人工智能更智能和信息技术向。关于向。安全人工智能更智能和首个在人工智能解码媒体。",
-      "topics": [
-        "模型发布",
-        "产品应用",
-        "监管安全"
-      ],
-      "heat": 99,
+      "heat": 89,
       "image": ""
     },
     {
@@ -691,7 +691,7 @@
         "模型发布",
         "开源生态"
       ],
-      "heat": 94,
+      "heat": 93,
       "image": ""
     },
     {
@@ -725,7 +725,7 @@
         "算力芯片",
         "监管安全"
       ],
-      "heat": 97,
+      "heat": 96,
       "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC-DC-Lebaredian-1-1-scaled.jpg"
     },
     {
@@ -759,7 +759,7 @@
         "监管安全",
         "研究论文"
       ],
-      "heat": 85,
+      "heat": 84,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/quantum-cryptography-1152x648.jpg"
     },
     {
@@ -846,7 +846,7 @@
       "topics": [
         "研究论文"
       ],
-      "heat": 54,
+      "heat": 53,
       "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/GenFocal0-Hero_cropped.jpg"
     },
     {
@@ -900,19 +900,19 @@
       "image": ""
     },
     {
-      "id": "ithome-欧盟人工智能脱衣禁令今日起生效-违规最高罚款-3500-万欧元或年营业额的-7",
-      "title": "欧盟人工智能脱衣禁令今日起生效，违规最高罚款 3500 万欧元或年营业额的 7%",
-      "url": "https://www.ithome.com/1/036/046.htm",
+      "id": "ithome-男子与克劳德模型聊天时扬言要炸毁人工智能安全公司总部-跨国通知韩国警方出动",
+      "title": "男子与克劳德模型聊天时扬言要炸毁人工智能安全公司总部，跨国通知韩国警方出动",
+      "url": "https://www.ithome.com/1/036/048.htm",
       "source": "科技之家",
       "sourceId": "ithome",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-02T15:33:20.000Z",
-      "summary": "科技之家 12 月 2 日消息，欧盟《人工智能法案》（人工智能 ）针对人工智能脱衣应用的禁令于当地时间 12 月 2 日正式施行。欧盟委员会表示，近年来人工智能脱衣应用日益普及，未经同意生成的私密影像属于性暴力和虐待行为，尤其容易对女性造成伤害。这类内容可能严重侵害受害者的尊严、个人自主权和隐私，并带来长期心理伤害。根据规定，能够在未经当事人同意的情况下，生成或操纵涉及可识别……",
+      "publishedAt": "2026-12-02T15:55:58.000Z",
+      "summary": "科技之家 12 月 2 日消息，据韩联社今日报道，当地时间 12 月 2 日，韩国警方出动警员前往京畿道南杨州市一名男子的公寓，并安排特警待命。这名 40 多岁的男子于 11 月 24 日与克劳德模型对话时，由于不满克劳德模型给出的答案，宣称自己将炸毁人工智能安全公司公司总部，甚至还给出了自己关于运送炸药的计划。后续，人工智能安全公司将相关聊天内容及用户信息转交美国联邦调查局……",
       "topics": [
+        "模型发布",
         "产品应用",
-        "监管安全",
-        "多模态"
+        "监管安全"
       ],
       "heat": 99,
       "image": ""
@@ -930,19 +930,19 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 89,
+      "heat": 88,
       "image": ""
     },
     {
-      "id": "the-decoder-开放人工智能公司元宇宙平台公司和人工智能安全公司在带来-在人工智能助手向欧洲",
-      "title": "开放人工智能公司元宇宙平台公司和人工智能安全公司在带来，在人工智能助手向欧洲",
-      "url": "https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/",
+      "id": "the-decoder-安全人工智能更智能和",
+      "title": "安全人工智能更智能和",
+      "url": "https://the-decoder.com/us-security-hacker-george-hotz-says-ai-is-now-smarter-than-he-is-and-wont-lose-that-lead-anytime-soon/",
       "source": "人工智能解码媒体",
       "sourceId": "the-decoder",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-02T14:43:22.000Z",
-      "summary": "开放人工智能公司人工智能智能体可用向在欧洲元宇宙平台公司和克劳德模型。助手服务和。智能聊天助手功能。开放人工智能公司元宇宙平台公司和人工智能安全公司在带来，在人工智能助手向欧洲首个在人工智能解码媒体。",
+      "publishedAt": "2026-12-02T15:01:49.000Z",
+      "summary": "在，人工智能模型作为 6.2，双子座模型，和 5.2 更好代码。人工智能更智能和信息技术向。关于向。安全人工智能更智能和首个在人工智能解码媒体。",
       "topics": [
         "模型发布",
         "产品应用",
@@ -998,7 +998,7 @@
         "模型发布",
         "端侧智能"
       ],
-      "heat": 89,
+      "heat": 88,
       "image": "https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/master/pass/Local-AI-still.jpg"
     },
     {
@@ -1134,7 +1134,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 70,
+      "heat": 69,
       "image": ""
     },
     {
@@ -1166,7 +1166,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 66,
+      "heat": 65,
       "image": ""
     },
     {
@@ -1182,7 +1182,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 54,
+      "heat": 53,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/steamface.png"
     },
     {
@@ -1232,41 +1232,41 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 90,
+      "heat": 89,
       "image": ""
     },
     {
-      "id": "ithome-开放人工智能公司宣布智能聊天助手支持查找电影-演唱会等线下活动-还可绕过经销商直接购买礼品卡",
-      "title": "开放人工智能公司宣布智能聊天助手支持查找电影、演唱会等线下活动，还可绕过经销商直接购买礼品卡",
-      "url": "https://www.ithome.com/1/036/042.htm",
+      "id": "ithome-欧盟人工智能脱衣禁令今日起生效-违规最高罚款-3500-万欧元或年营业额的-7",
+      "title": "欧盟人工智能脱衣禁令今日起生效，违规最高罚款 3500 万欧元或年营业额的 7%",
+      "url": "https://www.ithome.com/1/036/046.htm",
       "source": "科技之家",
       "sourceId": "ithome",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-02T15:18:21.000Z",
-      "summary": "科技之家 12 月 2 日消息，开放人工智能公司宣布为智能聊天助手增加电影等活动搜索功能，用户可以在对话中查询附近影院及放映时间，也能按城市或场馆查找演唱会、体育赛事、喜剧演出和剧场演出，并通过第三方票务平台链接继续购票。根据开放人工智能公司当地时间 12 月 1 日发布的智能聊天助手更新说明，电影搜索功能已开始在美国向智能聊天助手、和用户分阶段开放，未登录账号的用户也可以使……",
+      "publishedAt": "2026-12-02T15:33:20.000Z",
+      "summary": "科技之家 12 月 2 日消息，欧盟《人工智能法案》（人工智能 ）针对人工智能脱衣应用的禁令于当地时间 12 月 2 日正式施行。欧盟委员会表示，近年来人工智能脱衣应用日益普及，未经同意生成的私密影像属于性暴力和虐待行为，尤其容易对女性造成伤害。这类内容可能严重侵害受害者的尊严、个人自主权和隐私，并带来长期心理伤害。根据规定，能够在未经当事人同意的情况下，生成或操纵涉及可识别……",
       "topics": [
-        "模型发布",
         "产品应用",
-        "端侧智能"
+        "监管安全",
+        "多模态"
       ],
       "heat": 99,
       "image": ""
     },
     {
-      "id": "the-decoder-谷歌深度思维新人工智能向和",
-      "title": "谷歌深度思维新人工智能向和",
-      "url": "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/",
+      "id": "the-decoder-开放人工智能公司元宇宙平台公司和人工智能安全公司在带来-在人工智能助手向欧洲",
+      "title": "开放人工智能公司元宇宙平台公司和人工智能安全公司在带来，在人工智能助手向欧洲",
+      "url": "https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/",
       "source": "人工智能解码媒体",
       "sourceId": "the-decoder",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-02T12:59:04.000Z",
-      "summary": "谷歌深度思维发布，打开人工智能模型向向。构建在 4，模型训练在 564 百万和在单个图形处理器，信息技术实验室访问向。在实验室，研究使用向向向。谷歌深度思维新人工智能向和首个在人工智能解码媒体。",
+      "publishedAt": "2026-12-02T14:43:22.000Z",
+      "summary": "开放人工智能公司人工智能智能体可用向在欧洲元宇宙平台公司和克劳德模型。助手服务和。智能聊天助手功能。开放人工智能公司元宇宙平台公司和人工智能安全公司在带来，在人工智能助手向欧洲首个在人工智能解码媒体。",
       "topics": [
         "模型发布",
         "产品应用",
-        "算力芯片"
+        "监管安全"
       ],
       "heat": 99,
       "image": ""
@@ -1284,7 +1284,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 94,
+      "heat": 93,
       "image": ""
     },
     {
@@ -1300,7 +1300,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 84,
+      "heat": 83,
       "image": ""
     },
     {
@@ -1370,7 +1370,7 @@
         "算力芯片",
         "开源生态"
       ],
-      "heat": 94,
+      "heat": 93,
       "image": ""
     },
     {
@@ -1424,7 +1424,7 @@
         "研究论文",
         "投融资"
       ],
-      "heat": 81,
+      "heat": 80,
       "image": ""
     },
     {
@@ -1440,7 +1440,7 @@
       "topics": [
         "模型发布"
       ],
-      "heat": 69,
+      "heat": 68,
       "image": "https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/master/pass/image%20(1).png"
     },
     {
@@ -1473,7 +1473,7 @@
         "产品应用",
         "研究论文"
       ],
-      "heat": 69,
+      "heat": 68,
       "image": ""
     },
     {
@@ -1489,7 +1489,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 65,
+      "heat": 64,
       "image": ""
     },
     {
@@ -1542,21 +1542,21 @@
       "image": ""
     },
     {
-      "id": "ithome-余承东透露-2019-年遭遇制裁后-华为海外安卓和国内视窗系统使用都受到限制",
-      "title": "余承东透露 2019 年遭遇制裁后，华为海外安卓和国内视窗系统使用都受到限制",
-      "url": "https://www.ithome.com/1/036/039.htm",
+      "id": "ithome-开放人工智能公司宣布智能聊天助手支持查找电影-演唱会等线下活动-还可绕过经销商直接购买礼品卡",
+      "title": "开放人工智能公司宣布智能聊天助手支持查找电影、演唱会等线下活动，还可绕过经销商直接购买礼品卡",
+      "url": "https://www.ithome.com/1/036/042.htm",
       "source": "科技之家",
       "sourceId": "ithome",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-02T15:09:32.000Z",
-      "summary": "科技之家 12 月 2 日消息，华为今日在东莞举办“鸿蒙生态集体大功连表彰大会”，华为常务董事、产品投资评审委员会主任、终端董事长余承东在现场发表了主题讲话。▲ 图源：华为官网，华为常务董事、产品投资评审委员会主任、终端董事长余承东发表演讲余承东总结了鸿蒙主要经历了三个发展阶段，分别是“多路径技术探索”、“能力构建和技术突破”和“生态攻坚，千帆竞发”。据其回忆，2019 年遭……",
+      "publishedAt": "2026-12-02T15:18:21.000Z",
+      "summary": "科技之家 12 月 2 日消息，开放人工智能公司宣布为智能聊天助手增加电影等活动搜索功能，用户可以在对话中查询附近影院及放映时间，也能按城市或场馆查找演唱会、体育赛事、喜剧演出和剧场演出，并通过第三方票务平台链接继续购票。根据开放人工智能公司当地时间 12 月 1 日发布的智能聊天助手更新说明，电影搜索功能已开始在美国向智能聊天助手、和用户分阶段开放，未登录账号的用户也可以使……",
       "topics": [
-        "投融资",
-        "多模态",
+        "模型发布",
+        "产品应用",
         "端侧智能"
       ],
-      "heat": 95,
+      "heat": 99,
       "image": ""
     },
     {
@@ -1577,20 +1577,21 @@
       "image": ""
     },
     {
-      "id": "the-decoder-元宇宙平台公司人工智能智能体进入-299-面向作为欧盟用户",
-      "title": "元宇宙平台公司人工智能智能体进入 $299 面向作为欧盟用户",
-      "url": "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout/",
+      "id": "the-decoder-谷歌深度思维新人工智能向和",
+      "title": "谷歌深度思维新人工智能向和",
+      "url": "https://the-decoder.com/google-deepminds-new-ai-maps-active-human-genes-to-predict-how-drugs-and-immune-signals-alter-cell-behavior/",
       "source": "人工智能解码媒体",
       "sourceId": "the-decoder",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-02T12:43:38.000Z",
-      "summary": "元宇宙平台公司 $299 在，人工智能借助和 5 克在人工智能智能体。在评测，信息技术和，信息技术应用。智能体可用在欧盟。元宇宙平台公司人工智能智能体进入 $299 面向作为欧盟用户首个在人工智能解码媒体。",
+      "publishedAt": "2026-12-02T12:59:04.000Z",
+      "summary": "谷歌深度思维发布，打开人工智能模型向向。构建在 4，模型训练在 564 百万和在单个图形处理器，信息技术实验室访问向。在实验室，研究使用向向向。谷歌深度思维新人工智能向和首个在人工智能解码媒体。",
       "topics": [
+        "模型发布",
         "产品应用",
-        "端侧智能"
+        "算力芯片"
       ],
-      "heat": 90,
+      "heat": 99,
       "image": ""
     },
     {
@@ -1673,7 +1674,7 @@
         "产品应用",
         "开源生态"
       ],
-      "heat": 84,
+      "heat": 83,
       "image": ""
     },
     {
@@ -1725,7 +1726,7 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 89,
+      "heat": 88,
       "image": ""
     },
     {
@@ -1845,21 +1846,21 @@
       "image": ""
     },
     {
-      "id": "ithome-我国拟制定标准规范人形机器人伦理设计要求-开机持续提示机器人身份-限制过度情感陪伴等",
-      "title": "我国拟制定标准规范人形机器人伦理设计要求：开机持续提示机器人身份、限制过度情感陪伴等",
-      "url": "https://www.ithome.com/1/036/037.htm",
+      "id": "ithome-余承东透露-2019-年遭遇制裁后-华为海外安卓和国内视窗系统使用都受到限制",
+      "title": "余承东透露 2019 年遭遇制裁后，华为海外安卓和国内视窗系统使用都受到限制",
+      "url": "https://www.ithome.com/1/036/039.htm",
       "source": "科技之家",
       "sourceId": "ithome",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-02T15:02:44.000Z",
-      "summary": "科技之家 12 月 2 日消息，据央视新闻报道，工业和信息化部 12 月 2 日发布公示，将公开征求《人形机器人伦理设计要求》强制性国家标准制修订计划项目意见。本次拟制定的标准旨在建立覆盖人形机器人全生命周期的统一伦理设计底线与技术管控体系，补齐国内人形机器人伦理领域强制标准空白。当前人形机器人依托大模型、多模态感知与云边端协同技术快速渗透家庭陪护、养老医疗、儿童看护、公共服……",
+      "publishedAt": "2026-12-02T15:09:32.000Z",
+      "summary": "科技之家 12 月 2 日消息，华为今日在东莞举办“鸿蒙生态集体大功连表彰大会”，华为常务董事、产品投资评审委员会主任、终端董事长余承东在现场发表了主题讲话。▲ 图源：华为官网，华为常务董事、产品投资评审委员会主任、终端董事长余承东发表演讲余承东总结了鸿蒙主要经历了三个发展阶段，分别是“多路径技术探索”、“能力构建和技术突破”和“生态攻坚，千帆竞发”。据其回忆，2019 年遭……",
       "topics": [
-        "模型发布",
-        "监管安全",
-        "多模态"
+        "投融资",
+        "多模态",
+        "端侧智能"
       ],
-      "heat": 99,
+      "heat": 95,
       "image": ""
     },
     {
@@ -1880,21 +1881,20 @@
       "image": ""
     },
     {
-      "id": "the-decoder-人工智能安全公司克劳德模型用户-带来和向",
-      "title": "人工智能安全公司克劳德模型用户，带来和向",
-      "url": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/",
+      "id": "the-decoder-元宇宙平台公司人工智能智能体进入-299-面向作为欧盟用户",
+      "title": "元宇宙平台公司人工智能智能体进入 $299 面向作为欧盟用户",
+      "url": "https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout/",
       "source": "人工智能解码媒体",
       "sourceId": "the-decoder",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-02T12:42:42.000Z",
-      "summary": "克劳德模型用户在向人工智能安全公司总部，和借助。转化向进入。在。高亮面向人工智能向，人工智能。人工智能安全公司克劳德模型用户，带来和向首个在人工智能解码媒体。",
+      "publishedAt": "2026-12-02T12:43:38.000Z",
+      "summary": "元宇宙平台公司 $299 在，人工智能借助和 5 克在人工智能智能体。在评测，信息技术和，信息技术应用。智能体可用在欧盟。元宇宙平台公司人工智能智能体进入 $299 面向作为欧盟用户首个在人工智能解码媒体。",
       "topics": [
-        "模型发布",
         "产品应用",
-        "监管安全"
+        "端侧智能"
       ],
-      "heat": 99,
+      "heat": 90,
       "image": ""
     },
     {
@@ -1947,7 +1947,7 @@
         "投融资",
         "机器人"
       ],
-      "heat": 83,
+      "heat": 82,
       "image": ""
     },
     {
@@ -1980,7 +1980,7 @@
         "模型发布",
         "监管安全"
       ],
-      "heat": 87,
+      "heat": 86,
       "image": ""
     },
     {
@@ -2015,7 +2015,7 @@
         "研究论文",
         "多模态"
       ],
-      "heat": 76,
+      "heat": 75,
       "image": ""
     },
     {
@@ -2033,7 +2033,7 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 91,
+      "heat": 90,
       "image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/logo-lockup-press-aws-1920x1080-1.jpg"
     },
     {
@@ -2067,7 +2067,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 50,
+      "heat": 49,
       "image": ""
     },
     {
@@ -2137,20 +2137,21 @@
       "image": "https://media.wired.com/photos/6b073e1d34813a006d725bef/master/pass/QANT-CEO-QandA-Business.jpg"
     },
     {
-      "id": "ithome-开放人工智能公司向更多智能聊天助手用户开放智能体-智能聊天助手移动端将新增专属入口",
-      "title": "开放人工智能公司向更多智能聊天助手用户开放智能体，智能聊天助手移动端将新增专属入口",
-      "url": "https://www.ithome.com/1/036/035.htm",
+      "id": "ithome-我国拟制定标准规范人形机器人伦理设计要求-开机持续提示机器人身份-限制过度情感陪伴等",
+      "title": "我国拟制定标准规范人形机器人伦理设计要求：开机持续提示机器人身份、限制过度情感陪伴等",
+      "url": "https://www.ithome.com/1/036/037.htm",
       "source": "科技之家",
       "sourceId": "ithome",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-02T14:59:52.000Z",
-      "summary": "科技之家 12 月 2 日消息，据外媒今天报道，开放人工智能公司正在向智能聊天助手订阅用户、企业版用户及欧洲地区用户开放智能体，未来智能聊天助手移动版应用将迎来重新设计，让用户能更方便地访问。开放人工智能公司于今年 9 月的开发者大会上首次推出。该产品基于相关型号期间模型，是一款可以主动、独立完成任务的智能体，无需人工持续监督。后来，开放人工智能公司为增加了更多能力，例如可以……",
+      "publishedAt": "2026-12-02T15:02:44.000Z",
+      "summary": "科技之家 12 月 2 日消息，据央视新闻报道，工业和信息化部 12 月 2 日发布公示，将公开征求《人形机器人伦理设计要求》强制性国家标准制修订计划项目意见。本次拟制定的标准旨在建立覆盖人形机器人全生命周期的统一伦理设计底线与技术管控体系，补齐国内人形机器人伦理领域强制标准空白。当前人形机器人依托大模型、多模态感知与云边端协同技术快速渗透家庭陪护、养老医疗、儿童看护、公共服……",
       "topics": [
         "模型发布",
-        "产品应用"
+        "监管安全",
+        "多模态"
       ],
-      "heat": 98,
+      "heat": 99,
       "image": ""
     },
     {
@@ -2170,19 +2171,19 @@
       "image": ""
     },
     {
-      "id": "the-decoder-亚马逊构建更快人工智能芯片向新增百万英伟达由-2028",
-      "title": "亚马逊构建更快人工智能芯片向新增百万英伟达由 2028",
-      "url": "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/",
+      "id": "the-decoder-人工智能安全公司克劳德模型用户-带来和向",
+      "title": "人工智能安全公司克劳德模型用户，带来和向",
+      "url": "https://the-decoder.com/anthropic-alerted-the-fbi-over-a-claude-users-bomb-joke-bringing-south-korean-police-and-a-tactical-unit-to-his-apartment/",
       "source": "人工智能解码媒体",
       "sourceId": "the-decoder",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-02T12:41:00.000Z",
-      "summary": "发布新推理在 : 2026 宣布面向 2 百万英伟达图形处理器由 2028。借助新增芯片，亚马逊模型向向 2，200 词元。亚马逊芯片和模型来自英伟达。亚马逊构建更快人工智能芯片向新增百万英伟达由 2028 首个在人工智能解码媒体。",
+      "publishedAt": "2026-12-02T12:42:42.000Z",
+      "summary": "克劳德模型用户在向人工智能安全公司总部，和借助。转化向进入。在。高亮面向人工智能向，人工智能。人工智能安全公司克劳德模型用户，带来和向首个在人工智能解码媒体。",
       "topics": [
         "模型发布",
         "产品应用",
-        "算力芯片"
+        "监管安全"
       ],
       "heat": 99,
       "image": ""
@@ -2200,7 +2201,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 83,
+      "heat": 82,
       "image": ""
     },
     {
@@ -2234,7 +2235,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 78,
+      "heat": 77,
       "image": ""
     },
     {
@@ -2250,7 +2251,7 @@
       "topics": [
         "开源生态"
       ],
-      "heat": 86,
+      "heat": 85,
       "image": ""
     },
     {
@@ -2268,7 +2269,7 @@
         "监管安全",
         "研究论文"
       ],
-      "heat": 91,
+      "heat": 90,
       "image": ""
     },
     {
@@ -2286,7 +2287,7 @@
         "端侧智能",
         "开源生态"
       ],
-      "heat": 84,
+      "heat": 83,
       "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/NVIDIA-Wireless-Networks-Physical-AI.jpg"
     },
     {
@@ -2356,19 +2357,20 @@
       "image": "https://media.wired.com/photos/6b07201067745997b8ffd8ed/master/pass/Meta-Refused-to-Share-Muse-for-Testing-Business-2300550254.jpg"
     },
     {
-      "id": "ithome-国补后-5499-元起-12-期免息-华为阔直板手机京东再开预售",
-      "title": "国补后 5499 元起 + 12 期免息：华为阔直板手机京东再开预售",
-      "url": "https://www.ithome.com/1/036/017.htm",
+      "id": "ithome-开放人工智能公司向更多智能聊天助手用户开放智能体-智能聊天助手移动端将新增专属入口",
+      "title": "开放人工智能公司向更多智能聊天助手用户开放智能体，智能聊天助手移动端将新增专属入口",
+      "url": "https://www.ithome.com/1/036/035.htm",
       "source": "科技之家",
       "sourceId": "ithome",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-02T14:52:48.000Z",
-      "summary": "华为阔直板手机官方定价 5999 元起，京东自营预售支持 500 元国补，实付 5499 元起 + 12 期免息：京东 12 吉字节+256 吉字节零度白国补后 5499 元直达链接点击上方卡片后，京东系统会提示“您购买的商品需要等待，为您推荐现货商品无需等待”，如果点击「切换相似商品」，大概率会自动跳转至“ 星芒相关型号专业版鸿蒙人工智能手机”，不想跳转的小伙伴直接点“取消……",
+      "publishedAt": "2026-12-02T14:59:52.000Z",
+      "summary": "科技之家 12 月 2 日消息，据外媒今天报道，开放人工智能公司正在向智能聊天助手订阅用户、企业版用户及欧洲地区用户开放智能体，未来智能聊天助手移动版应用将迎来重新设计，让用户能更方便地访问。开放人工智能公司于今年 9 月的开发者大会上首次推出。该产品基于相关型号期间模型，是一款可以主动、独立完成任务的智能体，无需人工持续监督。后来，开放人工智能公司为增加了更多能力，例如可以……",
       "topics": [
-        "端侧智能"
+        "模型发布",
+        "产品应用"
       ],
-      "heat": 85,
+      "heat": 98,
       "image": ""
     },
     {
@@ -2390,6 +2392,24 @@
       "image": ""
     },
     {
+      "id": "the-decoder-亚马逊构建更快人工智能芯片向新增百万英伟达由-2028",
+      "title": "亚马逊构建更快人工智能芯片向新增百万英伟达由 2028",
+      "url": "https://the-decoder.com/amazon-is-building-its-own-faster-ai-chips-while-still-planning-to-add-two-million-nvidia-processors-by-late-2028/",
+      "source": "人工智能解码媒体",
+      "sourceId": "the-decoder",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-02T12:41:00.000Z",
+      "summary": "发布新推理在 : 2026 宣布面向 2 百万英伟达图形处理器由 2028。借助新增芯片，亚马逊模型向向 2，200 词元。亚马逊芯片和模型来自英伟达。亚马逊构建更快人工智能芯片向新增百万英伟达由 2028 首个在人工智能解码媒体。",
+      "topics": [
+        "模型发布",
+        "产品应用",
+        "算力芯片"
+      ],
+      "heat": 99,
+      "image": ""
+    },
+    {
       "id": "thirty-six-kr-预计2030年服务器中央处理器市场规模达2200亿美元-人工智能推动需求增长",
       "title": "预计2030年服务器中央处理器市场规模达2200亿美元，人工智能推动需求增长",
       "url": "https://36kr.com/newsflashes/4094991098151427?f=rss",
@@ -2402,7 +2422,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 83,
+      "heat": 82,
       "image": ""
     },
     {
@@ -2437,7 +2457,7 @@
         "算力芯片",
         "研究论文"
       ],
-      "heat": 88,
+      "heat": 87,
       "image": ""
     },
     {
@@ -2459,24 +2479,6 @@
       "image": ""
     },
     {
-      "id": "the-decoder-欧洲大模型发布首个打开多模态向量嵌入模型和信息技术",
-      "title": "欧洲大模型发布首个打开多模态向量嵌入模型和信息技术",
-      "url": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
-      "source": "人工智能解码媒体",
-      "sourceId": "the-decoder",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-01T21:12:55.000Z",
-      "summary": "欧洲大模型多模态，呼吁，新打开向量嵌入模型来自人工智能公司图像，视频，和进入分享。欧洲大模型发布首个打开多模态向量嵌入模型和信息技术首个在人工智能解码媒体。",
-      "topics": [
-        "模型发布",
-        "产品应用",
-        "多模态"
-      ],
-      "heat": 90,
-      "image": ""
-    },
-    {
       "id": "the-verge-ai-谷歌据报道向借助人工智能",
       "title": "谷歌据报道向借助人工智能",
       "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
@@ -2490,7 +2492,7 @@
         "产品应用",
         "端侧智能"
       ],
-      "heat": 86,
+      "heat": 85,
       "image": ""
     },
     {
@@ -2508,7 +2510,7 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 84,
+      "heat": 83,
       "image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/gtc-dc-geonemo.jpeg"
     },
     {
@@ -2563,21 +2565,19 @@
       "image": ""
     },
     {
-      "id": "ithome-人工智能安全公司与亚马逊推出克劳德模型智能体-支持在环境中运行自主人工智能智能体",
-      "title": "人工智能安全公司与亚马逊推出克劳德模型智能体，支持在环境中运行自主人工智能智能体",
-      "url": "https://www.ithome.com/1/036/008.htm",
+      "id": "ithome-国补后-5499-元起-12-期免息-华为阔直板手机京东再开预售",
+      "title": "国补后 5499 元起 + 12 期免息：华为阔直板手机京东再开预售",
+      "url": "https://www.ithome.com/1/036/017.htm",
       "source": "科技之家",
       "sourceId": "ithome",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-02T14:24:45.000Z",
-      "summary": "科技之家 12 月 2 日消息，亚马逊今天宣布，现已联合人工智能安全公司推出克劳德模型智能体全托管服务，用户可在信任的环境中运行克劳德模型智能体。科技之家了解到，开发者可借助这项服务构建长期运行的自主克劳德模型智能体，让它们自主规划任务、编写和运行代码、调用工具，并处理耗时较长的多步骤任务。智能体的输入和输出数据均保留在环境中，访问权限则由用户现有的身份认证和权限管理体系控制……",
+      "publishedAt": "2026-12-02T14:52:48.000Z",
+      "summary": "华为阔直板手机官方定价 5999 元起，京东自营预售支持 500 元国补，实付 5499 元起 + 12 期免息：京东 12 吉字节+256 吉字节零度白国补后 5499 元直达链接点击上方卡片后，京东系统会提示“您购买的商品需要等待，为您推荐现货商品无需等待”，如果点击「切换相似商品」，大概率会自动跳转至“ 星芒相关型号专业版鸿蒙人工智能手机”，不想跳转的小伙伴直接点“取消……",
       "topics": [
-        "模型发布",
-        "产品应用",
-        "监管安全"
+        "端侧智能"
       ],
-      "heat": 99,
+      "heat": 85,
       "image": ""
     },
     {
@@ -2627,7 +2627,7 @@
       "topics": [
         "机器人"
       ],
-      "heat": 77,
+      "heat": 76,
       "image": ""
     },
     {
@@ -2665,19 +2665,21 @@
       "image": ""
     },
     {
-      "id": "the-decoder-谷歌人工智能-驱动实际",
-      "title": "谷歌人工智能，驱动实际",
-      "url": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/",
+      "id": "the-decoder-欧洲大模型发布首个打开多模态向量嵌入模型和信息技术",
+      "title": "欧洲大模型发布首个打开多模态向量嵌入模型和信息技术",
+      "url": "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size/",
       "source": "人工智能解码媒体",
       "sourceId": "the-decoder",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-01T20:36:00.000Z",
-      "summary": "谷歌新增新功能向，和面向首个时间，和在在人工智能和人工智能模式。人工智能分享，和面向生成式人工智能功能。新人工智能，和，和进入。谷歌人工智能，驱动实际首个在人工智能解码媒体。",
+      "publishedAt": "2026-12-01T21:12:55.000Z",
+      "summary": "欧洲大模型多模态，呼吁，新打开向量嵌入模型来自人工智能公司图像，视频，和进入分享。欧洲大模型发布首个打开多模态向量嵌入模型和信息技术首个在人工智能解码媒体。",
       "topics": [
-        "产品应用"
+        "模型发布",
+        "产品应用",
+        "多模态"
       ],
-      "heat": 80,
+      "heat": 90,
       "image": ""
     },
     {
@@ -2693,7 +2695,7 @@
       "topics": [
         "算力芯片"
       ],
-      "heat": 76,
+      "heat": 75,
       "image": ""
     },
     {
@@ -2710,7 +2712,7 @@
         "算力芯片",
         "研究论文"
       ],
-      "heat": 79,
+      "heat": 78,
       "image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/ai-for-science-blog-fusion-corp-blog-1920x1080-6002173.jpg"
     },
     {
@@ -2732,20 +2734,21 @@
       "image": ""
     },
     {
-      "id": "ithome-字节-近期火山人工智能版权商业化平台会上架近百个-如李连杰及其经典动作电影-英皇金曲-经典电视剧-动漫等",
-      "title": "字节：近期火山人工智能版权商业化平台会上架近百个，如李连杰及其经典动作电影、英皇金曲、经典电视剧、动漫等",
-      "url": "https://www.ithome.com/1/036/003.htm",
+      "id": "ithome-人工智能安全公司与亚马逊推出克劳德模型智能体-支持在环境中运行自主人工智能智能体",
+      "title": "人工智能安全公司与亚马逊推出克劳德模型智能体，支持在环境中运行自主人工智能智能体",
+      "url": "https://www.ithome.com/1/036/008.htm",
       "source": "科技之家",
       "sourceId": "ithome",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-02T13:57:47.000Z",
-      "summary": "科技之家 12 月 2 日消息，字节火山引擎今日宣布，火山人工智能版权商业化平台正式推出“版权安全沙箱”。据介绍，企业可以基于、等模型制作经授权的商业化内容：通过标准化产品一站式完成遴选、授权、制作、审核与履约的全流程。科技之家获悉，近期，火山人工智能版权商业化平台会上架近百个，如李连杰及其经典动作电影，谢霆锋、陈伟霆、容祖儿等英皇金曲，潜行狙击、冲上云霄、金枝欲孽多部经典电……",
+      "publishedAt": "2026-12-02T14:24:45.000Z",
+      "summary": "科技之家 12 月 2 日消息，亚马逊今天宣布，现已联合人工智能安全公司推出克劳德模型智能体全托管服务，用户可在信任的环境中运行克劳德模型智能体。科技之家了解到，开发者可借助这项服务构建长期运行的自主克劳德模型智能体，让它们自主规划任务、编写和运行代码、调用工具，并处理耗时较长的多步骤任务。智能体的输入和输出数据均保留在环境中，访问权限则由用户现有的身份认证和权限管理体系控制……",
       "topics": [
-        "监管安全",
-        "多模态"
+        "模型发布",
+        "产品应用",
+        "监管安全"
       ],
-      "heat": 89,
+      "heat": 99,
       "image": ""
     },
     {
@@ -2781,7 +2784,7 @@
         "多模态",
         "端侧智能"
       ],
-      "heat": 87,
+      "heat": 86,
       "image": ""
     },
     {
@@ -2838,21 +2841,19 @@
       "image": ""
     },
     {
-      "id": "the-decoder-亚马逊打开-模型人工智能-20-百万",
-      "title": "亚马逊打开，模型人工智能，$20 百万",
-      "url": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/",
+      "id": "the-decoder-谷歌人工智能-驱动实际",
+      "title": "谷歌人工智能，驱动实际",
+      "url": "https://the-decoder.com/google-is-finally-showing-website-owners-how-much-traffic-ai-powered-search-actually-sends-them/",
       "source": "人工智能解码媒体",
       "sourceId": "the-decoder",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-01T20:34:41.000Z",
-      "summary": "亚马逊新打开，模型，作为答案向打开模型，作为月之暗面专业版。向亚马逊，打开，模型在编程基准测试作为 74.2 和 31.5，中国模型。许可打开。人工智能借助 $20 百万在独立借助亚马逊。亚马逊打开，模型人工智能，$20 百万首个在人工智能解码媒体。",
+      "publishedAt": "2026-12-01T20:36:00.000Z",
+      "summary": "谷歌新增新功能向，和面向首个时间，和在在人工智能和人工智能模式。人工智能分享，和面向生成式人工智能功能。新人工智能，和，和进入。谷歌人工智能，驱动实际首个在人工智能解码媒体。",
       "topics": [
-        "模型发布",
-        "产品应用",
-        "研究论文"
+        "产品应用"
       ],
-      "heat": 90,
+      "heat": 79,
       "image": ""
     },
     {
