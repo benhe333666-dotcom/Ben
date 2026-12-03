@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-03T21:46:51.582Z",
+  "generatedAt": "2026-12-03T22:16:38.760Z",
   "cadenceMinutes": 30,
-  "nextUpdateHint": "2026-12-03T22:00:00.000Z",
+  "nextUpdateHint": "2026-12-03T22:30:00.000Z",
   "stats": {
-    "total": 126,
+    "total": 127,
     "sourceCount": 26,
     "sourcesSucceeded": 24,
     "sourcesFailed": 2,
@@ -13,18 +13,18 @@
   "topics": [
     {
       "name": "产品应用",
-      "count": 63,
+      "count": 64,
       "heat": 79
     },
     {
       "name": "模型发布",
-      "count": 47,
+      "count": 46,
       "heat": 82
     },
     {
       "name": "算力芯片",
       "count": 38,
-      "heat": 84
+      "heat": 83
     },
     {
       "name": "监管安全",
@@ -57,14 +57,14 @@
       "heat": 80
     },
     {
+      "name": "人工智能动态",
+      "count": 8,
+      "heat": 71
+    },
+    {
       "name": "端侧智能",
       "count": 6,
       "heat": 79
-    },
-    {
-      "name": "人工智能动态",
-      "count": 7,
-      "heat": 67
     }
   ],
   "sources": [
@@ -96,7 +96,7 @@
       "fallback": false,
       "fallbackReason": "",
       "itemCount": 10,
-      "displayedCount": 4,
+      "displayedCount": 5,
       "latestFetchedAt": "2026-12-03T18:00:00.000Z",
       "latestDisplayedAt": "2026-12-03T18:00:00.000Z"
     },
@@ -364,10 +364,10 @@
       "language": "zh",
       "originLanguage": "en",
       "ok": true,
-      "liveOk": true,
-      "fallback": false,
-      "fallbackReason": "",
-      "itemCount": 8,
+      "liveOk": false,
+      "fallback": true,
+      "fallbackReason": "HTTP 429",
+      "itemCount": 7,
       "displayedCount": 7,
       "latestFetchedAt": "2026-12-02T18:59:45.000Z",
       "latestDisplayedAt": "2026-12-02T18:59:45.000Z"
@@ -504,7 +504,7 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 96,
+      "heat": 95,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/aitoys-1152x648.webp"
     },
     {
@@ -653,7 +653,7 @@
         "算力芯片",
         "监管安全"
       ],
-      "heat": 94,
+      "heat": 93,
       "image": ""
     },
     {
@@ -722,7 +722,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 78,
+      "heat": 77,
       "image": ""
     },
     {
@@ -757,7 +757,7 @@
         "研究论文",
         "机器人"
       ],
-      "heat": 73,
+      "heat": 72,
       "image": ""
     },
     {
@@ -874,8 +874,24 @@
       "topics": [
         "算力芯片"
       ],
-      "heat": 96,
+      "heat": 95,
       "image": ""
+    },
+    {
+      "id": "google-ai-blog-人工智能新闻我们宣布在-2026",
+      "title": "人工智能新闻我们宣布在 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "source": "谷歌人工智能博客",
+      "sourceId": "google-ai-blog",
+      "sourceType": "official",
+      "language": "zh",
+      "publishedAt": "2026-12-03T17:00:00.000Z",
+      "summary": "这里谷歌人工智能更新来自 2026",
+      "topics": [
+        "人工智能动态"
+      ],
+      "heat": 98,
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp"
     },
     {
       "id": "nvidia-blog-英伟达-在医疗-人工智能智能体向和",
@@ -911,22 +927,6 @@
       "image": ""
     },
     {
-      "id": "google-ai-blog-3-双子座模型-和向",
-      "title": "3 双子座模型，和向",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-      "source": "谷歌人工智能博客",
-      "sourceId": "google-ai-blog",
-      "sourceType": "official",
-      "language": "zh",
-      "publishedAt": "2026-12-03T14:00:00.000Z",
-      "summary": "查看双子座模型关于 2026，和，向。",
-      "topics": [
-        "模型发布"
-      ],
-      "heat": 96,
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp"
-    },
-    {
       "id": "thirty-six-kr-美国11月企业公布裁员计划增多-但裁员规模仍低于去年同期",
       "title": "美国11月企业公布裁员计划增多，但裁员规模仍低于去年同期",
       "url": "https://36kr.com/newsflashes/4096478979310849?f=rss",
@@ -939,7 +939,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 81,
+      "heat": 80,
       "image": ""
     },
     {
@@ -956,7 +956,7 @@
         "监管安全",
         "端侧智能"
       ],
-      "heat": 89,
+      "heat": 88,
       "image": ""
     },
     {
@@ -974,7 +974,7 @@
         "投融资",
         "机器人"
       ],
-      "heat": 87,
+      "heat": 86,
       "image": ""
     },
     {
@@ -992,7 +992,7 @@
         "产品应用",
         "多模态"
       ],
-      "heat": 91,
+      "heat": 90,
       "image": ""
     },
     {
@@ -1009,7 +1009,7 @@
         "多模态",
         "端侧智能"
       ],
-      "heat": 82,
+      "heat": 81,
       "image": ""
     },
     {
@@ -1047,19 +1047,19 @@
       "image": ""
     },
     {
-      "id": "arxiv-cs-lg-论文新进展-人工智能前沿研究",
-      "title": "论文新进展：人工智能前沿研究",
-      "url": "https://arxiv.org/abs/2612.04323v1",
+      "id": "arxiv-cs-lg-论文新进展-模型评测方向研究",
+      "title": "论文新进展：模型评测方向研究",
+      "url": "https://arxiv.org/abs/2612.04348v1",
       "source": "论文预印本：机器学习",
       "sourceId": "arxiv-cs-lg",
       "sourceType": "research",
       "language": "zh",
-      "publishedAt": "2026-12-02T18:48:01.000Z",
-      "summary": "这篇论文关注机器学习，用于跟踪人工智能前沿研究趋势。页面已将原始英文题名和摘要转写为中文要点，原文链接可能受网络环境影响。",
+      "publishedAt": "2026-12-02T18:59:02.000Z",
+      "summary": "这篇论文关注模型评测，用于跟踪人工智能前沿研究趋势。页面已将原始英文题名和摘要转写为中文要点，原文链接可能受网络环境影响。",
       "topics": [
-        "模型发布",
         "产品应用",
-        "研究论文"
+        "研究论文",
+        "投融资"
       ],
       "heat": 77,
       "image": ""
@@ -1161,7 +1161,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 87,
+      "heat": 86,
       "image": ""
     },
     {
@@ -1198,6 +1198,22 @@
       "image": ""
     },
     {
+      "id": "google-ai-blog-3-双子座模型-和向",
+      "title": "3 双子座模型，和向",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "source": "谷歌人工智能博客",
+      "sourceId": "google-ai-blog",
+      "sourceType": "official",
+      "language": "zh",
+      "publishedAt": "2026-12-03T14:00:00.000Z",
+      "summary": "查看双子座模型关于 2026，和，向。",
+      "topics": [
+        "模型发布"
+      ],
+      "heat": 95,
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp"
+    },
+    {
       "id": "thirty-six-kr-5天3板直真科技-股票交易异常波动-公司无国产图形处理器芯片销售收入",
       "title": "5天3板直真科技：股票交易异常波动，公司无国产图形处理器芯片销售收入",
       "url": "https://36kr.com/newsflashes/4096457542910980?f=rss",
@@ -1227,7 +1243,7 @@
         "模型发布",
         "机器人"
       ],
-      "heat": 86,
+      "heat": 85,
       "image": ""
     },
     {
@@ -1243,7 +1259,7 @@
       "topics": [
         "多模态"
       ],
-      "heat": 74,
+      "heat": 73,
       "image": ""
     },
     {
@@ -1259,7 +1275,7 @@
       "topics": [
         "算力芯片"
       ],
-      "heat": 81,
+      "heat": 80,
       "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/DAN17063-scaled.jpg"
     },
     {
@@ -1298,15 +1314,15 @@
       "image": ""
     },
     {
-      "id": "arxiv-cs-lg-论文新进展-大语言模型-自然语言处理方向研究",
-      "title": "论文新进展：大语言模型、自然语言处理方向研究",
-      "url": "https://arxiv.org/abs/2612.04321v1",
+      "id": "arxiv-cs-lg-论文新进展-人工智能前沿研究",
+      "title": "论文新进展：人工智能前沿研究",
+      "url": "https://arxiv.org/abs/2612.04323v1",
       "source": "论文预印本：机器学习",
       "sourceId": "arxiv-cs-lg",
       "sourceType": "research",
       "language": "zh",
-      "publishedAt": "2026-12-02T18:47:33.000Z",
-      "summary": "这篇论文关注大语言模型、自然语言处理，用于跟踪人工智能前沿研究趋势。页面已将原始英文题名和摘要转写为中文要点，原文链接可能受网络环境影响。",
+      "publishedAt": "2026-12-02T18:48:01.000Z",
+      "summary": "这篇论文关注机器学习，用于跟踪人工智能前沿研究趋势。页面已将原始英文题名和摘要转写为中文要点，原文链接可能受网络环境影响。",
       "topics": [
         "模型发布",
         "产品应用",
@@ -1398,23 +1414,6 @@
       "image": ""
     },
     {
-      "id": "google-ai-blog-智能体软件工程",
-      "title": "智能体软件工程",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-      "source": "谷歌人工智能博客",
-      "sourceId": "google-ai-blog",
-      "sourceType": "official",
-      "language": "zh",
-      "publishedAt": "2026-11-30T17:00:00.000Z",
-      "summary": "谷歌分享智能体和双子座模型 4 软件工程。",
-      "topics": [
-        "模型发布",
-        "产品应用"
-      ],
-      "heat": 66,
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp"
-    },
-    {
       "id": "towards-data-science-向大语言模型借助",
       "title": "向大语言模型借助",
       "url": "https://towardsdatascience.com/how-to-test-llm-state-tracking-with-a-statebench-style-deployment-log/",
@@ -1460,7 +1459,7 @@
       "topics": [
         "投融资"
       ],
-      "heat": 87,
+      "heat": 86,
       "image": ""
     },
     {
@@ -1533,15 +1532,15 @@
       "image": ""
     },
     {
-      "id": "arxiv-cs-lg-论文新进展-大语言模型-强化学习方向研究",
-      "title": "论文新进展：大语言模型、强化学习方向研究",
-      "url": "https://arxiv.org/abs/2612.04319v1",
+      "id": "arxiv-cs-lg-论文新进展-大语言模型-自然语言处理方向研究",
+      "title": "论文新进展：大语言模型、自然语言处理方向研究",
+      "url": "https://arxiv.org/abs/2612.04321v1",
       "source": "论文预印本：机器学习",
       "sourceId": "arxiv-cs-lg",
       "sourceType": "research",
       "language": "zh",
-      "publishedAt": "2026-12-02T18:46:04.000Z",
-      "summary": "这篇论文关注大语言模型、强化学习，用于跟踪人工智能前沿研究趋势。页面已将原始英文题名和摘要转写为中文要点，原文链接可能受网络环境影响。",
+      "publishedAt": "2026-12-02T18:47:33.000Z",
+      "summary": "这篇论文关注大语言模型、自然语言处理，用于跟踪人工智能前沿研究趋势。页面已将原始英文题名和摘要转写为中文要点，原文链接可能受网络环境影响。",
       "topics": [
         "模型发布",
         "产品应用",
@@ -1565,7 +1564,7 @@
         "算力芯片",
         "多模态"
       ],
-      "heat": 76,
+      "heat": 75,
       "image": ""
     },
     {
@@ -1653,20 +1652,21 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/AWS-logo-1024x648.jpg"
     },
     {
-      "id": "google-ai-blog-我们新模型训练控制面向服务",
-      "title": "我们新模型训练控制面向服务。",
-      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "id": "google-ai-blog-智能体软件工程",
+      "title": "智能体软件工程",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
       "source": "谷歌人工智能博客",
       "sourceId": "google-ai-blog",
       "sourceType": "official",
       "language": "zh",
-      "publishedAt": "2026-11-30T15:00:00.000Z",
-      "summary": "谷歌数据借助新人工智能训练，和。更新。",
+      "publishedAt": "2026-11-30T17:00:00.000Z",
+      "summary": "谷歌分享智能体和双子座模型 4 软件工程。",
       "topics": [
-        "模型发布"
+        "模型发布",
+        "产品应用"
       ],
-      "heat": 61,
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp"
+      "heat": 66,
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp"
     },
     {
       "id": "towards-data-science-工具呼吁更快-智能体",
@@ -1768,7 +1768,7 @@
         "模型发布",
         "多模态"
       ],
-      "heat": 81,
+      "heat": 80,
       "image": ""
     },
     {
@@ -1790,19 +1790,19 @@
       "image": ""
     },
     {
-      "id": "arxiv-cs-lg-论文新进展-模型评测-工程仿真方向研究",
-      "title": "论文新进展：模型评测、工程仿真方向研究",
-      "url": "https://arxiv.org/abs/2612.04313v1",
+      "id": "arxiv-cs-lg-论文新进展-大语言模型-强化学习方向研究",
+      "title": "论文新进展：大语言模型、强化学习方向研究",
+      "url": "https://arxiv.org/abs/2612.04319v1",
       "source": "论文预印本：机器学习",
       "sourceId": "arxiv-cs-lg",
       "sourceType": "research",
       "language": "zh",
-      "publishedAt": "2026-12-02T18:41:56.000Z",
-      "summary": "这篇论文关注模型评测、工程仿真，用于跟踪人工智能前沿研究趋势。页面已将原始英文题名和摘要转写为中文要点，原文链接可能受网络环境影响。",
+      "publishedAt": "2026-12-02T18:46:04.000Z",
+      "summary": "这篇论文关注大语言模型、强化学习，用于跟踪人工智能前沿研究趋势。页面已将原始英文题名和摘要转写为中文要点，原文链接可能受网络环境影响。",
       "topics": [
         "模型发布",
-        "研究论文",
-        "投融资"
+        "产品应用",
+        "研究论文"
       ],
       "heat": 77,
       "image": ""
@@ -1894,6 +1894,22 @@
       "image": ""
     },
     {
+      "id": "google-ai-blog-我们新模型训练控制面向服务",
+      "title": "我们新模型训练控制面向服务。",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "source": "谷歌人工智能博客",
+      "sourceId": "google-ai-blog",
+      "sourceType": "official",
+      "language": "zh",
+      "publishedAt": "2026-11-30T15:00:00.000Z",
+      "summary": "谷歌数据借助新人工智能训练，和。更新。",
+      "topics": [
+        "模型发布"
+      ],
+      "heat": 61,
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp"
+    },
+    {
       "id": "towards-data-science-代码模式-工具呼吁基准测试-16-工具",
       "title": "代码模式。工具呼吁基准测试 16，工具",
       "url": "https://towardsdatascience.com/code-mode-vs-tool-calling-benchmarks-find-a-16-tool-crossover/",
@@ -1923,7 +1939,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 86,
+      "heat": 85,
       "image": ""
     },
     {
@@ -1995,7 +2011,7 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 77,
+      "heat": 76,
       "image": ""
     },
     {
@@ -2012,7 +2028,7 @@
         "产品应用",
         "开源生态"
       ],
-      "heat": 60,
+      "heat": 59,
       "image": ""
     },
     {
@@ -2047,7 +2063,7 @@
         "算力芯片",
         "监管安全"
       ],
-      "heat": 71,
+      "heat": 70,
       "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61123-rrb-Building-Trust-in-the-Age-of-Agents-DEB36404-scaled.jpg"
     },
     {
@@ -2079,7 +2095,7 @@
       "topics": [
         "投融资"
       ],
-      "heat": 85,
+      "heat": 84,
       "image": ""
     },
     {
@@ -2097,7 +2113,7 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 99,
+      "heat": 98,
       "image": ""
     },
     {
@@ -2372,7 +2388,7 @@
       "topics": [
         "算力芯片"
       ],
-      "heat": 78,
+      "heat": 77,
       "image": ""
     },
     {
@@ -2461,7 +2477,7 @@
         "算力芯片",
         "研究论文"
       ],
-      "heat": 64,
+      "heat": 63,
       "image": ""
     },
     {
@@ -2495,7 +2511,7 @@
         "算力芯片",
         "监管安全"
       ],
-      "heat": 98,
+      "heat": 97,
       "image": ""
     },
     {
@@ -2513,7 +2529,7 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 92,
+      "heat": 91,
       "image": ""
     },
     {
@@ -2531,7 +2547,7 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 98,
+      "heat": 97,
       "image": ""
     },
     {
@@ -2549,7 +2565,7 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 91,
+      "heat": 90,
       "image": ""
     },
     {
@@ -2566,7 +2582,7 @@
         "产品应用",
         "多模态"
       ],
-      "heat": 85,
+      "heat": 84,
       "image": ""
     },
     {
