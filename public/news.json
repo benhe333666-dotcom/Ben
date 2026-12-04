@@ -1,45 +1,45 @@
 {
-  "generatedAt": "2026-12-04T23:20:08.558Z",
+  "generatedAt": "2026-12-04T23:49:33.533Z",
   "cadenceMinutes": 30,
-  "nextUpdateHint": "2026-12-04T23:30:00.000Z",
+  "nextUpdateHint": "2026-12-05T00:00:00.000Z",
   "stats": {
     "total": 140,
     "sourceCount": 26,
     "sourcesSucceeded": 25,
     "sourcesFailed": 1,
     "windowHours": 168,
-    "latestPublishedAt": "2026-12-04T22:52:03.000Z"
+    "latestPublishedAt": "2026-12-04T23:24:53.000Z"
   },
   "topics": [
     {
       "name": "产品应用",
-      "count": 69,
+      "count": 66,
       "heat": 78
     },
     {
       "name": "模型发布",
-      "count": 46,
+      "count": 45,
       "heat": 79
     },
     {
       "name": "算力芯片",
-      "count": 26,
-      "heat": 83
+      "count": 29,
+      "heat": 84
     },
     {
       "name": "研究论文",
-      "count": 23,
-      "heat": 80
-    },
-    {
-      "name": "监管安全",
-      "count": 18,
+      "count": 22,
       "heat": 79
     },
     {
+      "name": "监管安全",
+      "count": 20,
+      "heat": 80
+    },
+    {
       "name": "多模态",
-      "count": 17,
-      "heat": 82
+      "count": 16,
+      "heat": 80
     },
     {
       "name": "端侧智能",
@@ -49,22 +49,22 @@
     {
       "name": "人工智能动态",
       "count": 15,
-      "heat": 68
+      "heat": 67
     },
     {
       "name": "开源生态",
-      "count": 11,
-      "heat": 79
+      "count": 12,
+      "heat": 80
     },
     {
       "name": "投融资",
-      "count": 8,
-      "heat": 85
+      "count": 11,
+      "heat": 87
     },
     {
       "name": "机器人",
-      "count": 8,
-      "heat": 76
+      "count": 7,
+      "heat": 75
     }
   ],
   "sources": [
@@ -316,9 +316,9 @@
       "language": "zh",
       "originLanguage": "en",
       "ok": true,
-      "liveOk": true,
-      "fallback": false,
-      "fallbackReason": "",
+      "liveOk": false,
+      "fallback": true,
+      "fallbackReason": "live feed returned no usable items",
       "itemCount": 1,
       "displayedCount": 1,
       "latestFetchedAt": "2026-12-04T05:16:56.000Z",
@@ -448,9 +448,9 @@
       "fallback": false,
       "fallbackReason": "",
       "itemCount": 24,
-      "displayedCount": 9,
-      "latestFetchedAt": "2026-12-04T22:48:13.000Z",
-      "latestDisplayedAt": "2026-12-04T22:48:13.000Z"
+      "displayedCount": 8,
+      "latestFetchedAt": "2026-12-04T23:24:53.000Z",
+      "latestDisplayedAt": "2026-12-04T23:24:53.000Z"
     },
     {
       "id": "oschina",
@@ -480,15 +480,33 @@
       "fallback": false,
       "fallbackReason": "",
       "itemCount": 6,
-      "displayedCount": 5,
+      "displayedCount": 6,
       "latestFetchedAt": "2026-12-04T07:10:00.000Z",
       "latestDisplayedAt": "2026-12-04T07:10:00.000Z"
     }
   ],
   "failures": [
-    "reddit-artificial: HTTP 404"
+    "reddit-artificial: HTTP 429"
   ],
   "items": [
+    {
+      "id": "ithome-信息技术早报-1205-个人折价出售闲置物品无需缴纳个税-特斯拉入华在即-黄仁勋首次承认与英伟达高管有婚外情-一汽大众宝来被曝停",
+      "title": "信息技术早报 1205：个人折价出售闲置物品无需缴纳个税；特斯拉入华在即；黄仁勋首次承认与英伟达高管有婚外情；一汽大众宝来被曝停产停售。",
+      "url": "https://www.ithome.com/1/037/333.htm",
+      "source": "科技之家",
+      "sourceId": "ithome",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-04T23:24:53.000Z",
+      "summary": "“信息技术早报”时间，大家好，现在是 2026 年 12 月 5 日星期六，今天的重要科技资讯有：1。税务部门明确：个人折价出售闲置物品无需缴纳个税 12 月 4 日，税务部门发布 12366 热点问答，对通过“闲鱼”“转转”等二手物品销售平台交易的涉税问题作出解答，厘清个人闲置物品转让与经营性销售的纳税口径。>> 查看详情 2。“特斯拉辅助驾驶”中国道路实测视频上线官网：首……",
+      "topics": [
+        "产品应用",
+        "算力芯片",
+        "监管安全"
+      ],
+      "heat": 99,
+      "image": ""
+    },
     {
       "id": "ars-technica-ai-向客户-在-2027-需求智能体",
       "title": "向客户: 在 2027，需求智能体",
@@ -504,23 +522,6 @@
       ],
       "heat": 90,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/phone-agent-mannequin-1152x648.jpg"
-    },
-    {
-      "id": "ithome-谷歌开始面向手机推送安卓-18-1-代号",
-      "title": "谷歌开始面向手机推送安卓 18 1，代号“”",
-      "url": "https://www.ithome.com/1/037/322.htm",
-      "source": "科技之家",
-      "sourceId": "ithome",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-04T22:48:13.000Z",
-      "summary": "科技之家 12 月 5 日消息，谷歌现已开始面向手机推送安卓 18 1，较外界预期提前数月，让开发者和用户能够抢先体验下一代安卓系统。安卓 18 的内部代号为“”，取自亚洲传统甜点大福，通常指包裹甜馅的小型糯米糕，在日语中也有“大吉大利”的寓意。目前，安卓 18 1 引入的新功能主要面向开发者，谷歌计划会在第二或第三个测试版本中，逐步加入更多面向普通用户的功能和界面调整。本次……",
-      "topics": [
-        "产品应用",
-        "端侧智能"
-      ],
-      "heat": 92,
-      "image": ""
     },
     {
       "id": "techcrunch-ai-新增-100-十亿向面向芯片",
@@ -671,7 +672,7 @@
         "产品应用",
         "机器人"
       ],
-      "heat": 84,
+      "heat": 83,
       "image": ""
     },
     {
@@ -703,7 +704,7 @@
       "topics": [
         "模型发布"
       ],
-      "heat": 85,
+      "heat": 84,
       "image": ""
     },
     {
@@ -784,7 +785,7 @@
       "topics": [
         "算力芯片"
       ],
-      "heat": 81,
+      "heat": 80,
       "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC_DC_Gilad_Shainer_1.jpg"
     },
     {
@@ -802,7 +803,7 @@
         "研究论文",
         "多模态"
       ],
-      "heat": 77,
+      "heat": 76,
       "image": ""
     },
     {
@@ -852,7 +853,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 62,
+      "heat": 61,
       "image": ""
     },
     {
@@ -907,6 +908,22 @@
       "image": ""
     },
     {
+      "id": "ithome-欧盟反垄断负责人力挺数字税-对科技巨头而言只是小钱-却能帮我们发展技术",
+      "title": "欧盟反垄断负责人力挺数字税：对科技巨头而言只是小钱，却能帮我们发展技术",
+      "url": "https://www.ithome.com/1/037/331.htm",
+      "source": "科技之家",
+      "sourceId": "ithome",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-04T23:21:15.000Z",
+      "summary": "科技之家 12 月 5 日消息，据路透社 4 日报道，欧盟反垄断事务负责人特雷莎 · 里韦拉力挺针对大型科技公司的数字税提案。她认为，这笔税款对科技巨头而言微不足道，却有望为欧洲技术投资提供助力。欧洲理事会主席安东尼奥 · 科斯塔上个月重提欧盟委员会 2018 年提出的数字税方案。目前，欧盟各国政府正考虑将其作为一项新的收入来源，为欧盟政策提供资金。欧盟各国对数字税意见不一。……",
+      "topics": [
+        "投融资"
+      ],
+      "heat": 87,
+      "image": ""
+    },
+    {
       "id": "techcrunch-ai-开放人工智能公司-研究",
       "title": "开放人工智能公司，研究",
       "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
@@ -935,26 +952,8 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 88,
+      "heat": 87,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg"
-    },
-    {
-      "id": "ithome-微软推出智能副驾代码预览版-普通人也能为自己人工智能定制专属小工具",
-      "title": "微软推出智能副驾代码预览版：普通人也能为自己人工智能定制专属小工具",
-      "url": "https://www.ithome.com/1/037/319.htm",
-      "source": "科技之家",
-      "sourceId": "ithome",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-04T18:08:42.000Z",
-      "summary": "科技之家 12 月 5 日消息，微软昨天（12 月 4 日）发布博文，宣布面向美国和加拿大地区的视窗系统项目成员推出智能副驾代码（预览版） 功能，该功能内置在视窗系统智能副驾应用中，用户通过自然语言描述需求即可在本地电脑上自动生成对应工具，无需任何编程经验。此前微软已向部分视窗系统小范围推送该功能，本周开始正式面向美加地区、使用个人微软账户且订阅了微软 365 或专业版的用户……",
-      "topics": [
-        "产品应用",
-        "监管安全",
-        "端侧智能"
-      ],
-      "heat": 99,
-      "image": ""
     },
     {
       "id": "the-decoder-实验室推出-3-1-图像借助-1-在-0-015",
@@ -1004,7 +1003,7 @@
         "算力芯片",
         "机器人"
       ],
-      "heat": 89,
+      "heat": 88,
       "image": ""
     },
     {
@@ -1022,7 +1021,7 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 97,
+      "heat": 96,
       "image": ""
     },
     {
@@ -1038,7 +1037,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 76,
+      "heat": 75,
       "image": ""
     },
     {
@@ -1058,6 +1057,23 @@
       "image": ""
     },
     {
+      "id": "cnblogs-news-抖音官方推出命令行工具-让人工智能智能体代发作品-替用户评论",
+      "title": "抖音官方推出命令行工具：让人工智能智能体代发作品、替用户评论",
+      "url": "https://news.cnblogs.com/n/847307/",
+      "source": "博客园新闻",
+      "sourceId": "cnblogs-news",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-04T06:44:00.000Z",
+      "summary": "12 月 4 日消息，抖音开放平台 12 月 3 日宣布推出官方命令行工具（ ），开放抖音、人工智能分身和兴趣卡三项能力。该工具允许用户将抖音账号接入人工智能智能体，通过自然语言指令完成作品分析、视频投稿、评论互动等操作。该工具还提供人工智能本文链接",
+      "topics": [
+        "产品应用",
+        "多模态"
+      ],
+      "heat": 76,
+      "image": ""
+    },
+    {
       "id": "qbitai-豆包工作人工智能同事来了-进通讯录-走审批-团队共用的领先形态长这样",
       "title": "豆包工作人工智能同事来了！进通讯录、走审批，团队共用的领先形态长这样",
       "url": "https://www.qbitai.com/2026/12/514978.html",
@@ -1071,22 +1087,6 @@
         "人工智能动态"
       ],
       "heat": 76,
-      "image": ""
-    },
-    {
-      "id": "cnblogs-news-字节朱文佳回应-为何不蒸馏",
-      "title": "字节朱文佳回应“为何不蒸馏”",
-      "url": "https://news.cnblogs.com/n/847300/",
-      "source": "博客园新闻",
-      "sourceId": "cnblogs-news",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-04T05:53:00.000Z",
-      "summary": "12 月 4 日消息，据此前报道，今年 7 月，字节跳动创始人张一鸣在团队全体会议上明确表示，即使意味着暂时落后于竞争对手，公司也不会依赖人工智能蒸馏技术来改进其模型。据智能涌现报道，字节跳动管理层朱文佳昨天（3 日）在 2026 字节跳动本文链接",
-      "topics": [
-        "人工智能动态"
-      ],
-      "heat": 71,
       "image": ""
     },
     {
@@ -1106,6 +1106,22 @@
       "image": ""
     },
     {
+      "id": "openai-news-3-在-2-借助智能编程工具",
+      "title": "3 在 2 借助智能编程工具",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "source": "开放人工智能公司",
+      "sourceId": "openai-news",
+      "sourceType": "official",
+      "language": "zh",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "summary": "使用智能编程工具向构建和规模人工智能平台帮助员工答案，面向会议，交付代码，和。",
+      "topics": [
+        "人工智能动态"
+      ],
+      "heat": 75,
+      "image": ""
+    },
+    {
       "id": "nvidia-blog-向-英伟达和在数据中心借助",
       "title": "向 : 英伟达和在数据中心借助",
       "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
@@ -1118,7 +1134,7 @@
       "topics": [
         "算力芯片"
       ],
-      "heat": 81,
+      "heat": 80,
       "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61104-rrb-powering-ai-factories-unlocking_SSA03486-scaled.jpg"
     },
     {
@@ -1136,7 +1152,7 @@
         "研究论文",
         "开源生态"
       ],
-      "heat": 77,
+      "heat": 76,
       "image": ""
     },
     {
@@ -1171,7 +1187,7 @@
         "模型发布",
         "端侧智能"
       ],
-      "heat": 73,
+      "heat": 72,
       "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/MedGemma2Figure1-OverviewCapabilities.png"
     },
     {
@@ -1191,23 +1207,6 @@
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp"
     },
     {
-      "id": "openai-news-和开放人工智能公司构建向保障安全工作流",
-      "title": "和开放人工智能公司构建向保障安全工作流",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "source": "开放人工智能公司",
-      "sourceId": "openai-news",
-      "sourceType": "official",
-      "language": "zh",
-      "publishedAt": "2026-12-03T14:00:00.000Z",
-      "summary": "企业上下文借助开放人工智能公司向自动化和指南。",
-      "topics": [
-        "监管安全",
-        "投融资"
-      ],
-      "heat": 80,
-      "image": ""
-    },
-    {
       "id": "mit-tech-review-ai-构建面向模式人工智能",
       "title": "构建面向模式人工智能",
       "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
@@ -1220,7 +1219,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 62,
+      "heat": 61,
       "image": ""
     },
     {
@@ -1275,6 +1274,24 @@
       "image": ""
     },
     {
+      "id": "ithome-开放人工智能公司布罗克曼内部发话-公司上市前要-向钱看",
+      "title": "开放人工智能公司布罗克曼内部发话：公司上市前要“向钱看”",
+      "url": "https://www.ithome.com/1/037/328.htm",
+      "source": "科技之家",
+      "sourceId": "ithome",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-04T23:11:04.000Z",
+      "summary": "科技之家 12 月 5 日消息，彭博社今天（12 月 5 日）发布博文，报道称开放人工智能公司总裁格雷格 · 布罗克曼（ ）当地时间本周四（12 月 3 日）向员工发送备忘录，表示公司将在首次公开募股上市前调整重心，不再把用户数量作为最重要的指标，转而优先推动近期营收增长，并将其作为“北极星”指标。科技之家注：“北极星指标”（ ）是企业管理里的常用说法，指一家公司在特定阶段最……",
+      "topics": [
+        "模型发布",
+        "监管安全",
+        "投融资"
+      ],
+      "heat": 99,
+      "image": ""
+    },
+    {
       "id": "ars-technica-ai-机器人和",
       "title": "机器人和",
       "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
@@ -1287,7 +1304,7 @@
       "topics": [
         "机器人"
       ],
-      "heat": 86,
+      "heat": 85,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg"
     },
     {
@@ -1306,22 +1323,6 @@
         "研究论文"
       ],
       "heat": 99,
-      "image": ""
-    },
-    {
-      "id": "ithome-拉瑞安新作-神界-设计细节公开-玩家行动将改变整个世界-衬托得-博德之门-3-像线性游戏",
-      "title": "拉瑞安新作《神界》设计细节公开：玩家行动将改变整个世界，衬托得《博德之门 3》像线性游戏",
-      "url": "https://www.ithome.com/1/037/315.htm",
-      "source": "科技之家",
-      "sourceId": "ithome",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-04T16:02:40.000Z",
-      "summary": "科技之家 12 月 5 日消息，拉瑞安工作室正在为新作《神界》（）打造更加开放、复杂的世界交互系统。拉瑞安创始人兼首席执行官斯温 · 文克（ ）表示，相比此前的《博德之门 3》，《神界》的世界设计将更加自由，玩家的行动甚至可能改变整个游戏世界。在电脑举办的电脑：2026 活动中、编剧总监和艺术总监分享了《神界》的最新开发细节。他们表示，团队希望让《博德之门 3》看起来都像是一……",
-      "topics": [
-        "端侧智能"
-      ],
-      "heat": 81,
       "image": ""
     },
     {
@@ -1353,7 +1354,7 @@
       "topics": [
         "多模态"
       ],
-      "heat": 81,
+      "heat": 80,
       "image": ""
     },
     {
@@ -1389,7 +1390,7 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 96,
+      "heat": 95,
       "image": ""
     },
     {
@@ -1410,17 +1411,17 @@
       "image": ""
     },
     {
-      "id": "cnblogs-news-马斯克股东大会放狠话-机器人将撑起特斯拉80-收入-汽车不再是主角",
-      "title": "马斯克股东大会放狠话！机器人将撑起特斯拉80%收入，汽车不再是主角",
-      "url": "https://news.cnblogs.com/n/847297/",
+      "id": "cnblogs-news-字节朱文佳回应-为何不蒸馏",
+      "title": "字节朱文佳回应“为何不蒸馏”",
+      "url": "https://news.cnblogs.com/n/847300/",
       "source": "博客园新闻",
       "sourceId": "cnblogs-news",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-04T05:41:00.000Z",
-      "summary": "作者｜乌拉编辑｜定西 “ '，我们不想要《终结者》，我们想要《星际迷航》。” 这不仅是马斯克对于人工智能未来的愿景，更表达他对特斯拉下一步发展的野心。在当地时间 12 月 3 日，特斯拉召开 2026 年度股东大会本文链接",
+      "publishedAt": "2026-12-04T05:53:00.000Z",
+      "summary": "12 月 4 日消息，据此前报道，今年 7 月，字节跳动创始人张一鸣在团队全体会议上明确表示，即使意味着暂时落后于竞争对手，公司也不会依赖人工智能蒸馏技术来改进其模型。据智能涌现报道，字节跳动管理层朱文佳昨天（3 日）在 2026 字节跳动本文链接",
       "topics": [
-        "机器人"
+        "人工智能动态"
       ],
       "heat": 71,
       "image": ""
@@ -1456,7 +1457,7 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 77,
+      "heat": 76,
       "image": ""
     },
     {
@@ -1490,7 +1491,7 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 81,
+      "heat": 80,
       "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/Stanwyck-Quantum_1920x1080.png"
     },
     {
@@ -1511,6 +1512,23 @@
       "image": ""
     },
     {
+      "id": "openai-news-和开放人工智能公司构建向保障安全工作流",
+      "title": "和开放人工智能公司构建向保障安全工作流",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "source": "开放人工智能公司",
+      "sourceId": "openai-news",
+      "sourceType": "official",
+      "language": "zh",
+      "publishedAt": "2026-12-03T14:00:00.000Z",
+      "summary": "企业上下文借助开放人工智能公司向自动化和指南。",
+      "topics": [
+        "监管安全",
+        "投融资"
+      ],
+      "heat": 80,
+      "image": ""
+    },
+    {
       "id": "google-ai-blog-3-双子座模型-和向",
       "title": "3 双子座模型，和向",
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
@@ -1525,23 +1543,6 @@
       ],
       "heat": 74,
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp"
-    },
-    {
-      "id": "openai-news-需求面向智能",
-      "title": "需求面向智能",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "source": "开放人工智能公司",
-      "sourceId": "openai-news",
-      "sourceType": "official",
-      "language": "zh",
-      "publishedAt": "2026-12-02T20:00:00.000Z",
-      "summary": "开放人工智能公司研究企业使用推理能力模型和和。",
-      "topics": [
-        "模型发布",
-        "研究论文"
-      ],
-      "heat": 68,
-      "image": ""
     },
     {
       "id": "towards-data-science-人工智能视频作为音频",
@@ -1629,6 +1630,23 @@
       "image": ""
     },
     {
+      "id": "ithome-谷歌开始面向手机推送安卓-18-1-代号",
+      "title": "谷歌开始面向手机推送安卓 18 1，代号“”",
+      "url": "https://www.ithome.com/1/037/322.htm",
+      "source": "科技之家",
+      "sourceId": "ithome",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-04T22:48:13.000Z",
+      "summary": "科技之家 12 月 5 日消息，谷歌现已开始面向手机推送安卓 18 1，较外界预期提前数月，让开发者和用户能够抢先体验下一代安卓系统。安卓 18 的内部代号为“”，取自亚洲传统甜点大福，通常指包裹甜馅的小型糯米糕，在日语中也有“大吉大利”的寓意。目前，安卓 18 1 引入的新功能主要面向开发者，谷歌计划会在第二或第三个测试版本中，逐步加入更多面向普通用户的功能和界面调整。本次……",
+      "topics": [
+        "产品应用",
+        "端侧智能"
+      ],
+      "heat": 92,
+      "image": ""
+    },
+    {
       "id": "the-decoder-欧盟和重要推出芯片和人工智能向回顾借助和",
       "title": "欧盟和重要推出芯片和人工智能向回顾借助和",
       "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
@@ -1644,24 +1662,6 @@
         "算力芯片"
       ],
       "heat": 99,
-      "image": ""
-    },
-    {
-      "id": "ithome-人工智能陪伴机器人走向实体化-中国工厂竞逐-情感陪伴-新市场",
-      "title": "人工智能陪伴机器人走向实体化：中国工厂竞逐“情感陪伴”新市场",
-      "url": "https://www.ithome.com/1/037/311.htm",
-      "source": "科技之家",
-      "sourceId": "ithome",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-04T15:37:55.000Z",
-      "summary": "科技之家 12 月 4 日消息，据彭博社今日报道，人工智能正被引入机器人伴侣领域。越来越多用户不再只把这类产品视为满足亲密需求的对象，而是将其当作可以聊天、陪伴和分享情绪的角色。经过十多年对硅胶和塑料躯体的打磨，中国工厂正在为人偶加入人工智能、仿生和传感器技术，推动产品向“陪伴机器人”方向演进。其中部分基础款产品通常内置语音模块，可进行人工智能聊天，但对话仍略显生硬；较先进的……",
-      "topics": [
-        "产品应用",
-        "研究论文",
-        "多模态"
-      ],
-      "heat": 91,
       "image": ""
     },
     {
@@ -1696,7 +1696,7 @@
         "多模态",
         "端侧智能"
       ],
-      "heat": 82,
+      "heat": 81,
       "image": ""
     },
     {
@@ -1717,19 +1717,19 @@
       "image": ""
     },
     {
-      "id": "cnblogs-news-美图秀秀人工智能形象照登多国应用商店榜首",
-      "title": "美图秀秀人工智能形象照登多国应用商店榜首",
-      "url": "https://news.cnblogs.com/n/847298/",
+      "id": "cnblogs-news-马斯克股东大会放狠话-机器人将撑起特斯拉80-收入-汽车不再是主角",
+      "title": "马斯克股东大会放狠话！机器人将撑起特斯拉80%收入，汽车不再是主角",
+      "url": "https://news.cnblogs.com/n/847297/",
       "source": "博客园新闻",
       "sourceId": "cnblogs-news",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-04T05:38:00.000Z",
-      "summary": "12 月 4 日消息，近日，在泰国水灯节的节日氛围带动下，中国人工智能应用美图秀秀再度走红东南亚，先后取得泰国、越南、马来西亚的应用分类榜第一以及越南、马来西亚的谷歌分类榜第一。（易智） 本文链接",
+      "publishedAt": "2026-12-04T05:41:00.000Z",
+      "summary": "作者｜乌拉编辑｜定西 “ '，我们不想要《终结者》，我们想要《星际迷航》。” 这不仅是马斯克对于人工智能未来的愿景，更表达他对特斯拉下一步发展的野心。在当地时间 12 月 3 日，特斯拉召开 2026 年度股东大会本文链接",
       "topics": [
-        "产品应用"
+        "机器人"
       ],
-      "heat": 79,
+      "heat": 71,
       "image": ""
     },
     {
@@ -1745,7 +1745,7 @@
       "topics": [
         "机器人"
       ],
-      "heat": 74,
+      "heat": 73,
       "image": ""
     },
     {
@@ -1761,7 +1761,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 70,
+      "heat": 69,
       "image": ""
     },
     {
@@ -1777,7 +1777,7 @@
       "topics": [
         "投融资"
       ],
-      "heat": 78,
+      "heat": 77,
       "image": ""
     },
     {
@@ -1794,7 +1794,7 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 74,
+      "heat": 73,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/aitoys-1152x648.webp"
     },
     {
@@ -1830,7 +1830,7 @@
         "产品应用",
         "研究论文"
       ],
-      "heat": 85,
+      "heat": 84,
       "image": ""
     },
     {
@@ -1868,18 +1868,18 @@
       "image": ""
     },
     {
-      "id": "openai-news-开放人工智能公司发布人工智能相关动态",
-      "title": "开放人工智能公司发布人工智能相关动态。",
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "id": "openai-news-需求面向智能",
+      "title": "需求面向智能",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
       "source": "开放人工智能公司",
       "sourceId": "openai-news",
       "sourceType": "official",
       "language": "zh",
-      "publishedAt": "2026-12-02T08:00:00.000Z",
-      "summary": "亚马逊，人工智能安全公司，苹果，谷歌，微软，开放人工智能公司，和。呼吁面向更快采用。",
+      "publishedAt": "2026-12-02T20:00:00.000Z",
+      "summary": "开放人工智能公司研究企业使用推理能力模型和和。",
       "topics": [
-        "产品应用",
-        "监管安全"
+        "模型发布",
+        "研究论文"
       ],
       "heat": 68,
       "image": ""
@@ -1950,6 +1950,24 @@
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp"
     },
     {
+      "id": "ithome-微软推出智能副驾代码预览版-普通人也能为自己人工智能定制专属小工具",
+      "title": "微软推出智能副驾代码预览版：普通人也能为自己人工智能定制专属小工具",
+      "url": "https://www.ithome.com/1/037/319.htm",
+      "source": "科技之家",
+      "sourceId": "ithome",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-04T18:08:42.000Z",
+      "summary": "科技之家 12 月 5 日消息，微软昨天（12 月 4 日）发布博文，宣布面向美国和加拿大地区的视窗系统项目成员推出智能副驾代码（预览版） 功能，该功能内置在视窗系统智能副驾应用中，用户通过自然语言描述需求即可在本地电脑上自动生成对应工具，无需任何编程经验。此前微软已向部分视窗系统小范围推送该功能，本周开始正式面向美加地区、使用个人微软账户且订阅了微软 365 或专业版的用户……",
+      "topics": [
+        "产品应用",
+        "监管安全",
+        "端侧智能"
+      ],
+      "heat": 99,
+      "image": ""
+    },
+    {
       "id": "the-decoder-法案人工智能和人工智能代码保障安全",
       "title": "法案人工智能和人工智能代码保障安全",
       "url": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/",
@@ -1963,23 +1981,7 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 88,
-      "image": ""
-    },
-    {
-      "id": "ithome-马斯克再次点赞中国制造-中国非常了不起-推荐大家去中国看看",
-      "title": "马斯克再次点赞中国制造：中国非常了不起，推荐大家去中国看看",
-      "url": "https://www.ithome.com/1/037/289.htm",
-      "source": "科技之家",
-      "sourceId": "ithome",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-04T14:15:23.000Z",
-      "summary": "科技之家 12 月 4 日消息，特斯拉首席执行官埃隆 · 马斯克于当地时间 12 月 3 日在特斯拉年度股东大会上公开称赞中国制造业，表示中国在机器人规模化生产方面具有明显优势。他表示，目前自己还不知道中国以外有哪家公司能够实现机器人生产规模化，中国非常擅长制造业，而且制造业在中国受到高度重视。马斯克表示：“我想说清楚，我非常欣赏中国，中国非常了不起，我推荐大家去中国看看，那……",
-      "topics": [
-        "机器人"
-      ],
-      "heat": 80,
+      "heat": 87,
       "image": ""
     },
     {
@@ -2015,7 +2017,7 @@
         "研究论文",
         "多模态"
       ],
-      "heat": 87,
+      "heat": 86,
       "image": ""
     },
     {
@@ -2031,25 +2033,23 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 72,
+      "heat": 71,
       "image": ""
     },
     {
-      "id": "cnblogs-news-数学界震荡-70年不变子空间难题迎来克劳德模型反例",
-      "title": "数学界震荡！70年不变子空间难题迎来克劳德模型反例",
-      "url": "https://news.cnblogs.com/n/847296/",
+      "id": "cnblogs-news-美图秀秀人工智能形象照登多国应用商店榜首",
+      "title": "美图秀秀人工智能形象照登多国应用商店榜首",
+      "url": "https://news.cnblogs.com/n/847298/",
       "source": "博客园新闻",
       "sourceId": "cnblogs-news",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-04T05:33:00.000Z",
-      "summary": "作者｜木槿人工智能又来冲击数学界了！12 月 3 日，人工智能安全公司官宣，克劳德模型构造出了反例，撼动了困扰学界七十多年的希尔伯特空间不变子空间问题。这篇短短五页的论文，署名只有克劳德模型，没有人类作者。以前做数学研究，都是数学家慢慢摸索思路、一步步推导证明。现在反过来了。人工智能本文链接",
+      "publishedAt": "2026-12-04T05:38:00.000Z",
+      "summary": "12 月 4 日消息，近日，在泰国水灯节的节日氛围带动下，中国人工智能应用美图秀秀再度走红东南亚，先后取得泰国、越南、马来西亚的应用分类榜第一以及越南、马来西亚的谷歌分类榜第一。（易智） 本文链接",
       "topics": [
-        "模型发布",
-        "监管安全",
-        "研究论文"
+        "产品应用"
       ],
-      "heat": 89,
+      "heat": 79,
       "image": ""
     },
     {
@@ -2097,7 +2097,7 @@
       "topics": [
         "算力芯片"
       ],
-      "heat": 76,
+      "heat": 75,
       "image": ""
     },
     {
@@ -2135,18 +2135,18 @@
       "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/DAN17063-scaled.jpg"
     },
     {
-      "id": "openai-news-开放人工智能公司和扩展向带来工作流向智能聊天助手和",
-      "title": "开放人工智能公司和扩展向带来工作流向智能聊天助手和",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "id": "openai-news-开放人工智能公司发布人工智能相关动态",
+      "title": "开放人工智能公司发布人工智能相关动态。",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
       "source": "开放人工智能公司",
       "sourceId": "openai-news",
       "sourceType": "official",
       "language": "zh",
-      "publishedAt": "2026-12-02T01:05:00.000Z",
-      "summary": "开放人工智能公司和扩展向带来，和工作流向智能聊天助手和更新。",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "summary": "亚马逊，人工智能安全公司，苹果，谷歌，微软，开放人工智能公司，和。呼吁面向更快采用。",
       "topics": [
-        "模型发布",
-        "产品应用"
+        "产品应用",
+        "监管安全"
       ],
       "heat": 68,
       "image": ""
@@ -2234,21 +2234,20 @@
       "image": ""
     },
     {
-      "id": "ithome-谷歌更新双子座模型接口-会话中动态更新指令-兼顾提示缓存有效性",
-      "title": "谷歌更新双子座模型接口：会话中动态更新指令，兼顾提示缓存有效性",
-      "url": "https://www.ithome.com/1/037/286.htm",
+      "id": "ithome-黄仁勋证实其婚外情-女主-黄乐曾向英伟达求职-但最终未获录用",
+      "title": "黄仁勋证实其婚外情“女主”黄乐曾向英伟达求职，但最终未获录用",
+      "url": "https://www.ithome.com/1/037/316.htm",
       "source": "科技之家",
       "sourceId": "ithome",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-04T14:08:20.000Z",
-      "summary": "科技之家 12 月 4 日消息，谷歌宣布已在双子座模型接口中推出会话中途修改系统指令和工具列表的功能，目前暂处于预览阶段。开发者可以在智能体运行过程中的任意一轮添加新的系统指令，或动态调整模型可调用的工具，无需重新处理此前的完整对话历史，也不会因此产生额外的历史上下文处理成本。在此次更新之前，长时间运行的人工智能智能体如果需要调整行为规则，通常有两种方式：一是将新指令作为用户……",
+      "publishedAt": "2026-12-04T16:26:04.000Z",
+      "summary": "科技之家 12 月 5 日消息，英伟达首席执行官黄仁勋当地时间 12 月 3 日出席美国参议院银行委员会听证会时，证实黄乐（ ）曾在两人婚外关系结束后向英伟达寻求工作机会。黄仁勋表示，黄乐提出与其团队会面、介绍自己的想法，黄仁勋将其提议转交公司团队，但团队评估后最终决定不予录用。据新闻报道，共和党参议员戴夫 · 麦考密克在听证会上询问黄仁勋，黄乐求职时两人的关系是否已经结束，……",
       "topics": [
-        "模型发布",
-        "产品应用",
-        "多模态"
+        "算力芯片",
+        "开源生态"
       ],
-      "heat": 98,
+      "heat": 94,
       "image": ""
     },
     {
@@ -2287,6 +2286,24 @@
       "image": ""
     },
     {
+      "id": "cnblogs-news-数学界震荡-70年不变子空间难题迎来克劳德模型反例",
+      "title": "数学界震荡！70年不变子空间难题迎来克劳德模型反例",
+      "url": "https://news.cnblogs.com/n/847296/",
+      "source": "博客园新闻",
+      "sourceId": "cnblogs-news",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-04T05:33:00.000Z",
+      "summary": "作者｜木槿人工智能又来冲击数学界了！12 月 3 日，人工智能安全公司官宣，克劳德模型构造出了反例，撼动了困扰学界七十多年的希尔伯特空间不变子空间问题。这篇短短五页的论文，署名只有克劳德模型，没有人类作者。以前做数学研究，都是数学家慢慢摸索思路、一步步推导证明。现在反过来了。人工智能本文链接",
+      "topics": [
+        "模型发布",
+        "监管安全",
+        "研究论文"
+      ],
+      "heat": 88,
+      "image": ""
+    },
+    {
       "id": "oschina-相关型号发布-2-74-万亿参数的原生多模态模型",
       "title": "相关型号发布，2.74 万亿参数的原生多模态模型",
       "url": "https://www.oschina.net/news/504057/minimax-m4",
@@ -2319,7 +2336,7 @@
         "算力芯片",
         "投融资"
       ],
-      "heat": 89,
+      "heat": 88,
       "image": ""
     },
     {
@@ -2369,7 +2386,7 @@
       "topics": [
         "算力芯片"
       ],
-      "heat": 74,
+      "heat": 73,
       "image": ""
     },
     {
@@ -2385,7 +2402,7 @@
       "topics": [
         "模型发布"
       ],
-      "heat": 70,
+      "heat": 69,
       "image": ""
     },
     {
@@ -2407,18 +2424,18 @@
       "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC-DC-Lebaredian-1-1-scaled.jpg"
     },
     {
-      "id": "openai-news-带来开放人工智能公司进入安全",
-      "title": "带来开放人工智能公司进入安全",
-      "url": "https://openai.com/business/customer-stories/godaddy",
+      "id": "openai-news-开放人工智能公司和扩展向带来工作流向智能聊天助手和",
+      "title": "开放人工智能公司和扩展向带来工作流向智能聊天助手和",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
       "source": "开放人工智能公司",
       "sourceId": "openai-news",
       "sourceType": "official",
       "language": "zh",
-      "publishedAt": "2026-12-02T00:00:00.000Z",
-      "summary": "使用开放人工智能公司向加速代码评测和，强化，和安全进入产品。",
+      "publishedAt": "2026-12-02T01:05:00.000Z",
+      "summary": "开放人工智能公司和扩展向带来，和工作流向智能聊天助手和更新。",
       "topics": [
-        "产品应用",
-        "监管安全"
+        "模型发布",
+        "产品应用"
       ],
       "heat": 68,
       "image": ""
@@ -2489,19 +2506,19 @@
       "image": ""
     },
     {
-      "id": "ithome-小米-原神全新联动官宣-预计为小米手环-11",
-      "title": "小米 × 原神全新联动官宣，预计为小米手环 11",
-      "url": "https://www.ithome.com/1/037/285.htm",
+      "id": "ithome-拉瑞安新作-神界-设计细节公开-玩家行动将改变整个世界-衬托得-博德之门-3-像线性游戏",
+      "title": "拉瑞安新作《神界》设计细节公开：玩家行动将改变整个世界，衬托得《博德之门 3》像线性游戏",
+      "url": "https://www.ithome.com/1/037/315.htm",
       "source": "科技之家",
       "sourceId": "ithome",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-04T13:57:19.000Z",
-      "summary": "科技之家 12 月 4 日消息，小米 × 原神今日官宣联动，更多联动信息将在后续发布中解锁。官方暂未公布联动新品的具体信息，不过小米商城已经上架小米手环 11（小米 × 原神）商品页面。科技之家注意到，小米手环 11 于今年 9 月发布，提供标准版、版、陶瓷版、全金属版等多个版本，首销到手价 289 元起。全新小米手环 11 的机身采用 2 毫米超窄四等边设计，配有 1.72……",
+      "publishedAt": "2026-12-04T16:02:40.000Z",
+      "summary": "科技之家 12 月 5 日消息，拉瑞安工作室正在为新作《神界》（）打造更加开放、复杂的世界交互系统。拉瑞安创始人兼首席执行官斯温 · 文克（ ）表示，相比此前的《博德之门 3》，《神界》的世界设计将更加自由，玩家的行动甚至可能改变整个游戏世界。在电脑举办的电脑：2026 活动中、编剧总监和艺术总监分享了《神界》的最新开发细节。他们表示，团队希望让《博德之门 3》看起来都像是一……",
       "topics": [
-        "人工智能动态"
+        "端侧智能"
       ],
-      "heat": 79,
+      "heat": 81,
       "image": ""
     },
     {
@@ -2519,7 +2536,7 @@
         "多模态",
         "端侧智能"
       ],
-      "heat": 90,
+      "heat": 89,
       "image": ""
     },
     {
@@ -2602,22 +2619,22 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 62,
+      "heat": 61,
       "image": ""
     },
     {
-      "id": "openai-news-构建软件作为产品",
-      "title": "构建软件作为产品",
-      "url": "https://openai.com/business/customer-stories/momentic",
+      "id": "openai-news-带来开放人工智能公司进入安全",
+      "title": "带来开放人工智能公司进入安全",
+      "url": "https://openai.com/business/customer-stories/godaddy",
       "source": "开放人工智能公司",
       "sourceId": "openai-news",
       "sourceType": "official",
       "language": "zh",
       "publishedAt": "2026-12-02T00:00:00.000Z",
-      "summary": "和，智能体工作流，应用，和，工程师向构建。",
+      "summary": "使用开放人工智能公司向加速代码评测和，强化，和安全进入产品。",
       "topics": [
-        "模型发布",
-        "产品应用"
+        "产品应用",
+        "监管安全"
       ],
       "heat": 68,
       "image": ""
@@ -2672,19 +2689,20 @@
       "image": ""
     },
     {
-      "id": "ithome-腾讯向员工致歉-取消对外部模型额度比例限制-承认前期调研不充分",
-      "title": "腾讯向员工致歉：取消对外部模型额度比例限制，承认前期调研不充分",
-      "url": "https://www.ithome.com/1/037/284.htm",
+      "id": "ithome-美股科技股现抛售潮-英伟达-博通-英特尔等芯片股集体跌超-8",
+      "title": "美股科技股现抛售潮，英伟达、博通、英特尔等芯片股集体跌超 8%",
+      "url": "https://www.ithome.com/1/037/313.htm",
       "source": "科技之家",
       "sourceId": "ithome",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-04T13:56:46.000Z",
-      "summary": "科技之家 12 月 4 日消息，据新浪科技报道，今日，腾讯在乐问发帖表示，取消此前词元额度试点的通知，宣布从 12 月 7 日起取消对外部模型额度比例的限制。此前，腾讯发送通知称，从 2027 年 1 月 1 日开始，所有员工默认使用相关型号模型，如果需要使用外部模型，需要额外申请外部模型额度。科技之家附通知原文：各位同事，大家好：上周四我们和大家聊了，词元额度试点方案，一周……",
+      "publishedAt": "2026-12-04T15:59:25.000Z",
+      "summary": "科技之家 12 月 4 日消息，美股科技股及半导体板块今日遭遇明显抛售。在英伟达因可能推迟提交季度相关型号文件的消息承压而开盘下跌 9% 后、博通、英特尔等芯片股也同步走低，一度跌超 8% 以上，费城半导体指数下跌 7.03%。科技之家注意到，英伟达股价当日大幅下跌后，博通、等人工智能相关企业股价也出现下跌。美联社指出，投资者对人工智能领域巨额投入能否带来足够回报的担忧，进一……",
       "topics": [
-        "产品应用"
+        "算力芯片",
+        "投融资"
       ],
-      "heat": 79,
+      "heat": 94,
       "image": ""
     },
     {
@@ -2702,7 +2720,7 @@
         "监管安全",
         "研究论文"
       ],
-      "heat": 98,
+      "heat": 97,
       "image": ""
     },
     {
@@ -2777,15 +2795,15 @@
       "image": ""
     },
     {
-      "id": "openai-news-带来向在智能聊天助手",
-      "title": "带来向在智能聊天助手",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "id": "openai-news-构建软件作为产品",
+      "title": "构建软件作为产品",
+      "url": "https://openai.com/business/customer-stories/momentic",
       "source": "开放人工智能公司",
       "sourceId": "openai-news",
       "sourceType": "official",
       "language": "zh",
       "publishedAt": "2026-12-02T00:00:00.000Z",
-      "summary": "现已可用借助智能聊天助手。助手任务，应用，和帮助在和在。",
+      "summary": "和，智能体工作流，应用，和，工程师向构建。",
       "topics": [
         "模型发布",
         "产品应用"
@@ -2825,22 +2843,6 @@
         "人工智能动态"
       ],
       "heat": 49,
-      "image": ""
-    },
-    {
-      "id": "ithome-小米汽车-相关型号小米超强钢已在全系车型量产应用-相关型号在路上",
-      "title": "小米汽车：相关型号小米超强钢已在全系车型量产应用，相关型号在路上",
-      "url": "https://www.ithome.com/1/037/282.htm",
-      "source": "科技之家",
-      "sourceId": "ithome",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-04T13:48:01.000Z",
-      "summary": "科技之家 12 月 4 日消息，12 月 4 日，小米汽车在官方微博披露，中国汽车工程学会已组织专题科技成果评价，相关型号/相关型号小米超强钢与高韧性超强钢的项目技术成果被评价为具有原创性、达到国际领先水平。据官方公布信息，此次评价由干勇院士领衔的 11 位院士及行业专家参与，专家组一致认为，上述项目技术成果具有原创性，达到国际领先水平。小米汽车同时表示，依据干勇院士的表态，……",
-      "topics": [
-        "产品应用"
-      ],
-      "heat": 79,
       "image": ""
     }
   ]
