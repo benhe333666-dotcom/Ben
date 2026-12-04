@@ -1,44 +1,49 @@
 {
-  "generatedAt": "2026-12-04T22:49:23.569Z",
+  "generatedAt": "2026-12-04T23:20:08.558Z",
   "cadenceMinutes": 30,
-  "nextUpdateHint": "2026-12-04T23:00:00.000Z",
+  "nextUpdateHint": "2026-12-04T23:30:00.000Z",
   "stats": {
     "total": 140,
     "sourceCount": 26,
     "sourcesSucceeded": 25,
     "sourcesFailed": 1,
     "windowHours": 168,
-    "latestPublishedAt": "2026-12-04T22:07:35.000Z"
+    "latestPublishedAt": "2026-12-04T22:52:03.000Z"
   },
   "topics": [
     {
       "name": "产品应用",
-      "count": 68,
+      "count": 69,
       "heat": 78
     },
     {
       "name": "模型发布",
-      "count": 47,
+      "count": 46,
       "heat": 79
     },
     {
       "name": "算力芯片",
-      "count": 27,
-      "heat": 84
+      "count": 26,
+      "heat": 83
     },
     {
       "name": "研究论文",
-      "count": 24,
-      "heat": 81
+      "count": 23,
+      "heat": 80
     },
     {
       "name": "监管安全",
-      "count": 20,
-      "heat": 81
+      "count": 18,
+      "heat": 79
     },
     {
       "name": "多模态",
       "count": 17,
+      "heat": 82
+    },
+    {
+      "name": "端侧智能",
+      "count": 13,
       "heat": 83
     },
     {
@@ -47,14 +52,9 @@
       "heat": 68
     },
     {
-      "name": "端侧智能",
-      "count": 12,
-      "heat": 82
-    },
-    {
       "name": "开源生态",
       "count": 11,
-      "heat": 80
+      "heat": 79
     },
     {
       "name": "投融资",
@@ -224,9 +224,9 @@
       "fallback": false,
       "fallbackReason": "",
       "itemCount": 10,
-      "displayedCount": 6,
-      "latestFetchedAt": "2026-12-04T19:48:39.000Z",
-      "latestDisplayedAt": "2026-12-04T19:48:39.000Z"
+      "displayedCount": 7,
+      "latestFetchedAt": "2026-12-04T22:52:03.000Z",
+      "latestDisplayedAt": "2026-12-04T22:52:03.000Z"
     },
     {
       "id": "the-verge-ai",
@@ -272,7 +272,7 @@
       "fallback": false,
       "fallbackReason": "",
       "itemCount": 10,
-      "displayedCount": 9,
+      "displayedCount": 8,
       "latestFetchedAt": "2026-12-04T19:11:44.000Z",
       "latestDisplayedAt": "2026-12-04T19:11:44.000Z"
     },
@@ -449,8 +449,8 @@
       "fallbackReason": "",
       "itemCount": 24,
       "displayedCount": 9,
-      "latestFetchedAt": "2026-12-04T18:08:42.000Z",
-      "latestDisplayedAt": "2026-12-04T18:08:42.000Z"
+      "latestFetchedAt": "2026-12-04T22:48:13.000Z",
+      "latestDisplayedAt": "2026-12-04T22:48:13.000Z"
     },
     {
       "id": "oschina",
@@ -486,9 +486,42 @@
     }
   ],
   "failures": [
-    "reddit-artificial: HTTP 429"
+    "reddit-artificial: HTTP 404"
   ],
   "items": [
+    {
+      "id": "ars-technica-ai-向客户-在-2027-需求智能体",
+      "title": "向客户: 在 2027，需求智能体",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+      "source": "技术深度媒体人工智能",
+      "sourceId": "ars-technica-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-04T22:52:03.000Z",
+      "summary": "来自技术深度媒体人工智能的人工智能相关动态，已转写为中文摘要。",
+      "topics": [
+        "产品应用"
+      ],
+      "heat": 90,
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/phone-agent-mannequin-1152x648.jpg"
+    },
+    {
+      "id": "ithome-谷歌开始面向手机推送安卓-18-1-代号",
+      "title": "谷歌开始面向手机推送安卓 18 1，代号“”",
+      "url": "https://www.ithome.com/1/037/322.htm",
+      "source": "科技之家",
+      "sourceId": "ithome",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-04T22:48:13.000Z",
+      "summary": "科技之家 12 月 5 日消息，谷歌现已开始面向手机推送安卓 18 1，较外界预期提前数月，让开发者和用户能够抢先体验下一代安卓系统。安卓 18 的内部代号为“”，取自亚洲传统甜点大福，通常指包裹甜馅的小型糯米糕，在日语中也有“大吉大利”的寓意。目前，安卓 18 1 引入的新功能主要面向开发者，谷歌计划会在第二或第三个测试版本中，逐步加入更多面向普通用户的功能和界面调整。本次……",
+      "topics": [
+        "产品应用",
+        "端侧智能"
+      ],
+      "heat": 92,
+      "image": ""
+    },
     {
       "id": "techcrunch-ai-新增-100-十亿向面向芯片",
       "title": "新增 $100 十亿向面向芯片",
@@ -506,22 +539,6 @@
       "image": ""
     },
     {
-      "id": "ars-technica-ai-实时-向人工智能帮助",
-      "title": "实时: 向人工智能帮助",
-      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-      "source": "技术深度媒体人工智能",
-      "sourceId": "ars-technica-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-04T19:48:39.000Z",
-      "summary": "面向借助，帮助人工智能法案。",
-      "topics": [
-        "人工智能动态"
-      ],
-      "heat": 88,
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg"
-    },
-    {
       "id": "the-decoder-人工智能在未来",
       "title": "人工智能在未来",
       "url": "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/",
@@ -535,7 +552,7 @@
         "产品应用",
         "投融资"
       ],
-      "heat": 92,
+      "heat": 91,
       "image": ""
     },
     {
@@ -551,25 +568,7 @@
       "topics": [
         "算力芯片"
       ],
-      "heat": 95,
-      "image": ""
-    },
-    {
-      "id": "ithome-微软推出智能副驾代码预览版-普通人也能为自己人工智能定制专属小工具",
-      "title": "微软推出智能副驾代码预览版：普通人也能为自己人工智能定制专属小工具",
-      "url": "https://www.ithome.com/1/037/319.htm",
-      "source": "科技之家",
-      "sourceId": "ithome",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-04T18:08:42.000Z",
-      "summary": "科技之家 12 月 5 日消息，微软昨天（12 月 4 日）发布博文，宣布面向美国和加拿大地区的视窗系统项目成员推出智能副驾代码（预览版） 功能，该功能内置在视窗系统智能副驾应用中，用户通过自然语言描述需求即可在本地电脑上自动生成对应工具，无需任何编程经验。此前微软已向部分视窗系统小范围推送该功能，本周开始正式面向美加地区、使用个人微软账户且订阅了微软 365 或专业版的用户……",
-      "topics": [
-        "产品应用",
-        "监管安全",
-        "端侧智能"
-      ],
-      "heat": 99,
+      "heat": 94,
       "image": ""
     },
     {
@@ -620,7 +619,7 @@
       "topics": [
         "算力芯片"
       ],
-      "heat": 92,
+      "heat": 91,
       "image": "https://media.wired.com/photos/6b11ead77e9470a00ed37db4/master/pass/Backchannel-Jensen-Testifies-2307466435-Business.jpg"
     },
     {
@@ -637,7 +636,7 @@
         "模型发布",
         "端侧智能"
       ],
-      "heat": 90,
+      "heat": 89,
       "image": ""
     },
     {
@@ -655,7 +654,7 @@
         "投融资",
         "端侧智能"
       ],
-      "heat": 93,
+      "heat": 92,
       "image": ""
     },
     {
@@ -688,7 +687,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 88,
+      "heat": 87,
       "image": ""
     },
     {
@@ -737,7 +736,7 @@
       "topics": [
         "监管安全"
       ],
-      "heat": 73,
+      "heat": 72,
       "image": ""
     },
     {
@@ -753,7 +752,7 @@
       "topics": [
         "模型发布"
       ],
-      "heat": 85,
+      "heat": 84,
       "image": ""
     },
     {
@@ -821,7 +820,7 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 85,
+      "heat": 84,
       "image": ""
     },
     {
@@ -837,7 +836,7 @@
       "topics": [
         "模型发布"
       ],
-      "heat": 78,
+      "heat": 77,
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp"
     },
     {
@@ -920,7 +919,41 @@
       "topics": [
         "研究论文"
       ],
-      "heat": 98,
+      "heat": 97,
+      "image": ""
+    },
+    {
+      "id": "ars-technica-ai-实时-向人工智能帮助",
+      "title": "实时: 向人工智能帮助",
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "source": "技术深度媒体人工智能",
+      "sourceId": "ars-technica-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-04T19:48:39.000Z",
+      "summary": "面向借助，帮助人工智能法案。",
+      "topics": [
+        "人工智能动态"
+      ],
+      "heat": 88,
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg"
+    },
+    {
+      "id": "ithome-微软推出智能副驾代码预览版-普通人也能为自己人工智能定制专属小工具",
+      "title": "微软推出智能副驾代码预览版：普通人也能为自己人工智能定制专属小工具",
+      "url": "https://www.ithome.com/1/037/319.htm",
+      "source": "科技之家",
+      "sourceId": "ithome",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-04T18:08:42.000Z",
+      "summary": "科技之家 12 月 5 日消息，微软昨天（12 月 4 日）发布博文，宣布面向美国和加拿大地区的视窗系统项目成员推出智能副驾代码（预览版） 功能，该功能内置在视窗系统智能副驾应用中，用户通过自然语言描述需求即可在本地电脑上自动生成对应工具，无需任何编程经验。此前微软已向部分视窗系统小范围推送该功能，本周开始正式面向美加地区、使用个人微软账户且订阅了微软 365 或专业版的用户……",
+      "topics": [
+        "产品应用",
+        "监管安全",
+        "端侧智能"
+      ],
+      "heat": 99,
       "image": ""
     },
     {
@@ -941,38 +974,6 @@
       "image": ""
     },
     {
-      "id": "ars-technica-ai-机器人和",
-      "title": "机器人和",
-      "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
-      "source": "技术深度媒体人工智能",
-      "sourceId": "ars-technica-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-04T17:37:42.000Z",
-      "summary": "来自技术深度媒体人工智能的人工智能相关动态，已转写为中文摘要。",
-      "topics": [
-        "机器人"
-      ],
-      "heat": 86,
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg"
-    },
-    {
-      "id": "ithome-拉瑞安新作-神界-设计细节公开-玩家行动将改变整个世界-衬托得-博德之门-3-像线性游戏",
-      "title": "拉瑞安新作《神界》设计细节公开：玩家行动将改变整个世界，衬托得《博德之门 3》像线性游戏",
-      "url": "https://www.ithome.com/1/037/315.htm",
-      "source": "科技之家",
-      "sourceId": "ithome",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-04T16:02:40.000Z",
-      "summary": "科技之家 12 月 5 日消息，拉瑞安工作室正在为新作《神界》（）打造更加开放、复杂的世界交互系统。拉瑞安创始人兼首席执行官斯温 · 文克（ ）表示，相比此前的《博德之门 3》，《神界》的世界设计将更加自由，玩家的行动甚至可能改变整个游戏世界。在电脑举办的电脑：2026 活动中、编剧总监和艺术总监分享了《神界》的最新开发细节。他们表示，团队希望让《博德之门 3》看起来都像是一……",
-      "topics": [
-        "端侧智能"
-      ],
-      "heat": 82,
-      "image": ""
-    },
-    {
       "id": "the-verge-ai-自动化人工智能工具",
       "title": "自动化人工智能工具",
       "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
@@ -985,7 +986,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 83,
+      "heat": 82,
       "image": ""
     },
     {
@@ -1053,7 +1054,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 72,
+      "heat": 71,
       "image": ""
     },
     {
@@ -1069,7 +1070,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 77,
+      "heat": 76,
       "image": ""
     },
     {
@@ -1085,7 +1086,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 72,
+      "heat": 71,
       "image": ""
     },
     {
@@ -1101,7 +1102,7 @@
       "topics": [
         "端侧智能"
       ],
-      "heat": 80,
+      "heat": 79,
       "image": ""
     },
     {
@@ -1153,7 +1154,7 @@
         "产品应用",
         "研究论文"
       ],
-      "heat": 77,
+      "heat": 76,
       "image": ""
     },
     {
@@ -1186,7 +1187,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 77,
+      "heat": 76,
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp"
     },
     {
@@ -1274,6 +1275,22 @@
       "image": ""
     },
     {
+      "id": "ars-technica-ai-机器人和",
+      "title": "机器人和",
+      "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
+      "source": "技术深度媒体人工智能",
+      "sourceId": "ars-technica-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-04T17:37:42.000Z",
+      "summary": "来自技术深度媒体人工智能的人工智能相关动态，已转写为中文摘要。",
+      "topics": [
+        "机器人"
+      ],
+      "heat": 86,
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg"
+    },
+    {
       "id": "the-decoder-阿里巴巴最-模型",
       "title": "阿里巴巴最，模型",
       "url": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/",
@@ -1292,21 +1309,19 @@
       "image": ""
     },
     {
-      "id": "ithome-人工智能陪伴机器人走向实体化-中国工厂竞逐-情感陪伴-新市场",
-      "title": "人工智能陪伴机器人走向实体化：中国工厂竞逐“情感陪伴”新市场",
-      "url": "https://www.ithome.com/1/037/311.htm",
+      "id": "ithome-拉瑞安新作-神界-设计细节公开-玩家行动将改变整个世界-衬托得-博德之门-3-像线性游戏",
+      "title": "拉瑞安新作《神界》设计细节公开：玩家行动将改变整个世界，衬托得《博德之门 3》像线性游戏",
+      "url": "https://www.ithome.com/1/037/315.htm",
       "source": "科技之家",
       "sourceId": "ithome",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-04T15:37:55.000Z",
-      "summary": "科技之家 12 月 4 日消息，据彭博社今日报道，人工智能正被引入机器人伴侣领域。越来越多用户不再只把这类产品视为满足亲密需求的对象，而是将其当作可以聊天、陪伴和分享情绪的角色。经过十多年对硅胶和塑料躯体的打磨，中国工厂正在为人偶加入人工智能、仿生和传感器技术，推动产品向“陪伴机器人”方向演进。其中部分基础款产品通常内置语音模块，可进行人工智能聊天，但对话仍略显生硬；较先进的……",
+      "publishedAt": "2026-12-04T16:02:40.000Z",
+      "summary": "科技之家 12 月 5 日消息，拉瑞安工作室正在为新作《神界》（）打造更加开放、复杂的世界交互系统。拉瑞安创始人兼首席执行官斯温 · 文克（ ）表示，相比此前的《博德之门 3》，《神界》的世界设计将更加自由，玩家的行动甚至可能改变整个游戏世界。在电脑举办的电脑：2026 活动中、编剧总监和艺术总监分享了《神界》的最新开发细节。他们表示，团队希望让《博德之门 3》看起来都像是一……",
       "topics": [
-        "产品应用",
-        "研究论文",
-        "多模态"
+        "端侧智能"
       ],
-      "heat": 91,
+      "heat": 81,
       "image": ""
     },
     {
@@ -1322,7 +1337,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 83,
+      "heat": 82,
       "image": ""
     },
     {
@@ -1391,7 +1406,7 @@
         "多模态",
         "开源生态"
       ],
-      "heat": 86,
+      "heat": 85,
       "image": ""
     },
     {
@@ -1427,23 +1442,6 @@
       "image": ""
     },
     {
-      "id": "ars-technica-ai-亚马逊安全规则人工智能关于和",
-      "title": "亚马逊安全规则人工智能关于和",
-      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
-      "source": "技术深度媒体人工智能",
-      "sourceId": "ars-technica-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-03T21:38:30.000Z",
-      "summary": "来自技术深度媒体人工智能的人工智能相关动态，已转写为中文摘要。",
-      "topics": [
-        "产品应用",
-        "监管安全"
-      ],
-      "heat": 74,
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/aitoys-1152x648.webp"
-    },
-    {
       "id": "arxiv-cs-ai-论文新进展-强化学习-多模态方向研究",
       "title": "论文新进展：强化学习、多模态方向研究",
       "url": "https://arxiv.org/abs/2612.06308v1",
@@ -1475,7 +1473,7 @@
         "产品应用",
         "研究论文"
       ],
-      "heat": 72,
+      "heat": 71,
       "image": ""
     },
     {
@@ -1509,7 +1507,7 @@
         "模型发布",
         "多模态"
       ],
-      "heat": 70,
+      "heat": 69,
       "image": ""
     },
     {
@@ -1649,19 +1647,21 @@
       "image": ""
     },
     {
-      "id": "ithome-马斯克再次点赞中国制造-中国非常了不起-推荐大家去中国看看",
-      "title": "马斯克再次点赞中国制造：中国非常了不起，推荐大家去中国看看",
-      "url": "https://www.ithome.com/1/037/289.htm",
+      "id": "ithome-人工智能陪伴机器人走向实体化-中国工厂竞逐-情感陪伴-新市场",
+      "title": "人工智能陪伴机器人走向实体化：中国工厂竞逐“情感陪伴”新市场",
+      "url": "https://www.ithome.com/1/037/311.htm",
       "source": "科技之家",
       "sourceId": "ithome",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-04T14:15:23.000Z",
-      "summary": "科技之家 12 月 4 日消息，特斯拉首席执行官埃隆 · 马斯克于当地时间 12 月 3 日在特斯拉年度股东大会上公开称赞中国制造业，表示中国在机器人规模化生产方面具有明显优势。他表示，目前自己还不知道中国以外有哪家公司能够实现机器人生产规模化，中国非常擅长制造业，而且制造业在中国受到高度重视。马斯克表示：“我想说清楚，我非常欣赏中国，中国非常了不起，我推荐大家去中国看看，那……",
+      "publishedAt": "2026-12-04T15:37:55.000Z",
+      "summary": "科技之家 12 月 4 日消息，据彭博社今日报道，人工智能正被引入机器人伴侣领域。越来越多用户不再只把这类产品视为满足亲密需求的对象，而是将其当作可以聊天、陪伴和分享情绪的角色。经过十多年对硅胶和塑料躯体的打磨，中国工厂正在为人偶加入人工智能、仿生和传感器技术，推动产品向“陪伴机器人”方向演进。其中部分基础款产品通常内置语音模块，可进行人工智能聊天，但对话仍略显生硬；较先进的……",
       "topics": [
-        "机器人"
+        "产品应用",
+        "研究论文",
+        "多模态"
       ],
-      "heat": 80,
+      "heat": 91,
       "image": ""
     },
     {
@@ -1679,7 +1679,7 @@
         "研究论文",
         "多模态"
       ],
-      "heat": 96,
+      "heat": 95,
       "image": ""
     },
     {
@@ -1713,7 +1713,7 @@
         "监管安全",
         "开源生态"
       ],
-      "heat": 86,
+      "heat": 85,
       "image": ""
     },
     {
@@ -1781,6 +1781,23 @@
       "image": ""
     },
     {
+      "id": "ars-technica-ai-亚马逊安全规则人工智能关于和",
+      "title": "亚马逊安全规则人工智能关于和",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+      "source": "技术深度媒体人工智能",
+      "sourceId": "ars-technica-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-03T21:38:30.000Z",
+      "summary": "来自技术深度媒体人工智能的人工智能相关动态，已转写为中文摘要。",
+      "topics": [
+        "产品应用",
+        "监管安全"
+      ],
+      "heat": 74,
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/aitoys-1152x648.webp"
+    },
+    {
       "id": "arxiv-cs-lg-论文新进展-人工智能前沿研究",
       "title": "论文新进展：人工智能前沿研究",
       "url": "https://arxiv.org/abs/2612.06305v1",
@@ -1795,7 +1812,7 @@
         "产品应用",
         "研究论文"
       ],
-      "heat": 85,
+      "heat": 84,
       "image": ""
     },
     {
@@ -1830,7 +1847,7 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 80,
+      "heat": 79,
       "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61089-rrb-super-intelligence-si-for_SSA03413-scaled.jpg"
     },
     {
@@ -1847,7 +1864,7 @@
         "多模态",
         "端侧智能"
       ],
-      "heat": 61,
+      "heat": 60,
       "image": ""
     },
     {
@@ -1866,23 +1883,6 @@
       ],
       "heat": 68,
       "image": ""
-    },
-    {
-      "id": "ars-technica-ai-这里人工智能安全公司论文",
-      "title": "这里人工智能安全公司论文。",
-      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-      "source": "技术深度媒体人工智能",
-      "sourceId": "ars-technica-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-01T19:17:08.000Z",
-      "summary": "新。这里为什么信息技术。",
-      "topics": [
-        "监管安全",
-        "研究论文"
-      ],
-      "heat": 63,
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/quantum-cryptography-1152x648.jpg"
     },
     {
       "id": "towards-data-science-企业检索增强生成-24-向",
@@ -1967,21 +1967,19 @@
       "image": ""
     },
     {
-      "id": "ithome-谷歌更新双子座模型接口-会话中动态更新指令-兼顾提示缓存有效性",
-      "title": "谷歌更新双子座模型接口：会话中动态更新指令，兼顾提示缓存有效性",
-      "url": "https://www.ithome.com/1/037/286.htm",
+      "id": "ithome-马斯克再次点赞中国制造-中国非常了不起-推荐大家去中国看看",
+      "title": "马斯克再次点赞中国制造：中国非常了不起，推荐大家去中国看看",
+      "url": "https://www.ithome.com/1/037/289.htm",
       "source": "科技之家",
       "sourceId": "ithome",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-04T14:08:20.000Z",
-      "summary": "科技之家 12 月 4 日消息，谷歌宣布已在双子座模型接口中推出会话中途修改系统指令和工具列表的功能，目前暂处于预览阶段。开发者可以在智能体运行过程中的任意一轮添加新的系统指令，或动态调整模型可调用的工具，无需重新处理此前的完整对话历史，也不会因此产生额外的历史上下文处理成本。在此次更新之前，长时间运行的人工智能智能体如果需要调整行为规则，通常有两种方式：一是将新指令作为用户……",
+      "publishedAt": "2026-12-04T14:15:23.000Z",
+      "summary": "科技之家 12 月 4 日消息，特斯拉首席执行官埃隆 · 马斯克于当地时间 12 月 3 日在特斯拉年度股东大会上公开称赞中国制造业，表示中国在机器人规模化生产方面具有明显优势。他表示，目前自己还不知道中国以外有哪家公司能够实现机器人生产规模化，中国非常擅长制造业，而且制造业在中国受到高度重视。马斯克表示：“我想说清楚，我非常欣赏中国，中国非常了不起，我推荐大家去中国看看，那……",
       "topics": [
-        "模型发布",
-        "产品应用",
-        "多模态"
+        "机器人"
       ],
-      "heat": 98,
+      "heat": 80,
       "image": ""
     },
     {
@@ -1999,7 +1997,7 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 96,
+      "heat": 95,
       "image": ""
     },
     {
@@ -2067,7 +2065,7 @@
       "topics": [
         "机器人"
       ],
-      "heat": 73,
+      "heat": 72,
       "image": ""
     },
     {
@@ -2083,7 +2081,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 76,
+      "heat": 75,
       "image": ""
     },
     {
@@ -2117,7 +2115,7 @@
         "产品应用",
         "研究论文"
       ],
-      "heat": 77,
+      "heat": 76,
       "image": ""
     },
     {
@@ -2154,6 +2152,23 @@
       "image": ""
     },
     {
+      "id": "ars-technica-ai-这里人工智能安全公司论文",
+      "title": "这里人工智能安全公司论文。",
+      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "source": "技术深度媒体人工智能",
+      "sourceId": "ars-technica-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-01T19:17:08.000Z",
+      "summary": "新。这里为什么信息技术。",
+      "topics": [
+        "监管安全",
+        "研究论文"
+      ],
+      "heat": 63,
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/quantum-cryptography-1152x648.jpg"
+    },
+    {
       "id": "huggingface-blog-工具链",
       "title": "工具链 :",
       "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
@@ -2184,22 +2199,6 @@
       ],
       "heat": 49,
       "image": ""
-    },
-    {
-      "id": "ars-technica-ai-作为由人工智能",
-      "title": "作为由人工智能",
-      "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-      "source": "技术深度媒体人工智能",
-      "sourceId": "ars-technica-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-11-30T22:19:21.000Z",
-      "summary": "平台评测持续借助在。",
-      "topics": [
-        "人工智能动态"
-      ],
-      "heat": 50,
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/steamface.png"
     },
     {
       "id": "google-ai-blog-我们新模型训练控制面向服务",
@@ -2235,19 +2234,21 @@
       "image": ""
     },
     {
-      "id": "ithome-小米-原神全新联动官宣-预计为小米手环-11",
-      "title": "小米 × 原神全新联动官宣，预计为小米手环 11",
-      "url": "https://www.ithome.com/1/037/285.htm",
+      "id": "ithome-谷歌更新双子座模型接口-会话中动态更新指令-兼顾提示缓存有效性",
+      "title": "谷歌更新双子座模型接口：会话中动态更新指令，兼顾提示缓存有效性",
+      "url": "https://www.ithome.com/1/037/286.htm",
       "source": "科技之家",
       "sourceId": "ithome",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-04T13:57:19.000Z",
-      "summary": "科技之家 12 月 4 日消息，小米 × 原神今日官宣联动，更多联动信息将在后续发布中解锁。官方暂未公布联动新品的具体信息，不过小米商城已经上架小米手环 11（小米 × 原神）商品页面。科技之家注意到，小米手环 11 于今年 9 月发布，提供标准版、版、陶瓷版、全金属版等多个版本，首销到手价 289 元起。全新小米手环 11 的机身采用 2 毫米超窄四等边设计，配有 1.72……",
+      "publishedAt": "2026-12-04T14:08:20.000Z",
+      "summary": "科技之家 12 月 4 日消息，谷歌宣布已在双子座模型接口中推出会话中途修改系统指令和工具列表的功能，目前暂处于预览阶段。开发者可以在智能体运行过程中的任意一轮添加新的系统指令，或动态调整模型可调用的工具，无需重新处理此前的完整对话历史，也不会因此产生额外的历史上下文处理成本。在此次更新之前，长时间运行的人工智能智能体如果需要调整行为规则，通常有两种方式：一是将新指令作为用户……",
       "topics": [
-        "人工智能动态"
+        "模型发布",
+        "产品应用",
+        "多模态"
       ],
-      "heat": 80,
+      "heat": 98,
       "image": ""
     },
     {
@@ -2264,7 +2265,7 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 94,
+      "heat": 93,
       "image": ""
     },
     {
@@ -2282,7 +2283,7 @@
         "多模态",
         "开源生态"
       ],
-      "heat": 87,
+      "heat": 86,
       "image": ""
     },
     {
@@ -2300,7 +2301,7 @@
         "多模态",
         "开源生态"
       ],
-      "heat": 80,
+      "heat": 79,
       "image": ""
     },
     {
@@ -2336,7 +2337,7 @@
         "算力芯片",
         "监管安全"
       ],
-      "heat": 77,
+      "heat": 76,
       "image": ""
     },
     {
@@ -2352,7 +2353,7 @@
       "topics": [
         "模型发布"
       ],
-      "heat": 74,
+      "heat": 73,
       "image": ""
     },
     {
@@ -2440,6 +2441,22 @@
       "image": ""
     },
     {
+      "id": "ars-technica-ai-作为由人工智能",
+      "title": "作为由人工智能",
+      "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+      "source": "技术深度媒体人工智能",
+      "sourceId": "ars-technica-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-11-30T22:19:21.000Z",
+      "summary": "平台评测持续借助在。",
+      "topics": [
+        "人工智能动态"
+      ],
+      "heat": 50,
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/steamface.png"
+    },
+    {
       "id": "huggingface-blog-开源在-2026",
       "title": "开源在 : 2026",
       "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
@@ -2454,22 +2471,6 @@
       ],
       "heat": 50,
       "image": ""
-    },
-    {
-      "id": "ars-technica-ai-亚马逊在软件-时间借助人工智能智能体",
-      "title": "亚马逊在软件，时间借助人工智能智能体",
-      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-      "source": "技术深度媒体人工智能",
-      "sourceId": "ars-technica-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-11-30T20:13:36.000Z",
-      "summary": "人工智能智能体，在。",
-      "topics": [
-        "产品应用"
-      ],
-      "heat": 50,
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/AWS-logo-1024x648.jpg"
     },
     {
       "id": "towards-data-science-向大语言模型借助",
@@ -2488,19 +2489,19 @@
       "image": ""
     },
     {
-      "id": "ithome-腾讯向员工致歉-取消对外部模型额度比例限制-承认前期调研不充分",
-      "title": "腾讯向员工致歉：取消对外部模型额度比例限制，承认前期调研不充分",
-      "url": "https://www.ithome.com/1/037/284.htm",
+      "id": "ithome-小米-原神全新联动官宣-预计为小米手环-11",
+      "title": "小米 × 原神全新联动官宣，预计为小米手环 11",
+      "url": "https://www.ithome.com/1/037/285.htm",
       "source": "科技之家",
       "sourceId": "ithome",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-04T13:56:46.000Z",
-      "summary": "科技之家 12 月 4 日消息，据新浪科技报道，今日，腾讯在乐问发帖表示，取消此前词元额度试点的通知，宣布从 12 月 7 日起取消对外部模型额度比例的限制。此前，腾讯发送通知称，从 2027 年 1 月 1 日开始，所有员工默认使用相关型号模型，如果需要使用外部模型，需要额外申请外部模型额度。科技之家附通知原文：各位同事，大家好：上周四我们和大家聊了，词元额度试点方案，一周……",
+      "publishedAt": "2026-12-04T13:57:19.000Z",
+      "summary": "科技之家 12 月 4 日消息，小米 × 原神今日官宣联动，更多联动信息将在后续发布中解锁。官方暂未公布联动新品的具体信息，不过小米商城已经上架小米手环 11（小米 × 原神）商品页面。科技之家注意到，小米手环 11 于今年 9 月发布，提供标准版、版、陶瓷版、全金属版等多个版本，首销到手价 289 元起。全新小米手环 11 的机身采用 2 毫米超窄四等边设计，配有 1.72……",
       "topics": [
-        "产品应用"
+        "人工智能动态"
       ],
-      "heat": 80,
+      "heat": 79,
       "image": ""
     },
     {
@@ -2569,7 +2570,7 @@
         "研究论文",
         "投融资"
       ],
-      "heat": 76,
+      "heat": 75,
       "image": ""
     },
     {
@@ -2585,7 +2586,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 66,
+      "heat": 65,
       "image": ""
     },
     {
@@ -2639,6 +2640,22 @@
       "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/kari-briski-spotlight-1920x1080-1.jpg"
     },
     {
+      "id": "ars-technica-ai-亚马逊在软件-时间借助人工智能智能体",
+      "title": "亚马逊在软件，时间借助人工智能智能体",
+      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+      "source": "技术深度媒体人工智能",
+      "sourceId": "ars-technica-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-11-30T20:13:36.000Z",
+      "summary": "人工智能智能体，在。",
+      "topics": [
+        "产品应用"
+      ],
+      "heat": 50,
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/AWS-logo-1024x648.jpg"
+    },
+    {
       "id": "mit-tech-review-ai-人工智能帮助-1-问题在",
       "title": "人工智能帮助。1 问题在？",
       "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
@@ -2655,19 +2672,19 @@
       "image": ""
     },
     {
-      "id": "ithome-小米汽车-相关型号小米超强钢已在全系车型量产应用-相关型号在路上",
-      "title": "小米汽车：相关型号小米超强钢已在全系车型量产应用，相关型号在路上",
-      "url": "https://www.ithome.com/1/037/282.htm",
+      "id": "ithome-腾讯向员工致歉-取消对外部模型额度比例限制-承认前期调研不充分",
+      "title": "腾讯向员工致歉：取消对外部模型额度比例限制，承认前期调研不充分",
+      "url": "https://www.ithome.com/1/037/284.htm",
       "source": "科技之家",
       "sourceId": "ithome",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-04T13:48:01.000Z",
-      "summary": "科技之家 12 月 4 日消息，12 月 4 日，小米汽车在官方微博披露，中国汽车工程学会已组织专题科技成果评价，相关型号/相关型号小米超强钢与高韧性超强钢的项目技术成果被评价为具有原创性、达到国际领先水平。据官方公布信息，此次评价由干勇院士领衔的 11 位院士及行业专家参与，专家组一致认为，上述项目技术成果具有原创性，达到国际领先水平。小米汽车同时表示，依据干勇院士的表态，……",
+      "publishedAt": "2026-12-04T13:56:46.000Z",
+      "summary": "科技之家 12 月 4 日消息，据新浪科技报道，今日，腾讯在乐问发帖表示，取消此前词元额度试点的通知，宣布从 12 月 7 日起取消对外部模型额度比例的限制。此前，腾讯发送通知称，从 2027 年 1 月 1 日开始，所有员工默认使用相关型号模型，如果需要使用外部模型，需要额外申请外部模型额度。科技之家附通知原文：各位同事，大家好：上周四我们和大家聊了，词元额度试点方案，一周……",
       "topics": [
         "产品应用"
       ],
-      "heat": 80,
+      "heat": 79,
       "image": ""
     },
     {
@@ -2721,7 +2738,7 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 87,
+      "heat": 86,
       "image": ""
     },
     {
@@ -2811,39 +2828,19 @@
       "image": ""
     },
     {
-      "id": "ithome-英伟达疑遭黑客入侵-自称已窃取到-650-吉字节数据",
-      "title": "英伟达疑遭黑客入侵，自称已窃取到 650 吉字节数据",
-      "url": "https://www.ithome.com/1/037/281.htm",
+      "id": "ithome-小米汽车-相关型号小米超强钢已在全系车型量产应用-相关型号在路上",
+      "title": "小米汽车：相关型号小米超强钢已在全系车型量产应用，相关型号在路上",
+      "url": "https://www.ithome.com/1/037/282.htm",
       "source": "科技之家",
       "sourceId": "ithome",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-04T13:40:10.000Z",
-      "summary": "科技之家 12 月 4 日消息，当地时间 12 月 3 日，勒索软件组织声称入侵了英伟达内部系统，并成功窃取约 650 吉字节敏感资料，涉及 2019 年至 2026 年期间的多个项目。还宣布设定 21 天回应期限，要求英伟达公司就此事作出回应并展开谈判。目前，英伟达尚未确认此次安全事件，也没有证据能够独立证实该组织公布的数据确实来自英伟达内部系统。该组织还公布了 25 张截……",
+      "publishedAt": "2026-12-04T13:48:01.000Z",
+      "summary": "科技之家 12 月 4 日消息，12 月 4 日，小米汽车在官方微博披露，中国汽车工程学会已组织专题科技成果评价，相关型号/相关型号小米超强钢与高韧性超强钢的项目技术成果被评价为具有原创性、达到国际领先水平。据官方公布信息，此次评价由干勇院士领衔的 11 位院士及行业专家参与，专家组一致认为，上述项目技术成果具有原创性，达到国际领先水平。小米汽车同时表示，依据干勇院士的表态，……",
       "topics": [
-        "算力芯片",
-        "监管安全",
-        "研究论文"
+        "产品应用"
       ],
-      "heat": 98,
-      "image": ""
-    },
-    {
-      "id": "the-decoder-开放人工智能公司-20-首次公开募股",
-      "title": "开放人工智能公司 20 首次公开募股",
-      "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
-      "source": "人工智能解码媒体",
-      "sourceId": "the-decoder",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-04T11:23:35.000Z",
-      "summary": "开放人工智能公司由 20。在 $50 十亿，推出，人工智能安全公司 $81 十亿在首次公开募股。开放人工智能公司 20 首次公开募股，首个在人工智能解码媒体。",
-      "topics": [
-        "模型发布",
-        "产品应用",
-        "监管安全"
-      ],
-      "heat": 98,
+      "heat": 79,
       "image": ""
     }
   ]
