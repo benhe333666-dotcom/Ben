@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-04T18:27:18.237Z",
+  "generatedAt": "2026-12-04T18:49:00.824Z",
   "cadenceMinutes": 30,
-  "nextUpdateHint": "2026-12-04T18:30:00.000Z",
+  "nextUpdateHint": "2026-12-04T19:00:00.000Z",
   "stats": {
     "total": 140,
     "sourceCount": 26,
     "sourcesSucceeded": 25,
     "sourcesFailed": 1,
     "windowHours": 168,
-    "latestPublishedAt": "2026-12-04T17:56:52.000Z"
+    "latestPublishedAt": "2026-12-04T18:45:03.000Z"
   },
   "topics": [
     {
@@ -24,7 +24,7 @@
     {
       "name": "算力芯片",
       "count": 31,
-      "heat": 86
+      "heat": 87
     },
     {
       "name": "研究论文",
@@ -64,7 +64,7 @@
     {
       "name": "机器人",
       "count": 8,
-      "heat": 80
+      "heat": 79
     }
   ],
   "sources": [
@@ -241,8 +241,8 @@
       "fallbackReason": "",
       "itemCount": 10,
       "displayedCount": 8,
-      "latestFetchedAt": "2026-12-04T13:57:34.000Z",
-      "latestDisplayedAt": "2026-12-04T13:57:34.000Z"
+      "latestFetchedAt": "2026-12-04T18:45:03.000Z",
+      "latestDisplayedAt": "2026-12-04T18:45:03.000Z"
     },
     {
       "id": "mit-tech-review-ai",
@@ -486,9 +486,25 @@
     }
   ],
   "failures": [
-    "reddit-artificial: HTTP 429"
+    "reddit-artificial: HTTP 404"
   ],
   "items": [
+    {
+      "id": "the-verge-ai-前沿科技媒体人工智能发布人工智能相关动态",
+      "title": "前沿科技媒体人工智能发布人工智能相关动态。",
+      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "source": "前沿科技媒体人工智能",
+      "sourceId": "the-verge-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-04T18:45:03.000Z",
+      "summary": "由英伟达首席执行官，面向，来自认为。只是，新 …",
+      "topics": [
+        "算力芯片"
+      ],
+      "heat": 98,
+      "image": ""
+    },
     {
       "id": "the-decoder-实验室推出-3-1-图像借助-1-在-0-015",
       "title": "实验室推出 3.1 图像借助 1，在 $0.015",
@@ -536,7 +552,7 @@
         "算力芯片",
         "开源生态"
       ],
-      "heat": 99,
+      "heat": 98,
       "image": ""
     },
     {
@@ -604,7 +620,7 @@
         "模型发布",
         "端侧智能"
       ],
-      "heat": 94,
+      "heat": 93,
       "image": ""
     },
     {
@@ -623,22 +639,6 @@
         "端侧智能"
       ],
       "heat": 96,
-      "image": ""
-    },
-    {
-      "id": "the-verge-ai-自动化人工智能工具",
-      "title": "自动化人工智能工具",
-      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-      "source": "前沿科技媒体人工智能",
-      "sourceId": "the-verge-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-04T13:57:34.000Z",
-      "summary": "数据和用户由在。向发布由，自动化人工智能工具，和用户。用户数据 …",
-      "topics": [
-        "人工智能动态"
-      ],
-      "heat": 87,
       "image": ""
     },
     {
@@ -702,7 +702,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 92,
+      "heat": 91,
       "image": ""
     },
     {
@@ -801,7 +801,7 @@
         "研究论文",
         "多模态"
       ],
-      "heat": 81,
+      "heat": 80,
       "image": ""
     },
     {
@@ -851,7 +851,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 66,
+      "heat": 65,
       "image": ""
     },
     {
@@ -940,6 +940,22 @@
       "image": ""
     },
     {
+      "id": "the-verge-ai-自动化人工智能工具",
+      "title": "自动化人工智能工具",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "source": "前沿科技媒体人工智能",
+      "sourceId": "the-verge-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-04T13:57:34.000Z",
+      "summary": "数据和用户由在。向发布由，自动化人工智能工具，和用户。用户数据 …",
+      "topics": [
+        "人工智能动态"
+      ],
+      "heat": 86,
+      "image": ""
+    },
+    {
       "id": "thirty-six-kr-联网问答智能体教育行业版本接入启元机器人生态",
       "title": "联网问答智能体教育行业版本接入启元机器人生态",
       "url": "https://36kr.com/newsflashes/4097869805372418?f=rss",
@@ -948,28 +964,12 @@
       "sourceType": "media",
       "language": "zh",
       "publishedAt": "2026-12-04T12:08:43.000Z",
-      "summary": "36氪获悉，近日，火山引擎旗下人工智能学习内容套件联网问答智能体教育行业版本正式加入启元机器人生态。联网问答智能体教育行业版本，拥有拍题答疑、作业批改等人工智能辅导能力，将通过空中升级，陆续落地启元相关型号和启元相关型号。",
+      "summary": "36氪获悉，近日，火山引擎旗下人工智能学习内容套件联网���答智能体教育行业版本正式加入启元机器人生态。联网问答智能体教育行业版本，拥有拍题答疑、作业批改等人工智能辅导能力，将通过空中升级，陆续落地启元相关型号和启元相关型号。",
       "topics": [
         "产品应用",
         "机器人"
       ],
-      "heat": 88,
-      "image": ""
-    },
-    {
-      "id": "the-verge-ai-人工智能视频-信息技术向",
-      "title": "人工智能视频，信息技术向",
-      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-      "source": "前沿科技媒体人工智能",
-      "sourceId": "the-verge-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-04T12:00:00.000Z",
-      "summary": "人工智能，生成视频。关于视频借助，来自？在 2026。视频工具使用在现实世界向视频创建，…",
-      "topics": [
-        "多模态"
-      ],
-      "heat": 85,
+      "heat": 87,
       "image": ""
     },
     {
@@ -1019,7 +1019,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 76,
+      "heat": 75,
       "image": ""
     },
     {
@@ -1150,7 +1150,7 @@
         "研究论文",
         "开源生态"
       ],
-      "heat": 81,
+      "heat": 80,
       "image": ""
     },
     {
@@ -1185,7 +1185,7 @@
         "模型发布",
         "端侧智能"
       ],
-      "heat": 77,
+      "heat": 76,
       "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/MedGemma2Figure1-OverviewCapabilities.png"
     },
     {
@@ -1201,7 +1201,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 81,
+      "heat": 80,
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp"
     },
     {
@@ -1234,7 +1234,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 66,
+      "heat": 65,
       "image": ""
     },
     {
@@ -1267,7 +1267,7 @@
         "模型发布",
         "研究论文"
       ],
-      "heat": 55,
+      "heat": 54,
       "image": "https://media.wired.com/photos/6b0f408a3c014997828470dd/master/pass/AI-Lab-Recursive-Self-Improvement-AI-Business.jpg"
     },
     {
@@ -1338,7 +1338,23 @@
         "算力芯片",
         "机器人"
       ],
-      "heat": 93,
+      "heat": 92,
+      "image": ""
+    },
+    {
+      "id": "the-verge-ai-人工智能视频-信息技术向",
+      "title": "人工智能视频，信息技术向",
+      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "source": "前沿科技媒体人工智能",
+      "sourceId": "the-verge-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-04T12:00:00.000Z",
+      "summary": "人工智能，生成视频。关于视频借助，来自？在 2026。视频工具使用在现实世界向视频创建，…",
+      "topics": [
+        "多模态"
+      ],
+      "heat": 85,
       "image": ""
     },
     {
@@ -1409,22 +1425,6 @@
       "image": ""
     },
     {
-      "id": "the-verge-ai-前沿科技媒体人工智能发布人工智能相关动态",
-      "title": "前沿科技媒体人工智能发布人工智能相关动态。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-      "source": "前沿科技媒体人工智能",
-      "sourceId": "the-verge-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-03T23:15:00.000Z",
-      "summary": "由人工智能，英伟达，人工智能，和。和在 …",
-      "topics": [
-        "算力芯片"
-      ],
-      "heat": 82,
-      "image": ""
-    },
-    {
       "id": "techcrunch-ai-氛围式-编程创业公司向面向-风险",
       "title": "氛围式，编程创业公司向面向，风险",
       "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
@@ -1455,7 +1455,7 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 81,
+      "heat": 80,
       "image": ""
     },
     {
@@ -1759,7 +1759,7 @@
       "topics": [
         "机器人"
       ],
-      "heat": 78,
+      "heat": 77,
       "image": ""
     },
     {
@@ -1775,7 +1775,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 74,
+      "heat": 73,
       "image": ""
     },
     {
@@ -1827,7 +1827,7 @@
         "产品应用",
         "研究论文"
       ],
-      "heat": 89,
+      "heat": 88,
       "image": ""
     },
     {
@@ -2096,7 +2096,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 80,
+      "heat": 79,
       "image": ""
     },
     {
@@ -2332,7 +2332,7 @@
         "多模态",
         "开源生态"
       ],
-      "heat": 84,
+      "heat": 83,
       "image": ""
     },
     {
@@ -2366,7 +2366,7 @@
       "topics": [
         "模型发布"
       ],
-      "heat": 78,
+      "heat": 77,
       "image": ""
     },
     {
@@ -2554,7 +2554,7 @@
         "算力芯片",
         "投融资"
       ],
-      "heat": 93,
+      "heat": 92,
       "image": ""
     },
     {
@@ -2685,7 +2685,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 84,
+      "heat": 83,
       "image": ""
     },
     {
