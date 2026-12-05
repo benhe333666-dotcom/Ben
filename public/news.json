@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-05T21:51:32.392Z",
+  "generatedAt": "2026-12-05T22:21:33.002Z",
   "cadenceMinutes": 30,
-  "nextUpdateHint": "2026-12-05T22:00:00.000Z",
+  "nextUpdateHint": "2026-12-05T22:30:00.000Z",
   "stats": {
     "total": 140,
     "sourceCount": 26,
     "sourcesSucceeded": 25,
     "sourcesFailed": 1,
     "windowHours": 168,
-    "latestPublishedAt": "2026-12-05T20:22:40.000Z"
+    "latestPublishedAt": "2026-12-05T20:52:00.000Z"
   },
   "topics": [
     {
@@ -24,12 +24,12 @@
     {
       "name": "算力芯片",
       "count": 36,
-      "heat": 79
+      "heat": 78
     },
     {
       "name": "监管安全",
-      "count": 23,
-      "heat": 81
+      "count": 24,
+      "heat": 80
     },
     {
       "name": "研究论文",
@@ -54,7 +54,7 @@
     {
       "name": "人工智能动态",
       "count": 14,
-      "heat": 59
+      "heat": 61
     },
     {
       "name": "投融资",
@@ -80,7 +80,7 @@
       "fallback": false,
       "fallbackReason": "",
       "itemCount": 12,
-      "displayedCount": 7,
+      "displayedCount": 8,
       "latestFetchedAt": "2026-12-05T09:00:00.000Z",
       "latestDisplayedAt": "2026-12-05T09:00:00.000Z"
     },
@@ -176,9 +176,9 @@
       "fallback": false,
       "fallbackReason": "",
       "itemCount": 8,
-      "displayedCount": 1,
-      "latestFetchedAt": "2026-12-02T17:00:00.000Z",
-      "latestDisplayedAt": "2026-12-02T17:00:00.000Z"
+      "displayedCount": 0,
+      "latestFetchedAt": "2026-11-17T18:35:00.000Z",
+      "latestDisplayedAt": ""
     },
     {
       "id": "huggingface-blog",
@@ -316,13 +316,13 @@
       "language": "zh",
       "originLanguage": "en",
       "ok": true,
-      "liveOk": false,
-      "fallback": true,
-      "fallbackReason": "live feed returned no usable items",
+      "liveOk": true,
+      "fallback": false,
+      "fallbackReason": "",
       "itemCount": 1,
       "displayedCount": 1,
-      "latestFetchedAt": "2026-12-02T00:13:24.000Z",
-      "latestDisplayedAt": "2026-12-02T00:13:24.000Z"
+      "latestFetchedAt": "2026-12-05T20:52:00.000Z",
+      "latestDisplayedAt": "2026-12-05T20:52:00.000Z"
     },
     {
       "id": "reddit-artificial",
@@ -490,6 +490,22 @@
   ],
   "items": [
     {
+      "id": "hacker-news-ai-技术社区人工智能热榜发布人工智能相关动态",
+      "title": "技术社区人工智能热榜发布人工智能相关动态。",
+      "url": "https://arxiv.org/abs/1907.01470",
+      "source": "技术社区人工智能热榜",
+      "sourceId": "hacker-news-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-05T20:52:00.000Z",
+      "summary": "来自技术社区人工智能热榜的人工智能相关动态，已转写为中文摘要。",
+      "topics": [
+        "人工智能动态"
+      ],
+      "heat": 86,
+      "image": ""
+    },
+    {
       "id": "techcrunch-ai-开放人工智能公司和人工智能安全公司",
       "title": "开放人工智能公司和人工智能安全公司",
       "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
@@ -539,7 +555,7 @@
         "算力芯片",
         "开源生态"
       ],
-      "heat": 94,
+      "heat": 93,
       "image": ""
     },
     {
@@ -592,7 +608,7 @@
         "研究论文",
         "端侧智能"
       ],
-      "heat": 92,
+      "heat": 91,
       "image": ""
     },
     {
@@ -624,7 +640,7 @@
       "topics": [
         "算力芯片"
       ],
-      "heat": 88,
+      "heat": 87,
       "image": ""
     },
     {
@@ -673,7 +689,7 @@
         "模型发布",
         "研究论文"
       ],
-      "heat": 73,
+      "heat": 72,
       "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/CommitmentTuning1_Continuum.png"
     },
     {
@@ -705,7 +721,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 60,
+      "heat": 59,
       "image": ""
     },
     {
@@ -756,7 +772,7 @@
       "topics": [
         "模型发布"
       ],
-      "heat": 66,
+      "heat": 65,
       "image": ""
     },
     {
@@ -772,7 +788,7 @@
       "topics": [
         "算力芯片"
       ],
-      "heat": 62,
+      "heat": 61,
       "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC_DC_Gilad_Shainer_1.jpg"
     },
     {
@@ -841,38 +857,6 @@
         "人工智能动态"
       ],
       "heat": 49,
-      "image": ""
-    },
-    {
-      "id": "microsoft-ai-blog-来自向-在术语在微软-2026",
-      "title": "来自向 : 在术语在微软 2026",
-      "url": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
-      "source": "微软云与人工智能博客",
-      "sourceId": "microsoft-ai-blog",
-      "sourceType": "official",
-      "language": "zh",
-      "publishedAt": "2026-12-02T17:00:00.000Z",
-      "summary": "客户云服务和人工智能，和。来自向 : 在术语在微软 2026 首个在微软。",
-      "topics": [
-        "产品应用"
-      ],
-      "heat": 52,
-      "image": ""
-    },
-    {
-      "id": "hacker-news-ai-在只是微波炉",
-      "title": "在只是微波炉",
-      "url": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
-      "source": "技术社区人工智能热榜",
-      "sourceId": "hacker-news-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-02T00:13:24.000Z",
-      "summary": "来自技术社区人工智能热榜的人工智能相关动态，已转写为中文摘要。",
-      "topics": [
-        "人工智能动态"
-      ],
-      "heat": 46,
       "image": ""
     },
     {
@@ -957,7 +941,7 @@
       "topics": [
         "监管安全"
       ],
-      "heat": 90,
+      "heat": 89,
       "image": ""
     },
     {
@@ -1010,7 +994,7 @@
         "算力芯片",
         "监管安全"
       ],
-      "heat": 98,
+      "heat": 97,
       "image": ""
     },
     {
@@ -1026,7 +1010,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 69,
+      "heat": 68,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg"
     },
     {
@@ -1094,7 +1078,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 57,
+      "heat": 56,
       "image": ""
     },
     {
@@ -1142,7 +1126,7 @@
       "topics": [
         "算力芯片"
       ],
-      "heat": 62,
+      "heat": 61,
       "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61104-rrb-powering-ai-factories-unlocking_SSA03486-scaled.jpg"
     },
     {
@@ -1294,7 +1278,7 @@
       "topics": [
         "算力芯片"
       ],
-      "heat": 95,
+      "heat": 94,
       "image": ""
     },
     {
@@ -1343,7 +1327,7 @@
       "topics": [
         "监管安全"
       ],
-      "heat": 82,
+      "heat": 81,
       "image": ""
     },
     {
@@ -1355,12 +1339,12 @@
       "sourceType": "media",
       "language": "zh",
       "publishedAt": "2026-12-05T09:20:16.000Z",
-      "summary": "36氪获悉，华泰证券研报指出，11月全行业景气指数回落，大类板块中，上游资源、中游材料、必选消费景气改善程度居前。行业层面，景气线索更为均衡，内需、出海、涨价、人工智能链各有结构性亮点。配置上，短期尾部风险缓解，建议以超跌反弹思路布局，同时适度保持均衡：（1）科技内部优先关注半导体、光互连，挖掘前期“错杀”机会；（2）非科技关注小金属（稀土）、建材、创新药/、白酒、通用自动化……",
+      "summary": "36氪获悉，华泰证券研报指出，11月全行业景气指数回落，大类板块中，上游资源、中游材料、必选消费景气改善程度居前。行业层面，景气线索更为均衡，内需、出海、涨价、人工智能链���有结构性亮点。配置上，短期尾部风险缓解，建议以超跌反弹思路布局，同时适度保持均衡：（1）科技内部优先关注半导体、光互连，挖掘前期“错杀”机会；（2）非科技关注小金属（稀土）、建材、创新药/、白酒、通用自……",
       "topics": [
         "监管安全",
         "端侧智能"
       ],
-      "heat": 83,
+      "heat": 82,
       "image": ""
     },
     {
@@ -1377,7 +1361,7 @@
         "产品应用",
         "研究论文"
       ],
-      "heat": 85,
+      "heat": 84,
       "image": ""
     },
     {
@@ -1393,7 +1377,7 @@
       "topics": [
         "机器人"
       ],
-      "heat": 67,
+      "heat": 66,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg"
     },
     {
@@ -1745,7 +1729,7 @@
       "topics": [
         "算力芯片"
       ],
-      "heat": 82,
+      "heat": 81,
       "image": ""
     },
     {
@@ -1761,7 +1745,7 @@
       "topics": [
         "多模态"
       ],
-      "heat": 62,
+      "heat": 61,
       "image": ""
     },
     {
@@ -1778,7 +1762,7 @@
         "多模态",
         "端侧智能"
       ],
-      "heat": 63,
+      "heat": 62,
       "image": ""
     },
     {
@@ -2035,7 +2019,7 @@
         "算力芯片",
         "多模态"
       ],
-      "heat": 82,
+      "heat": 81,
       "image": ""
     },
     {
@@ -2067,7 +2051,7 @@
       "topics": [
         "模型发布"
       ],
-      "heat": 81,
+      "heat": 80,
       "image": ""
     },
     {
@@ -2085,7 +2069,7 @@
         "研究论文",
         "多模态"
       ],
-      "heat": 68,
+      "heat": 67,
       "image": ""
     },
     {
@@ -2101,7 +2085,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 53,
+      "heat": 52,
       "image": ""
     },
     {
@@ -2301,7 +2285,7 @@
       "topics": [
         "算力芯片"
       ],
-      "heat": 80,
+      "heat": 79,
       "image": ""
     },
     {
@@ -2317,7 +2301,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 77,
+      "heat": 76,
       "image": ""
     },
     {
@@ -2349,7 +2333,7 @@
       "topics": [
         "算力芯片"
       ],
-      "heat": 71,
+      "heat": 70,
       "image": ""
     },
     {
@@ -2521,7 +2505,7 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 98,
+      "heat": 97,
       "image": ""
     },
     {
@@ -2538,7 +2522,7 @@
         "模型发布",
         "投融资"
       ],
-      "heat": 93,
+      "heat": 92,
       "image": ""
     },
     {
@@ -2608,7 +2592,7 @@
         "投融资",
         "端侧智能"
       ],
-      "heat": 67,
+      "heat": 66,
       "image": ""
     },
     {
@@ -2624,7 +2608,7 @@
       "topics": [
         "算力芯片"
       ],
-      "heat": 58,
+      "heat": 57,
       "image": ""
     },
     {
@@ -2758,7 +2742,7 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 93,
+      "heat": 92,
       "image": ""
     },
     {
@@ -2809,7 +2793,7 @@
         "产品应用",
         "研究论文"
       ],
-      "heat": 75,
+      "heat": 74,
       "image": ""
     },
     {
@@ -2844,6 +2828,23 @@
         "产品应用"
       ],
       "heat": 50,
+      "image": ""
+    },
+    {
+      "id": "openai-news-带来开放人工智能公司进入安全",
+      "title": "带来开放人工智能公司进入安全",
+      "url": "https://openai.com/business/customer-stories/godaddy",
+      "source": "开放人工智能公司",
+      "sourceId": "openai-news",
+      "sourceType": "official",
+      "language": "zh",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "summary": "使用开放人工智能公司向加速代码评测和，强化，和安全进入产品。",
+      "topics": [
+        "产品应用",
+        "监管安全"
+      ],
+      "heat": 68,
       "image": ""
     }
   ]
