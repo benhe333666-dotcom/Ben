@@ -1,44 +1,44 @@
 {
-  "generatedAt": "2026-12-05T16:21:04.863Z",
+  "generatedAt": "2026-12-05T16:51:05.767Z",
   "cadenceMinutes": 30,
-  "nextUpdateHint": "2026-12-05T16:30:00.000Z",
+  "nextUpdateHint": "2026-12-05T17:00:00.000Z",
   "stats": {
     "total": 140,
     "sourceCount": 26,
     "sourcesSucceeded": 25,
     "sourcesFailed": 1,
     "windowHours": 168,
-    "latestPublishedAt": "2026-12-05T16:07:52.000Z"
+    "latestPublishedAt": "2026-12-05T16:45:11.000Z"
   },
   "topics": [
     {
       "name": "产品应用",
-      "count": 52,
+      "count": 51,
       "heat": 72
     },
     {
       "name": "模型发布",
-      "count": 47,
+      "count": 48,
       "heat": 75
     },
     {
       "name": "算力芯片",
-      "count": 33,
-      "heat": 79
+      "count": 36,
+      "heat": 80
     },
     {
       "name": "监管安全",
       "count": 23,
-      "heat": 79
+      "heat": 80
     },
     {
       "name": "研究论文",
       "count": 23,
-      "heat": 74
+      "heat": 73
     },
     {
       "name": "人工智能动态",
-      "count": 18,
+      "count": 17,
       "heat": 64
     },
     {
@@ -48,7 +48,7 @@
     },
     {
       "name": "多模态",
-      "count": 14,
+      "count": 13,
       "heat": 70
     },
     {
@@ -58,13 +58,13 @@
     },
     {
       "name": "投融资",
-      "count": 8,
-      "heat": 81
+      "count": 7,
+      "heat": 83
     },
     {
       "name": "机器人",
       "count": 6,
-      "heat": 82
+      "heat": 81
     }
   ],
   "sources": [
@@ -208,9 +208,9 @@
       "fallback": false,
       "fallbackReason": "",
       "itemCount": 10,
-      "displayedCount": 8,
-      "latestFetchedAt": "2026-12-05T01:29:08.000Z",
-      "latestDisplayedAt": "2026-12-05T01:29:08.000Z"
+      "displayedCount": 7,
+      "latestFetchedAt": "2026-12-05T16:45:11.000Z",
+      "latestDisplayedAt": "2026-12-05T16:45:11.000Z"
     },
     {
       "id": "ars-technica-ai",
@@ -319,10 +319,10 @@
       "liveOk": true,
       "fallback": false,
       "fallbackReason": "",
-      "itemCount": 2,
-      "displayedCount": 2,
-      "latestFetchedAt": "2026-12-05T14:04:26.000Z",
-      "latestDisplayedAt": "2026-12-05T14:04:26.000Z"
+      "itemCount": 3,
+      "displayedCount": 3,
+      "latestFetchedAt": "2026-12-05T15:16:06.000Z",
+      "latestDisplayedAt": "2026-12-05T15:16:06.000Z"
     },
     {
       "id": "reddit-artificial",
@@ -460,10 +460,10 @@
       "language": "zh",
       "originLanguage": "zh",
       "ok": true,
-      "liveOk": true,
-      "fallback": false,
-      "fallbackReason": "",
-      "itemCount": 20,
+      "liveOk": false,
+      "fallback": true,
+      "fallbackReason": "HTTP 466",
+      "itemCount": 7,
       "displayedCount": 7,
       "latestFetchedAt": "2026-12-04T11:30:13.000Z",
       "latestDisplayedAt": "2026-12-04T11:30:13.000Z"
@@ -479,16 +479,32 @@
       "liveOk": true,
       "fallback": false,
       "fallbackReason": "",
-      "itemCount": 7,
+      "itemCount": 8,
       "displayedCount": 7,
-      "latestFetchedAt": "2026-12-05T07:31:00.000Z",
-      "latestDisplayedAt": "2026-12-05T07:31:00.000Z"
+      "latestFetchedAt": "2026-12-05T13:45:00.000Z",
+      "latestDisplayedAt": "2026-12-05T13:45:00.000Z"
     }
   ],
   "failures": [
     "reddit-artificial: HTTP 404"
   ],
   "items": [
+    {
+      "id": "techcrunch-ai-科技创投媒体人工智能发布人工智能相关动态",
+      "title": "科技创投媒体人工智能发布人工智能相关动态。",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "source": "科技创投媒体人工智能",
+      "sourceId": "techcrunch-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-05T16:45:11.000Z",
+      "summary": "英伟达首席执行官，138 和 122 门。",
+      "topics": [
+        "算力芯片"
+      ],
+      "heat": 99,
+      "image": ""
+    },
     {
       "id": "the-decoder-中国人工智能开发者谷歌双子座模型-4-面向人工智能安全公司和开放人工智能公司模型",
       "title": "中国人工智能开发者谷歌双子座模型 4 面向人工智能安全公司和开放人工智能公司模型",
@@ -521,7 +537,23 @@
         "算力芯片",
         "研究论文"
       ],
-      "heat": 92,
+      "heat": 91,
+      "image": ""
+    },
+    {
+      "id": "hacker-news-ai-在人工智能安全公司",
+      "title": "在人工智能安全公司",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1y10bxa/nepotism_at_anthropic/",
+      "source": "技术社区人工智能热榜",
+      "sourceId": "hacker-news-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-05T15:16:06.000Z",
+      "summary": "来自技术社区人工智能热榜的人工智能相关动态，已转写为中文摘要。",
+      "topics": [
+        "监管安全"
+      ],
+      "heat": 94,
       "image": ""
     },
     {
@@ -543,19 +575,20 @@
       "image": ""
     },
     {
-      "id": "hacker-news-ai-克劳德模型向分享在",
-      "title": "克劳德模型向分享在",
-      "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
-      "source": "技术社区人工智能热榜",
-      "sourceId": "hacker-news-ai",
+      "id": "cnblogs-news-相关型号亮出狠活-用华为芯片跑出三倍效率-24小时从零造出浏览器",
+      "title": "相关型号亮出狠活！用华为芯片跑出三倍效率，24小时从零造出浏览器",
+      "url": "https://news.cnblogs.com/n/847327/",
+      "source": "博客园新闻",
+      "sourceId": "cnblogs-news",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-05T14:04:26.000Z",
-      "summary": "来自技术社区人工智能热榜的人工智能相关动态，已转写为中文摘要。",
+      "publishedAt": "2026-12-05T13:45:00.000Z",
+      "summary": "出品，网易科技作者，小小编辑，王凤枝 2。74 万亿参数的大模型，让它在国产芯片上跑出了新速度。12 月 3 日晚，发布新一代旗舰模型相关型号。除了写代码、做三维游戏和开发浏览器，这次更值得关注的，是它对底层架构和缓存机制的改造：让这个“大块头” 本文链接",
       "topics": [
-        "模型发布"
+        "模型发布",
+        "算力芯片"
       ],
-      "heat": 93,
+      "heat": 96,
       "image": ""
     },
     {
@@ -589,7 +622,7 @@
       "topics": [
         "机器人"
       ],
-      "heat": 85,
+      "heat": 84,
       "image": ""
     },
     {
@@ -605,39 +638,7 @@
       "topics": [
         "算力芯片"
       ],
-      "heat": 93,
-      "image": ""
-    },
-    {
-      "id": "cnblogs-news-后量子密码-破解传闻何以引发加密货币暴跌",
-      "title": "“后量子密码”破解传闻何以引发加密货币暴跌？",
-      "url": "https://news.cnblogs.com/n/847325/",
-      "source": "博客园新闻",
-      "sourceId": "cnblogs-news",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-05T07:31:00.000Z",
-      "summary": "随着人工智能技术加速发展，它所带来的影响正不断突破产业边界。近日，由于人工智能公司警告，发现了现有加密体系的漏洞，加密货币市场迎来了一轮剧烈抛售。12 月 3 日，比特币价格一度跌破每枚 51000 美元关口，与前一日收盘价相比一度下跌近 9000 美元，创下 2024 年 9 月以来的最低水平；本文链接",
-      "topics": [
-        "人工智能动态"
-      ],
-      "heat": 78,
-      "image": ""
-    },
-    {
-      "id": "techcrunch-ai-在新-英伟达作为",
-      "title": "在新，英伟达作为",
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "source": "科技创投媒体人工智能",
-      "sourceId": "techcrunch-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-05T01:29:08.000Z",
-      "summary": "解释为什么，公司向问题借助在。",
-      "topics": [
-        "算力芯片"
-      ],
-      "heat": 86,
+      "heat": 92,
       "image": ""
     },
     {
@@ -653,7 +654,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 76,
+      "heat": 75,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/phone-agent-mannequin-1152x648.jpg"
     },
     {
@@ -670,7 +671,7 @@
         "模型发布",
         "研究论文"
       ],
-      "heat": 78,
+      "heat": 77,
       "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/CommitmentTuning1_Continuum.png"
     },
     {
@@ -688,7 +689,7 @@
         "产品应用",
         "端侧智能"
       ],
-      "heat": 93,
+      "heat": 92,
       "image": ""
     },
     {
@@ -704,7 +705,7 @@
       "topics": [
         "算力芯片"
       ],
-      "heat": 77,
+      "heat": 76,
       "image": "https://media.wired.com/photos/6b11ead77e9470a00ed37db4/master/pass/Backchannel-Jensen-Testifies-2307466435-Business.jpg"
     },
     {
@@ -737,7 +738,7 @@
         "模型发布",
         "端侧智能"
       ],
-      "heat": 75,
+      "heat": 74,
       "image": ""
     },
     {
@@ -755,7 +756,7 @@
         "投融资",
         "端侧智能"
       ],
-      "heat": 78,
+      "heat": 77,
       "image": ""
     },
     {
@@ -823,7 +824,7 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 70,
+      "heat": 69,
       "image": ""
     },
     {
@@ -839,7 +840,7 @@
       "topics": [
         "模型发布"
       ],
-      "heat": 63,
+      "heat": 62,
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp"
     },
     {
@@ -938,7 +939,39 @@
       "topics": [
         "监管安全"
       ],
-      "heat": 95,
+      "heat": 94,
+      "image": ""
+    },
+    {
+      "id": "hacker-news-ai-克劳德模型向分享在",
+      "title": "克劳德模型向分享在",
+      "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+      "source": "技术社区人工智能热榜",
+      "sourceId": "hacker-news-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-05T14:04:26.000Z",
+      "summary": "来自技术社区人工智能热榜的人工智能相关动态，已转写为中文摘要。",
+      "topics": [
+        "模型发布"
+      ],
+      "heat": 93,
+      "image": ""
+    },
+    {
+      "id": "cnblogs-news-预测市场-黄仁勋2028年前离职的概率升至接近-50",
+      "title": "预测市场：黄仁勋2028年前离职的概率升至接近‌50%‌",
+      "url": "https://news.cnblogs.com/n/847326/",
+      "source": "博客园新闻",
+      "sourceId": "cnblogs-news",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-05T13:38:00.000Z",
+      "summary": "在本周多场听证会中，英伟达首席执行官黄仁勋遭遇了国会议员尖锐的质询。预测市场合约定价显示，黄仁勋此次重返英伟达很可能只是暂时的。他在 3 月前再度离职的概率为‌三分之一‌，而到 2028 年前离职的概率升至接近‌50%‌。不过，黄仁勋一直试图平息任何关于公司在没有他领导之下未来的讨论，他在回归后告诉本文链接",
+      "topics": [
+        "算力芯片"
+      ],
+      "heat": 91,
       "image": ""
     },
     {
@@ -956,7 +989,7 @@
         "投融资",
         "多模态"
       ],
-      "heat": 95,
+      "heat": 94,
       "image": ""
     },
     {
@@ -978,35 +1011,19 @@
       "image": ""
     },
     {
-      "id": "cnblogs-news-老套路受限之后-人工智能短剧有什么新路走",
-      "title": "老套路受限之后，人工智能短剧有什么新路走？",
-      "url": "https://news.cnblogs.com/n/847322/",
-      "source": "博客园新闻",
-      "sourceId": "cnblogs-news",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-05T07:26:23.000Z",
-      "summary": "文，虚眸就在前天，国家广播电视总局在京召开微短剧专项治理推进会。“霸总”“重生”“逆袭”“甜宠”“穿越”这几个大的类目被逐一点名。按照会议部署，平台要大幅降低这几类内容的占比，不得扎堆推荐套路雷同作品，严控同质化题材在榜数量，推荐算法不得优先推送、加权加热，搜索算法不得刻意优先展示，不得在导航本文链接",
-      "topics": [
-        "人工智能动态"
-      ],
-      "heat": 78,
-      "image": ""
-    },
-    {
-      "id": "techcrunch-ai-开放人工智能公司据报道在-50-十亿",
-      "title": "开放人工智能公司据报道在 $50 十亿",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "id": "techcrunch-ai-在新-英伟达作为",
+      "title": "在新，英伟达作为",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-05T00:14:47.000Z",
-      "summary": "据报道面向，公司借助新前沿模型，信息技术，和。",
+      "publishedAt": "2026-12-05T01:29:08.000Z",
+      "summary": "解释为什么，公司向问题借助在。",
       "topics": [
-        "模型发布"
+        "算力芯片"
       ],
-      "heat": 85,
+      "heat": 86,
       "image": ""
     },
     {
@@ -1088,7 +1105,7 @@
       "topics": [
         "模型发布"
       ],
-      "heat": 66,
+      "heat": 65,
       "image": ""
     },
     {
@@ -1104,7 +1121,7 @@
       "topics": [
         "端侧智能"
       ],
-      "heat": 65,
+      "heat": 64,
       "image": ""
     },
     {
@@ -1172,7 +1189,7 @@
         "产品应用",
         "研究论文"
       ],
-      "heat": 62,
+      "heat": 61,
       "image": ""
     },
     {
@@ -1258,22 +1275,6 @@
       "image": "https://media.wired.com/photos/6b0f408a3c014997828470dd/master/pass/AI-Lab-Recursive-Self-Improvement-AI-Business.jpg"
     },
     {
-      "id": "hacker-news-ai-在只是微波炉",
-      "title": "在只是微波炉",
-      "url": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
-      "source": "技术社区人工智能热榜",
-      "sourceId": "hacker-news-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-02T00:13:24.000Z",
-      "summary": "来自技术社区人工智能热榜的人工智能相关动态，已转写为中文摘要。",
-      "topics": [
-        "人工智能动态"
-      ],
-      "heat": 46,
-      "image": ""
-    },
-    {
       "id": "github-changelog-和在代码托管平台智能编程助手面向",
       "title": "和在代码托管平台智能编程助手面向",
       "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
@@ -1320,7 +1321,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 88,
+      "heat": 87,
       "image": ""
     },
     {
@@ -1358,36 +1359,35 @@
       "image": ""
     },
     {
-      "id": "cnblogs-news-陶哲轩国会演讲预警-当人工智能解开黎曼猜想-人类最后只剩这两个字",
-      "title": "陶哲轩国会演讲预警！当人工智能解开黎曼猜想，人类最后只剩这两个字",
-      "url": "https://news.cnblogs.com/n/847319/",
+      "id": "cnblogs-news-后量子密码-破解传闻何以引发加密货币暴跌",
+      "title": "“后量子密码”破解传闻何以引发加密货币暴跌？",
+      "url": "https://news.cnblogs.com/n/847325/",
       "source": "博客园新闻",
       "sourceId": "cnblogs-news",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-05T07:14:16.000Z",
-      "summary": "新智元报道就在今天，陶哲轩在国会上的发言刷屏了！菲尔兹奖得主、数学教授陶哲轩警告：超级智能已经把答案先送到了，而人类的理解，还在后头狂追。在国会听证会上，他直接给人工智能热泼了盆冷水——人工智能工程和产品一日千里，而基础科学可能连基本的问题都没弄清楚，人工智能安全和可解释性研究还严重缺经本文链接",
+      "publishedAt": "2026-12-05T07:31:00.000Z",
+      "summary": "随着人工智能技术加速发展，它所带来的影响正不断突破产业边界。近日，由于人工智能公司警告，发现了现有加密体系的漏洞，加密货币市场迎来了一轮剧烈抛售。12 月 3 日，比特币价格一度跌破每枚 51000 美元关口，与前一日收盘价相比一度下跌近 9000 美元，创下 2024 年 9 月以来的最低水平；本文链接",
       "topics": [
-        "监管安全",
-        "研究论文"
+        "人工智能动态"
       ],
-      "heat": 83,
+      "heat": 78,
       "image": ""
     },
     {
-      "id": "techcrunch-ai-新增-100-十亿向面向芯片",
-      "title": "新增 $100 十亿向面向芯片",
-      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "id": "techcrunch-ai-开放人工智能公司据报道在-50-十亿",
+      "title": "开放人工智能公司据报道在 $50 十亿",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-04T22:07:35.000Z",
-      "summary": "芯片？向 $100 十亿进入新芯片。",
+      "publishedAt": "2026-12-05T00:14:47.000Z",
+      "summary": "据报道面向，公司借助新前沿模型，信息技术，和。",
       "topics": [
-        "算力芯片"
+        "模型发布"
       ],
-      "heat": 76,
+      "heat": 85,
       "image": ""
     },
     {
@@ -1419,7 +1419,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 68,
+      "heat": 67,
       "image": ""
     },
     {
@@ -1453,7 +1453,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 57,
+      "heat": 56,
       "image": ""
     },
     {
@@ -1505,7 +1505,7 @@
         "产品应用",
         "研究论文"
       ],
-      "heat": 57,
+      "heat": 56,
       "image": ""
     },
     {
@@ -1609,6 +1609,22 @@
       ],
       "heat": 54,
       "image": "https://media.wired.com/photos/6b06f4d2c3af37e5a5191f64/master/pass/Local-AI-still.jpg"
+    },
+    {
+      "id": "hacker-news-ai-在只是微波炉",
+      "title": "在只是微波炉",
+      "url": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
+      "source": "技术社区人工智能热榜",
+      "sourceId": "hacker-news-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-02T00:13:24.000Z",
+      "summary": "来自技术社区人工智能热榜的人工智能相关动态，已转写为中文摘要。",
+      "topics": [
+        "人工智能动态"
+      ],
+      "heat": 46,
+      "image": ""
     },
     {
       "id": "mit-tech-review-ai-麻省理工科技评论人工智能发布人工智能相关动态",
@@ -1729,15 +1745,15 @@
       "image": ""
     },
     {
-      "id": "cnblogs-news-小红书开始-拉人入圈-人工智能时代要重做贴吧",
-      "title": "小红书开始“拉人入圈”，人工智能时代要重做贴吧？",
-      "url": "https://news.cnblogs.com/n/847318/",
+      "id": "cnblogs-news-老套路受限之后-人工智能短剧有什么新路走",
+      "title": "老套路受限之后，人工智能短剧有什么新路走？",
+      "url": "https://news.cnblogs.com/n/847322/",
       "source": "博客园新闻",
       "sourceId": "cnblogs-news",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-05T07:06:54.000Z",
-      "summary": "文，文娱价值官，作者丨星野，编辑丨美圻最近，不少小红书用户收到了来自官方账号“社牛薯”的私信。因为近期浏览过相关内容，有人被邀请加入“相关型号圈”；关注互联网行业的用户，则收到了“互联网大厂圈”的邀请。在官方的私信力推下，“手帐圈”更是在短短一小时内新增上万人。这让已经低调内测一本文链接",
+      "publishedAt": "2026-12-05T07:26:23.000Z",
+      "summary": "文，虚眸就在前天，国家广播电视总局在京召开微短剧专项治理推进会。“霸总”“重生”“逆袭”“甜宠”“穿越”这几个大的类目被逐一点名。按照会议部署，平台要大幅降低这几类内容的占比，不得扎堆推荐套路雷同作品，严控同质化题材在榜数量，推荐算法不得优先推送、加权加热，搜索算法不得刻意优先展示，不得在导航本文链接",
       "topics": [
         "人工智能动态"
       ],
@@ -1745,19 +1761,19 @@
       "image": ""
     },
     {
-      "id": "techcrunch-ai-开放人工智能公司-研究",
-      "title": "开放人工智能公司，研究",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "id": "techcrunch-ai-新增-100-十亿向面向芯片",
+      "title": "新增 $100 十亿向面向芯片",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-04T21:02:42.000Z",
-      "summary": "开放人工智能公司面向在实验室进入。",
+      "publishedAt": "2026-12-04T22:07:35.000Z",
+      "summary": "芯片？向 $100 十亿进入新芯片。",
       "topics": [
-        "研究论文"
+        "算力芯片"
       ],
-      "heat": 83,
+      "heat": 75,
       "image": ""
     },
     {
@@ -1843,7 +1859,7 @@
         "产品应用",
         "研究论文"
       ],
-      "heat": 70,
+      "heat": 69,
       "image": ""
     },
     {
@@ -2030,23 +2046,24 @@
         "算力芯片",
         "多模态"
       ],
-      "heat": 87,
+      "heat": 86,
       "image": ""
     },
     {
-      "id": "cnblogs-news-即梦上线全新桌面客户端-提供一站式人工智能创作体验",
-      "title": "即梦上线全新桌面客户端，提供一站式人工智能创作体验",
-      "url": "https://news.cnblogs.com/n/847316/",
+      "id": "cnblogs-news-陶哲轩国会演讲预警-当人工智能解开黎曼猜想-人类最后只剩这两个字",
+      "title": "陶哲轩国会演讲预警！当人工智能解开黎曼猜想，人类最后只剩这两个字",
+      "url": "https://news.cnblogs.com/n/847319/",
       "source": "博客园新闻",
       "sourceId": "cnblogs-news",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-05T07:00:00.000Z",
-      "summary": "12 月 3 日，即梦人工智能正式上线全新桌面客户端，面向专业视频创作者，构建一站式人工智能创作工作台，提供大屏高清创作、工程化项目管理、多任务批量生成能力。全新桌面端可联动飞书、百度网盘、等工具，支持操作电脑浏览器搜索灵感参考、批量执行任务，大幅降低复杂任务执行门本文链接",
+      "publishedAt": "2026-12-05T07:14:16.000Z",
+      "summary": "新智元报道就在今天，陶哲轩在国会上的发言刷屏了！菲尔兹奖得主、数学教授陶哲轩警告：超级智能已经把答案先送到了，而人类的理解，还在后头狂追。在国会听证会上，他直接给人工智能热泼了盆冷水——人工智能工程和产品一日千里，而基础科学可能连基本的问题都没弄清楚，人工智能安全和可解释性研究还严重缺经本文链接",
       "topics": [
-        "多模态"
+        "监管安全",
+        "研究论文"
       ],
-      "heat": 78,
+      "heat": 83,
       "image": ""
     },
     {
@@ -2067,19 +2084,19 @@
       "image": ""
     },
     {
-      "id": "techcrunch-ai-向人工智能面向",
-      "title": "向人工智能面向",
-      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "id": "techcrunch-ai-开放人工智能公司-研究",
+      "title": "开放人工智能公司，研究",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-04T13:00:00.000Z",
-      "summary": "人工智能智能体来自 : 和面向驱动向。",
+      "publishedAt": "2026-12-04T21:02:42.000Z",
+      "summary": "开放人工智能公司面向在实验室进入。",
       "topics": [
-        "产品应用"
+        "研究论文"
       ],
-      "heat": 68,
+      "heat": 82,
       "image": ""
     },
     {
@@ -2097,7 +2114,7 @@
         "多模态",
         "开源生态"
       ],
-      "heat": 72,
+      "heat": 71,
       "image": ""
     },
     {
@@ -2147,7 +2164,7 @@
         "产品应用",
         "研究论文"
       ],
-      "heat": 62,
+      "heat": 61,
       "image": ""
     },
     {
@@ -2316,6 +2333,22 @@
       "image": ""
     },
     {
+      "id": "cnblogs-news-小红书开始-拉人入圈-人工智能时代要重做贴吧",
+      "title": "小红书开始“拉人入圈”，人工智能时代要重做贴吧？",
+      "url": "https://news.cnblogs.com/n/847318/",
+      "source": "博客园新闻",
+      "sourceId": "cnblogs-news",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-05T07:06:54.000Z",
+      "summary": "文，文娱价值官，作者丨星野，编辑丨美圻最近，不少小红书用户收到了来自官方账号“社牛薯”的私信。因为近期浏览过相关内容，有人被邀请加入“相关型号圈”；关注互联网行业的用户，则收到了“互联网大厂圈”的邀请。在官方的私信力推下，“手帐圈”更是在短短一小时内新增上万人。这让已经低调内测一本文链接",
+      "topics": [
+        "人工智能动态"
+      ],
+      "heat": 78,
+      "image": ""
+    },
+    {
       "id": "qbitai-给机器人算时薪-给建工厂-逐际动力又爆非共识了",
       "title": "给机器人算时薪、给建工厂，逐际动力又爆非共识了",
       "url": "https://www.qbitai.com/2026/12/515122.html",
@@ -2329,6 +2362,22 @@
         "机器人"
       ],
       "heat": 81,
+      "image": ""
+    },
+    {
+      "id": "techcrunch-ai-向人工智能面向",
+      "title": "向人工智能面向",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "source": "科技创投媒体人工智能",
+      "sourceId": "techcrunch-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-04T13:00:00.000Z",
+      "summary": "人工智能智能体来自 : 和面向驱动向。",
+      "topics": [
+        "产品应用"
+      ],
+      "heat": 67,
       "image": ""
     },
     {
@@ -2346,23 +2395,7 @@
         "投融资",
         "端侧智能"
       ],
-      "heat": 72,
-      "image": ""
-    },
-    {
-      "id": "cnblogs-news-人工智能已经能-开盒-所有人",
-      "title": "人工智能已经能「开盒」所有人",
-      "url": "https://news.cnblogs.com/n/847309/",
-      "source": "博客园新闻",
-      "sourceId": "cnblogs-news",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-04T07:10:00.000Z",
-      "summary": "最近几天，关于人工智能安全的消息确实是有点过多了。昨天，一则关于人工智能可能已经攻破比特币底层密码技术的传言，引发了加密货币市场的恐慌。比特币一度暴跌近 14%，整个加密货币市场在 24 小时内蒸发了约 2000 亿美元。虽然目前还没有公开证据表明人工智能已经攻破了比特币的密码算法，一项最新的研本文链接",
-      "topics": [
-        "监管安全"
-      ],
-      "heat": 58,
+      "heat": 71,
       "image": ""
     },
     {
@@ -2379,22 +2412,6 @@
         "算力芯片",
         "多模态",
         "开源生态"
-      ],
-      "heat": 65,
-      "image": ""
-    },
-    {
-      "id": "techcrunch-ai-英伟达首席执行官在",
-      "title": "英伟达首席执行官在",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-      "source": "科技创投媒体人工智能",
-      "sourceId": "techcrunch-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-04T00:35:52.000Z",
-      "summary": "来自英伟达首席执行官，在芯片向，借助，和借助。",
-      "topics": [
-        "算力芯片"
       ],
       "heat": 65,
       "image": ""
@@ -2430,7 +2447,7 @@
         "算力芯片",
         "监管安全"
       ],
-      "heat": 62,
+      "heat": 61,
       "image": ""
     },
     {
@@ -2566,7 +2583,23 @@
         "投融资",
         "机器人"
       ],
-      "heat": 99,
+      "heat": 98,
+      "image": ""
+    },
+    {
+      "id": "cnblogs-news-即梦上线全新桌面客户端-提供一站式人工智能创作体验",
+      "title": "即梦上线全新桌面客户端，提供一站式人工智能创作体验",
+      "url": "https://news.cnblogs.com/n/847316/",
+      "source": "博客园新闻",
+      "sourceId": "cnblogs-news",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-05T07:00:00.000Z",
+      "summary": "12 月 3 日，即梦人工智能正式上线全新桌面客户端，面向专业视频创作者，构建一站式人工智能创作工作台，提供大屏高清创作、工程化项目管理、多任务批量生成能力。全新桌面端可联动飞书、百度网盘、等工具，支持操作电脑浏览器搜索灵感参考、批量执行任务，大幅降低复杂任务执行门本文链接",
+      "topics": [
+        "多模态"
+      ],
+      "heat": 78,
       "image": ""
     },
     {
@@ -2600,24 +2633,7 @@
         "产品应用",
         "研究论文"
       ],
-      "heat": 80,
-      "image": ""
-    },
-    {
-      "id": "cnblogs-news-抖音官方推出命令行工具-让人工智能智能体代发作品-替用户评论",
-      "title": "抖音官方推出命令行工具：让人工智能智能体代发作品、替用户评论",
-      "url": "https://news.cnblogs.com/n/847307/",
-      "source": "博客园新闻",
-      "sourceId": "cnblogs-news",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-04T06:44:00.000Z",
-      "summary": "12 月 4 日消息，抖音开放平台 12 月 3 日宣布推出官方命令行工具（ ），开放抖音、人工智能分身和兴趣卡三项能力。该工具允许用户将抖音账号接入人工智能智能体，通过自然语言指令完成作品分析、视频投稿、评论互动等操作。该工具还提供人工智能本文链接",
-      "topics": [
-        "产品应用",
-        "多模态"
-      ],
-      "heat": 62,
+      "heat": 79,
       "image": ""
     },
     {
@@ -2637,19 +2653,19 @@
       "image": ""
     },
     {
-      "id": "techcrunch-ai-科技创投媒体人工智能发布人工智能相关动态",
-      "title": "科技创投媒体人工智能发布人工智能相关动态。",
-      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "id": "techcrunch-ai-英伟达首席执行官在",
+      "title": "英伟达首席执行官在",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-04T00:14:12.000Z",
-      "summary": "来自科技创投媒体人工智能的人工智能相关动态，已转写为中文摘要。",
+      "publishedAt": "2026-12-04T00:35:52.000Z",
+      "summary": "来自英伟达首席执行官，在芯片向，借助，和借助。",
       "topics": [
-        "人工智能动态"
+        "算力芯片"
       ],
-      "heat": 57,
+      "heat": 65,
       "image": ""
     },
     {
@@ -2783,7 +2799,7 @@
         "算力芯片",
         "开源生态"
       ],
-      "heat": 92,
+      "heat": 91,
       "image": ""
     },
     {
@@ -2800,7 +2816,7 @@
         "产品应用",
         "投融资"
       ],
-      "heat": 77,
+      "heat": 76,
       "image": ""
     },
     {
@@ -2819,22 +2835,6 @@
         "算力芯片"
       ],
       "heat": 79,
-      "image": ""
-    },
-    {
-      "id": "techcrunch-ai-氛围式-编程创业公司向面向-风险",
-      "title": "氛围式，编程创业公司向面向，风险",
-      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-      "source": "科技创投媒体人工智能",
-      "sourceId": "techcrunch-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-03T22:22:38.000Z",
-      "summary": "谷歌，和创业公司谷歌进入人工智能编程平台向帮助用户客户。",
-      "topics": [
-        "投融资"
-      ],
-      "heat": 63,
       "image": ""
     }
   ]
