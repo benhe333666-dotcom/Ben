@@ -1,30 +1,30 @@
 {
-  "generatedAt": "2026-12-07T15:46:11.811Z",
+  "generatedAt": "2026-12-07T16:16:18.486Z",
   "cadenceMinutes": 30,
-  "nextUpdateHint": "2026-12-07T16:00:00.000Z",
+  "nextUpdateHint": "2026-12-07T16:30:00.000Z",
   "stats": {
     "total": 140,
     "sourceCount": 26,
     "sourcesSucceeded": 25,
     "sourcesFailed": 1,
     "windowHours": 168,
-    "latestPublishedAt": "2026-12-07T15:37:59.000Z"
+    "latestPublishedAt": "2026-12-07T16:09:36.000Z"
   },
   "topics": [
     {
       "name": "产品应用",
       "count": 67,
-      "heat": 76
+      "heat": 77
     },
     {
       "name": "模型发布",
-      "count": 42,
-      "heat": 75
+      "count": 43,
+      "heat": 76
     },
     {
       "name": "监管安全",
-      "count": 29,
-      "heat": 79
+      "count": 30,
+      "heat": 81
     },
     {
       "name": "算力芯片",
@@ -33,18 +33,23 @@
     },
     {
       "name": "研究论文",
-      "count": 23,
+      "count": 22,
       "heat": 75
     },
     {
       "name": "人工智能动态",
       "count": 18,
-      "heat": 72
+      "heat": 74
     },
     {
       "name": "多模态",
       "count": 13,
       "heat": 77
+    },
+    {
+      "name": "投融资",
+      "count": 10,
+      "heat": 82
     },
     {
       "name": "端侧智能",
@@ -55,11 +60,6 @@
       "name": "开源生态",
       "count": 9,
       "heat": 85
-    },
-    {
-      "name": "投融资",
-      "count": 9,
-      "heat": 81
     },
     {
       "name": "机器人",
@@ -209,8 +209,8 @@
       "fallbackReason": "",
       "itemCount": 10,
       "displayedCount": 8,
-      "latestFetchedAt": "2026-12-07T14:09:15.000Z",
-      "latestDisplayedAt": "2026-12-07T14:09:15.000Z"
+      "latestFetchedAt": "2026-12-07T15:47:33.000Z",
+      "latestDisplayedAt": "2026-12-07T15:47:33.000Z"
     },
     {
       "id": "ars-technica-ai",
@@ -225,8 +225,8 @@
       "fallbackReason": "",
       "itemCount": 10,
       "displayedCount": 7,
-      "latestFetchedAt": "2026-12-04T22:52:03.000Z",
-      "latestDisplayedAt": "2026-12-04T22:52:03.000Z"
+      "latestFetchedAt": "2026-12-07T16:00:39.000Z",
+      "latestDisplayedAt": "2026-12-07T16:00:39.000Z"
     },
     {
       "id": "the-verge-ai",
@@ -273,8 +273,8 @@
       "fallbackReason": "",
       "itemCount": 10,
       "displayedCount": 8,
-      "latestFetchedAt": "2026-12-07T15:37:59.000Z",
-      "latestDisplayedAt": "2026-12-07T15:37:59.000Z"
+      "latestFetchedAt": "2026-12-07T16:09:36.000Z",
+      "latestDisplayedAt": "2026-12-07T16:09:36.000Z"
     },
     {
       "id": "wired-ai",
@@ -486,19 +486,53 @@
     }
   ],
   "failures": [
-    "reddit-artificial: HTTP 404"
+    "reddit-artificial: HTTP 429"
   ],
   "items": [
     {
-      "id": "the-decoder-建设者在人工智能智能体和实验室持续模型在",
-      "title": "建设者在人工智能智能体和实验室持续模型在",
-      "url": "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/",
+      "id": "the-decoder-人工智能安全公司首席执行官使用向安全规则",
+      "title": "人工智能安全公司首席执行官使用向安全规则",
+      "url": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/",
       "source": "人工智能解码媒体",
       "sourceId": "the-decoder",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-07T15:37:59.000Z",
-      "summary": "人工智能智能体和面向成本，和人工智能，员工借助。在时间，人工智能在公司和向重要人工智能在安全。建设者在人工智能智能体和实验室持续模型在首个在人工智能解码媒体。",
+      "publishedAt": "2026-12-07T16:09:36.000Z",
+      "summary": "人工智能安全公司首席执行官在 2024 向公司向 1047。由，人工智能安全公司和来自监管和人工智能安全。人工智能安全公司首席执行官使用向安全规则首个在人工智能解码媒体。",
+      "topics": [
+        "产品应用",
+        "监管安全",
+        "投融资"
+      ],
+      "heat": 99,
+      "image": ""
+    },
+    {
+      "id": "ars-technica-ai-实时-向人工智能帮助",
+      "title": "实时: 向人工智能帮助",
+      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "source": "技术深度媒体人工智能",
+      "sourceId": "ars-technica-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-07T16:00:39.000Z",
+      "summary": "面向借助，帮助人工智能法案。",
+      "topics": [
+        "人工智能动态"
+      ],
+      "heat": 90,
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg"
+    },
+    {
+      "id": "techcrunch-ai-开放人工智能公司向向智能聊天助手",
+      "title": "开放人工智能公司向向智能聊天助手",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "source": "科技创投媒体人工智能",
+      "sourceId": "techcrunch-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-07T15:47:33.000Z",
+      "summary": "开放人工智能公司向，向持续智能聊天助手。",
       "topics": [
         "模型发布",
         "产品应用",
@@ -520,23 +554,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 87,
-      "image": ""
-    },
-    {
-      "id": "techcrunch-ai-特斯拉-呼吁在",
-      "title": "特斯拉，呼吁在",
-      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-      "source": "科技创投媒体人工智能",
-      "sourceId": "techcrunch-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-07T14:09:15.000Z",
-      "summary": "特斯拉信息技术向。",
-      "topics": [
-        "投融资"
-      ],
-      "heat": 90,
+      "heat": 86,
       "image": ""
     },
     {
@@ -552,7 +570,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 86,
+      "heat": 85,
       "image": ""
     },
     {
@@ -568,7 +586,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 88,
+      "heat": 87,
       "image": ""
     },
     {
@@ -584,7 +602,7 @@
       "topics": [
         "算力芯片"
       ],
-      "heat": 94,
+      "heat": 93,
       "image": ""
     },
     {
@@ -600,7 +618,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 88,
+      "heat": 87,
       "image": ""
     },
     {
@@ -648,7 +666,7 @@
       "topics": [
         "开源生态"
       ],
-      "heat": 83,
+      "heat": 82,
       "image": ""
     },
     {
@@ -664,7 +682,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 86,
+      "heat": 85,
       "image": ""
     },
     {
@@ -682,7 +700,7 @@
         "算力芯片",
         "研究论文"
       ],
-      "heat": 95,
+      "heat": 94,
       "image": ""
     },
     {
@@ -700,7 +718,7 @@
         "监管安全",
         "研究论文"
       ],
-      "heat": 98,
+      "heat": 97,
       "image": ""
     },
     {
@@ -716,7 +734,7 @@
       "topics": [
         "多模态"
       ],
-      "heat": 79,
+      "heat": 78,
       "image": ""
     },
     {
@@ -732,7 +750,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 78,
+      "heat": 77,
       "image": ""
     },
     {
@@ -750,22 +768,6 @@
       ],
       "heat": 63,
       "image": ""
-    },
-    {
-      "id": "ars-technica-ai-向客户-在-2027-需求智能体",
-      "title": "向客户: 在 2027，需求智能体",
-      "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
-      "source": "技术深度媒体人工智能",
-      "sourceId": "ars-technica-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-04T22:52:03.000Z",
-      "summary": "来自技术深度媒体人工智能的人工智能相关动态，已转写为中文摘要。",
-      "topics": [
-        "产品应用"
-      ],
-      "heat": 50,
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/phone-agent-mannequin-1152x648.jpg"
     },
     {
       "id": "arxiv-cs-lg-论文新进展-模型评测方向研究",
@@ -904,6 +906,24 @@
       "image": ""
     },
     {
+      "id": "the-decoder-建设者在人工智能智能体和实验室持续模型在",
+      "title": "建设者在人工智能智能体和实验室持续模型在",
+      "url": "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/",
+      "source": "人工智能解码媒体",
+      "sourceId": "the-decoder",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-07T15:37:59.000Z",
+      "summary": "人工智能智能体和面向成本，和人工智能，员工借助。在时间，人工智能在公司和向重要人工智能在安全。建设者在人工智能智能体和实验室持续模型在首个在人工智能解码媒体。",
+      "topics": [
+        "模型发布",
+        "产品应用",
+        "监管安全"
+      ],
+      "heat": 99,
+      "image": ""
+    },
+    {
       "id": "ithome-哈佛研究-美国仅-2-9-消费者为人工智能付费-开放人工智能公司智能聊天助手-谷歌双子座模型等一年留存率暴跌超-5-成",
       "title": "哈佛研究：美国仅 2.9% 消费者为人工智能付费，开放人工智能公司智能聊天助手、谷歌双子座模型等一年留存率暴跌超 5 成",
       "url": "https://www.ithome.com/1/038/300.htm",
@@ -922,36 +942,19 @@
       "image": ""
     },
     {
-      "id": "techcrunch-ai-更新打开-来源模型-推出",
-      "title": "更新打开，来源模型，推出",
-      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "id": "techcrunch-ai-特斯拉-呼吁在",
+      "title": "特斯拉，呼吁在",
+      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-07T14:00:00.000Z",
-      "summary": "模型模式向语音，面向",
+      "publishedAt": "2026-12-07T14:09:15.000Z",
+      "summary": "特斯拉信息技术向。",
       "topics": [
-        "模型发布",
-        "多模态"
+        "投融资"
       ],
-      "heat": 95,
-      "image": ""
-    },
-    {
-      "id": "the-decoder-首席执行官全球人工智能规则向重要",
-      "title": "首席执行官全球人工智能规则向重要",
-      "url": "https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident/",
-      "source": "人工智能解码媒体",
-      "sourceId": "the-decoder",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-07T12:04:44.000Z",
-      "summary": "首席执行官向新人工智能和在时间，数据中心基础设施在向帮助全球人工智能平台。首席执行官全球人工智能规则向重要首个在人工智能解码媒体。",
-      "topics": [
-        "产品应用"
-      ],
-      "heat": 86,
+      "heat": 89,
       "image": ""
     },
     {
@@ -985,7 +988,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 85,
+      "heat": 84,
       "image": ""
     },
     {
@@ -1037,7 +1040,7 @@
         "监管安全",
         "投融资"
       ],
-      "heat": 93,
+      "heat": 92,
       "image": ""
     },
     {
@@ -1076,20 +1079,20 @@
       "image": ""
     },
     {
-      "id": "ars-technica-ai-实时-向人工智能帮助",
-      "title": "实时: 向人工智能帮助",
-      "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "id": "ars-technica-ai-向客户-在-2027-需求智能体",
+      "title": "向客户: 在 2027，需求智能体",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
       "source": "技术深度媒体人工智能",
       "sourceId": "ars-technica-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-04T19:48:39.000Z",
-      "summary": "面向借助，帮助人工智能法案。",
+      "publishedAt": "2026-12-04T22:52:03.000Z",
+      "summary": "来自技术深度媒体人工智能的人工智能相关动态，已转写为中文摘要。",
       "topics": [
-        "人工智能动态"
+        "产品应用"
       ],
       "heat": 50,
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg"
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/phone-agent-mannequin-1152x648.jpg"
     },
     {
       "id": "arxiv-cs-lg-论文新进展-人工智能前沿研究",
@@ -1274,40 +1277,40 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 87,
+      "heat": 86,
       "image": ""
     },
     {
-      "id": "techcrunch-ai-安全-19-百万序列-更好在时间",
-      "title": "安全 $19 百万序列，更好在时间",
-      "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+      "id": "techcrunch-ai-更新打开-来源模型-推出",
+      "title": "更新打开，来源模型，推出",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-07T13:00:00.000Z",
-      "summary": "安全在在部件安全:。",
+      "publishedAt": "2026-12-07T14:00:00.000Z",
+      "summary": "模型模式向语音，面向",
       "topics": [
-        "监管安全"
+        "模型发布",
+        "多模态"
       ],
-      "heat": 89,
+      "heat": 94,
       "image": ""
     },
     {
-      "id": "the-decoder-50-规则面向数据中心",
-      "title": "50 规则面向数据中心",
-      "url": "https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/",
+      "id": "the-decoder-首席执行官全球人工智能规则向重要",
+      "title": "首席执行官全球人工智能规则向重要",
+      "url": "https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident/",
       "source": "人工智能解码媒体",
       "sourceId": "the-decoder",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-07T11:30:28.000Z",
-      "summary": "首席执行官全球人工智能基础设施在 $42 和。关于 20 作为作为 2027。在数据中心，借助向借助。50 规则面向数据中心首个在人工智能解码媒体。",
+      "publishedAt": "2026-12-07T12:04:44.000Z",
+      "summary": "首席执行官向新人工智能和在时间，数据中心基础设施在向帮助全球人工智能平台。首席执行官全球人工智能规则向重要首个在人工智能解码媒体。",
       "topics": [
-        "产品应用",
-        "投融资"
+        "产品应用"
       ],
-      "heat": 91,
+      "heat": 86,
       "image": ""
     },
     {
@@ -1357,7 +1360,7 @@
       "topics": [
         "算力芯片"
       ],
-      "heat": 84,
+      "heat": 83,
       "image": ""
     },
     {
@@ -1627,6 +1630,39 @@
       "image": ""
     },
     {
+      "id": "techcrunch-ai-安全-19-百万序列-更好在时间",
+      "title": "安全 $19 百万序列，更好在时间",
+      "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+      "source": "科技创投媒体人工智能",
+      "sourceId": "techcrunch-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-07T13:00:00.000Z",
+      "summary": "安全在在部件安全:。",
+      "topics": [
+        "监管安全"
+      ],
+      "heat": 88,
+      "image": ""
+    },
+    {
+      "id": "the-decoder-50-规则面向数据中心",
+      "title": "50 规则面向数据中心",
+      "url": "https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/",
+      "source": "人工智能解码媒体",
+      "sourceId": "the-decoder",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-07T11:30:28.000Z",
+      "summary": "首席执行官全球人工智能基础设施在 $42 和。关于 20 作为作为 2027。在数据中心，借助向借助。50 规则面向数据中心首个在人工智能解码媒体。",
+      "topics": [
+        "产品应用",
+        "投融资"
+      ],
+      "heat": 91,
+      "image": ""
+    },
+    {
       "id": "thirty-six-kr-最前线丨首席执行官莱夫-林德纳-中国科技出海-欧洲消费者只为-看得见的收益-买单",
       "title": "最前线丨首席执行官莱夫·林德纳：中国科技出海，欧洲消费者只为“看得见的收益”买单",
       "url": "https://36kr.com/p/4102042111640840?f=rss",
@@ -1641,24 +1677,6 @@
         "机器人"
       ],
       "heat": 89,
-      "image": ""
-    },
-    {
-      "id": "the-decoder-智能新限制在人工智能研究帮助",
-      "title": "智能新限制在人工智能研究帮助",
-      "url": "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/",
-      "source": "人工智能解码媒体",
-      "sourceId": "the-decoder",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-07T09:37:20.000Z",
-      "summary": "在人工智能，研究人工智能安全公司，开放人工智能公司，和谷歌在。向来自开放人工智能公司和人工智能安全公司，和，政府询问实验室向。智能新限制在人工智能研究帮助首个在人工智能解码媒体。",
-      "topics": [
-        "产品应用",
-        "监管安全",
-        "研究论文"
-      ],
-      "heat": 99,
       "image": ""
     },
     {
@@ -1708,7 +1726,7 @@
       "topics": [
         "算力芯片"
       ],
-      "heat": 79,
+      "heat": 78,
       "image": ""
     },
     {
@@ -1724,24 +1742,7 @@
       "topics": [
         "多模态"
       ],
-      "heat": 77,
-      "image": ""
-    },
-    {
-      "id": "techcrunch-ai-氛围式-编程创业公司人工智能应用建设者-100-百万",
-      "title": "氛围式，编程创业公司人工智能应用建设者 $100 百万",
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "source": "科技创投媒体人工智能",
-      "sourceId": "techcrunch-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-06T21:42:49.000Z",
-      "summary": "应用，构建客户向。",
-      "topics": [
-        "产品应用",
-        "投融资"
-      ],
-      "heat": 81,
+      "heat": 76,
       "image": ""
     },
     {
@@ -1929,6 +1930,24 @@
       "image": ""
     },
     {
+      "id": "the-decoder-智能新限制在人工智能研究帮助",
+      "title": "智能新限制在人工智能研究帮助",
+      "url": "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/",
+      "source": "人工智能解码媒体",
+      "sourceId": "the-decoder",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-07T09:37:20.000Z",
+      "summary": "在人工智能，研究人工智能安全公司，开放人工智能公司，和谷歌在。向来自开放人工智能公司和人工智能安全公司，和，政府询问实验室向。智能新限制在人工智能研究帮助首个在人工智能解码媒体。",
+      "topics": [
+        "产品应用",
+        "监管安全",
+        "研究论文"
+      ],
+      "heat": 99,
+      "image": ""
+    },
+    {
       "id": "leiphone-商汤大装置携手昆明市呈贡区-打造万国产智算集群",
       "title": "商汤大装置携手昆明市呈贡区，打造万国产智算集群",
       "url": "https://www.leiphone.com/category/ai/crXC0fIjlcPkjxkk.html",
@@ -1961,7 +1980,7 @@
         "多模态",
         "端侧智能"
       ],
-      "heat": 92,
+      "heat": 91,
       "image": ""
     },
     {
@@ -1993,7 +2012,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 79,
+      "heat": 78,
       "image": ""
     },
     {
@@ -2013,35 +2032,20 @@
       "image": ""
     },
     {
-      "id": "techcrunch-ai-科技创投媒体人工智能发布人工智能相关动态",
-      "title": "科技创投媒体人工智能发布人工智能相关动态。",
-      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "id": "techcrunch-ai-氛围式-编程创业公司人工智能应用建设者-100-百万",
+      "title": "氛围式，编程创业公司人工智能应用建设者 $100 百万",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-06T21:03:40.000Z",
-      "summary": "来自科技创投媒体人工智能的人工智能相关动态，已转写为中文摘要。",
+      "publishedAt": "2026-12-06T21:42:49.000Z",
+      "summary": "应用，构建客户向。",
       "topics": [
-        "人工智能动态"
+        "产品应用",
+        "投融资"
       ],
-      "heat": 75,
-      "image": ""
-    },
-    {
-      "id": "the-decoder-为什么人工智能来自",
-      "title": "为什么人工智能来自",
-      "url": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/",
-      "source": "人工智能解码媒体",
-      "sourceId": "the-decoder",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-06T17:34:57.000Z",
-      "summary": "2016 人工智能在最时间在和没有向。信息技术为什么每个来自人工智能在。为什么人工智能来自首个在人工智能解码媒体。",
-      "topics": [
-        "产品应用"
-      ],
-      "heat": 71,
+      "heat": 80,
       "image": ""
     },
     {
@@ -2190,7 +2194,7 @@
       "topics": [
         "投融资"
       ],
-      "heat": 86,
+      "heat": 85,
       "image": ""
     },
     {
@@ -2242,7 +2246,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 83,
+      "heat": 82,
       "image": ""
     },
     {
@@ -2278,38 +2282,35 @@
       "image": ""
     },
     {
-      "id": "techcrunch-ai-认为英伟达",
-      "title": "认为英伟达",
-      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "id": "techcrunch-ai-科技创投媒体人工智能发布人工智能相关动态",
+      "title": "科技创投媒体人工智能发布人工智能相关动态。",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-06T20:29:22.000Z",
-      "summary": "在新闻向英伟达。",
+      "publishedAt": "2026-12-06T21:03:40.000Z",
+      "summary": "来自科技创投媒体人工智能的人工智能相关动态，已转写为中文摘要。",
       "topics": [
-        "产品应用",
-        "算力芯片"
+        "人工智能动态"
       ],
-      "heat": 88,
+      "heat": 75,
       "image": ""
     },
     {
-      "id": "the-decoder-新闻克劳德模型用户向",
-      "title": "新闻克劳德模型用户向",
-      "url": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
+      "id": "the-decoder-为什么人工智能来自",
+      "title": "为什么人工智能来自",
+      "url": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/",
       "source": "人工智能解码媒体",
       "sourceId": "the-decoder",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-06T14:01:43.000Z",
-      "summary": "关于 10 在克劳德模型。人工智能在在，分享人工智能安全公司。新闻，询问克劳德模型面向帮助向。新闻克劳德模型用户向首个在人工智能解码媒体。",
+      "publishedAt": "2026-12-06T17:34:57.000Z",
+      "summary": "2016 人工智能在最时间在和没有向。信息技术为什么每个来自人工智能在。为什么人工智能来自首个在人工智能解码媒体。",
       "topics": [
-        "模型发布",
-        "产品应用",
-        "监管安全"
+        "产品应用"
       ],
-      "heat": 86,
+      "heat": 70,
       "image": ""
     },
     {
@@ -2428,7 +2429,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 86,
+      "heat": 85,
       "image": ""
     },
     {
@@ -2444,7 +2445,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 86,
+      "heat": 85,
       "image": ""
     },
     {
@@ -2497,7 +2498,7 @@
         "产品应用",
         "多模态"
       ],
-      "heat": 94,
+      "heat": 93,
       "image": ""
     },
     {
@@ -2515,39 +2516,40 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 94,
+      "heat": 93,
       "image": ""
     },
     {
-      "id": "techcrunch-ai-首席执行官我们人工智能",
-      "title": "首席执行官我们人工智能",
-      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "id": "techcrunch-ai-认为英伟达",
+      "title": "认为英伟达",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-06T16:32:36.000Z",
-      "summary": "首席执行官旗舰版认为信息技术向创业公司人工智能工具作为。",
+      "publishedAt": "2026-12-06T20:29:22.000Z",
+      "summary": "在新闻向英伟达。",
       "topics": [
-        "投融资"
+        "产品应用",
+        "算力芯片"
       ],
-      "heat": 71,
+      "heat": 87,
       "image": ""
     },
     {
-      "id": "the-decoder-呼吁时刻信息技术",
-      "title": "呼吁时刻信息技术",
-      "url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
+      "id": "the-decoder-新闻克劳德模型用户向",
+      "title": "新闻克劳德模型用户向",
+      "url": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
       "source": "人工智能解码媒体",
       "sourceId": "the-decoder",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-06T13:00:23.000Z",
-      "summary": "呼吁人工智能安全公司 ö 在 $1 百万。和。信息技术评测作为。呼吁时刻信息技术首个在人工智能解码媒体。",
+      "publishedAt": "2026-12-06T14:01:43.000Z",
+      "summary": "关于 10 在克劳德模型。人工智能在在，分享人工智能安全公司。新闻，询问克劳德模型面向帮助向。新闻克劳德模型用户向首个在人工智能解码媒体。",
       "topics": [
+        "模型发布",
         "产品应用",
-        "监管安全",
-        "研究论文"
+        "监管安全"
       ],
       "heat": 85,
       "image": ""
@@ -2667,7 +2669,7 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 99,
+      "heat": 98,
       "image": ""
     },
     {
@@ -2683,7 +2685,7 @@
       "topics": [
         "监管安全"
       ],
-      "heat": 86,
+      "heat": 85,
       "image": ""
     },
     {
@@ -2718,7 +2720,41 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 94,
+      "heat": 93,
+      "image": ""
+    },
+    {
+      "id": "techcrunch-ai-首席执行官我们人工智能",
+      "title": "首席执行官我们人工智能",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "source": "科技创投媒体人工智能",
+      "sourceId": "techcrunch-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-06T16:32:36.000Z",
+      "summary": "首席执行官旗舰版认为信息技术向创业公司人工智能工具作为。",
+      "topics": [
+        "投融资"
+      ],
+      "heat": 71,
+      "image": ""
+    },
+    {
+      "id": "the-decoder-呼吁时刻信息技术",
+      "title": "呼吁时刻信息技术",
+      "url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
+      "source": "人工智能解码媒体",
+      "sourceId": "the-decoder",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-06T13:00:23.000Z",
+      "summary": "呼吁人工智能安全公司 ö 在 $1 百万。和。信息技术评测作为。呼吁时刻信息技术首个在人工智能解码媒体。",
+      "topics": [
+        "产品应用",
+        "监管安全",
+        "研究论文"
+      ],
+      "heat": 84,
       "image": ""
     },
     {
@@ -2737,40 +2773,6 @@
         "开源生态"
       ],
       "heat": 82,
-      "image": ""
-    },
-    {
-      "id": "the-decoder-首席执行官人工智能",
-      "title": "首席执行官人工智能",
-      "url": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/",
-      "source": "人工智能解码媒体",
-      "sourceId": "the-decoder",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-06T11:44:43.000Z",
-      "summary": "首席执行官旗舰版，人工智能，信息技术正确 65 时间在公司。问题，最使用人工智能。首席执行官人工智能首个在人工智能解码媒体。",
-      "topics": [
-        "产品应用"
-      ],
-      "heat": 66,
-      "image": ""
-    },
-    {
-      "id": "techcrunch-ai-开放人工智能公司和人工智能安全公司",
-      "title": "开放人工智能公司和人工智能安全公司",
-      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "source": "科技创投媒体人工智能",
-      "sourceId": "techcrunch-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-05T20:22:40.000Z",
-      "summary": "开放人工智能公司和人工智能安全公司发布研究在安全。",
-      "topics": [
-        "产品应用",
-        "监管安全",
-        "研究论文"
-      ],
-      "heat": 72,
       "image": ""
     },
     {
