@@ -1,25 +1,30 @@
 {
-  "generatedAt": "2026-12-11T17:25:50.852Z",
+  "generatedAt": "2026-12-11T17:56:13.092Z",
   "cadenceMinutes": 30,
-  "nextUpdateHint": "2026-12-11T17:30:00.000Z",
+  "nextUpdateHint": "2026-12-11T18:00:00.000Z",
   "stats": {
     "total": 140,
     "sourceCount": 26,
     "sourcesSucceeded": 25,
     "sourcesFailed": 1,
     "windowHours": 168,
-    "latestPublishedAt": "2026-12-11T17:00:02.000Z"
+    "latestPublishedAt": "2026-12-11T17:47:29.000Z"
   },
   "topics": [
     {
       "name": "产品应用",
-      "count": 63,
+      "count": 64,
       "heat": 82
     },
     {
       "name": "模型发布",
-      "count": 59,
-      "heat": 81
+      "count": 61,
+      "heat": 82
+    },
+    {
+      "name": "监管安全",
+      "count": 27,
+      "heat": 85
     },
     {
       "name": "算力芯片",
@@ -27,24 +32,14 @@
       "heat": 87
     },
     {
-      "name": "监管安全",
-      "count": 25,
-      "heat": 86
-    },
-    {
       "name": "研究论文",
-      "count": 21,
-      "heat": 80
+      "count": 22,
+      "heat": 81
     },
     {
       "name": "人工智能动态",
       "count": 19,
-      "heat": 77
-    },
-    {
-      "name": "多模态",
-      "count": 14,
-      "heat": 85
+      "heat": 76
     },
     {
       "name": "端侧智能",
@@ -52,19 +47,24 @@
       "heat": 84
     },
     {
-      "name": "投融资",
+      "name": "多模态",
       "count": 14,
+      "heat": 84
+    },
+    {
+      "name": "投融资",
+      "count": 12,
       "heat": 78
     },
     {
       "name": "开源生态",
-      "count": 8,
+      "count": 7,
       "heat": 83
     },
     {
       "name": "机器人",
-      "count": 5,
-      "heat": 82
+      "count": 4,
+      "heat": 89
     }
   ],
   "sources": [
@@ -81,8 +81,8 @@
       "fallbackReason": "",
       "itemCount": 12,
       "displayedCount": 8,
-      "latestFetchedAt": "2026-12-10T15:00:00.000Z",
-      "latestDisplayedAt": "2026-12-10T15:00:00.000Z"
+      "latestFetchedAt": "2026-12-11T00:00:00.000Z",
+      "latestDisplayedAt": "2026-12-11T00:00:00.000Z"
     },
     {
       "id": "google-ai-blog",
@@ -224,7 +224,7 @@
       "fallback": false,
       "fallbackReason": "",
       "itemCount": 10,
-      "displayedCount": 5,
+      "displayedCount": 4,
       "latestFetchedAt": "2026-12-10T19:48:22.000Z",
       "latestDisplayedAt": "2026-12-10T19:48:22.000Z"
     },
@@ -273,8 +273,8 @@
       "fallbackReason": "",
       "itemCount": 10,
       "displayedCount": 8,
-      "latestFetchedAt": "2026-12-11T16:19:10.000Z",
-      "latestDisplayedAt": "2026-12-11T16:19:10.000Z"
+      "latestFetchedAt": "2026-12-11T17:47:29.000Z",
+      "latestDisplayedAt": "2026-12-11T17:47:29.000Z"
     },
     {
       "id": "wired-ai",
@@ -316,9 +316,9 @@
       "language": "zh",
       "originLanguage": "en",
       "ok": true,
-      "liveOk": true,
-      "fallback": false,
-      "fallbackReason": "",
+      "liveOk": false,
+      "fallback": true,
+      "fallbackReason": "live feed returned no usable items",
       "itemCount": 1,
       "displayedCount": 1,
       "latestFetchedAt": "2026-12-10T17:17:34.000Z",
@@ -464,7 +464,7 @@
       "fallback": false,
       "fallbackReason": "",
       "itemCount": 20,
-      "displayedCount": 8,
+      "displayedCount": 9,
       "latestFetchedAt": "2026-12-11T08:05:32.000Z",
       "latestDisplayedAt": "2026-12-11T08:05:32.000Z"
     },
@@ -479,16 +479,34 @@
       "liveOk": true,
       "fallback": false,
       "fallbackReason": "",
-      "itemCount": 15,
+      "itemCount": 16,
       "displayedCount": 9,
-      "latestFetchedAt": "2026-12-11T05:50:00.000Z",
-      "latestDisplayedAt": "2026-12-11T05:50:00.000Z"
+      "latestFetchedAt": "2026-12-11T06:01:00.000Z",
+      "latestDisplayedAt": "2026-12-11T06:01:00.000Z"
     }
   ],
   "failures": [
     "reddit-artificial: HTTP 429"
   ],
   "items": [
+    {
+      "id": "the-decoder-阿里巴巴通义千问团队发布通义千问-人工智能模型生成图像-和作为代码",
+      "title": "阿里巴巴通义千问团队发布通义千问，人工智能模型生成图像，和作为代码",
+      "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
+      "source": "人工智能解码媒体",
+      "sourceId": "the-decoder",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-11T17:47:29.000Z",
+      "summary": "阿里巴巴通义千问团队发布通义千问，人工智能模型生成借助，和在代码。在，信息技术使用和音频呼吁。每个。团队向分享基准测试关于模型。阿里巴巴通义千问团队发布通义千问，人工智能模型生成图像，和作为代码首个在人工智能解码媒体。",
+      "topics": [
+        "模型发布",
+        "产品应用",
+        "研究论文"
+      ],
+      "heat": 99,
+      "image": ""
+    },
     {
       "id": "google-research-10-来自论文向百万人工智能",
       "title": "10 : 来自论文向百万人工智能",
@@ -502,7 +520,7 @@
       "topics": [
         "研究论文"
       ],
-      "heat": 93,
+      "heat": 92,
       "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/AIEyeScreeningsFigure1-RetinalFundusScreening.png"
     },
     {
@@ -518,25 +536,8 @@
       "topics": [
         "算力芯片"
       ],
-      "heat": 97,
+      "heat": 96,
       "image": "https://media.wired.com/photos/6b1b3ba1d8ffbb729bb963a4/master/pass/Backchannel-Nvidia-Still-Operates-as-Startup-Business-1172486216.jpg"
-    },
-    {
-      "id": "the-decoder-开放人工智能公司首个用户人工智能",
-      "title": "开放人工智能公司首个用户人工智能",
-      "url": "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/",
-      "source": "人工智能解码媒体",
-      "sourceId": "the-decoder",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-11T16:19:10.000Z",
-      "summary": "开放人工智能公司首个 : 智能聊天助手智能编程工具使用 0.33，最 10 向 2.9。接口和，和开放人工智能公司公司。开放人工智能公司首个用户人工智能首个在人工智能解码媒体。",
-      "topics": [
-        "模型发布",
-        "产品应用"
-      ],
-      "heat": 99,
-      "image": ""
     },
     {
       "id": "ithome-全球服务器市场相关型号收入几乎同比翻倍-2276-亿美元创历史新高-戴尔-联想前三",
@@ -564,7 +565,7 @@
       "sourceType": "media",
       "language": "zh",
       "publishedAt": "2026-12-11T16:10:27.000Z",
-      "summary": "创业公司 $320 百万序列向数据中心。",
+      "summary": "来自科技创投媒体人工智能的人工智能相关动态，已转写为中文摘要。",
       "topics": [
         "投融资"
       ],
@@ -668,7 +669,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 79,
+      "heat": 78,
       "image": ""
     },
     {
@@ -684,24 +685,40 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 77,
+      "heat": 76,
       "image": ""
     },
     {
-      "id": "cnblogs-news-中国队拿下全球首创-4-十亿实时视频理解模型-首字压进百毫秒",
-      "title": "中国队拿下全球首创！4 十亿实时视频理解模型，首字压进百毫秒",
-      "url": "https://news.cnblogs.com/n/847705/",
+      "id": "cnblogs-news-今天-克劳德模型王牌新功能全面开放了-开放人工智能公司反手狙击",
+      "title": "今天，克劳德模型王牌新功能全面开放了！开放人工智能公司反手狙击",
+      "url": "https://news.cnblogs.com/n/847706/",
       "source": "博客园新闻",
       "sourceId": "cnblogs-news",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-11T05:50:00.000Z",
-      "summary": "新智元报道戴着人工智能眼镜边走边问路，或者盯着机械臂干活随口问一句「桌上还剩什么」，眼前的画面一秒都不会停。可市面上大多数实时视频模型还在用自回归（）逐字吐字，回复稍微长一点就明显卡顿，往往人已经走出十米远，助手还在慢半拍念上一帧的内容。近日，北京智源人工智能研究院（）、北京大学联本文链接",
+      "publishedAt": "2026-12-11T06:01:00.000Z",
+      "summary": "新智元报道今天凌晨不到一小时里，人工智能安全公司和开放人工智能公司正面掀桌，一场「主动式人工智能大战」正式打响。人工智能安全公司先一步出招，宣布克劳德模型向 153 个国家和地区全面开放，顺带补齐了苹果电脑桌面端。它最狠的一手，是让自己晋升成「管其他人工智能的人工智能」 本文链接",
       "topics": [
-        "研究论文",
-        "多模态"
+        "模型发布",
+        "监管安全"
       ],
-      "heat": 81,
+      "heat": 89,
+      "image": ""
+    },
+    {
+      "id": "openai-news-开放人工智能公司发布人工智能相关动态",
+      "title": "开放人工智能公司发布人工智能相关动态。",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": "开放人工智能公司",
+      "sourceId": "openai-news",
+      "sourceType": "official",
+      "language": "zh",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "summary": "146 在关于借助。工程师和评测修复用户。",
+      "topics": [
+        "模型发布"
+      ],
+      "heat": 88,
       "image": ""
     },
     {
@@ -751,7 +768,7 @@
         "产品应用",
         "研究论文"
       ],
-      "heat": 82,
+      "heat": 81,
       "image": ""
     },
     {
@@ -819,24 +836,8 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 82,
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp"
-    },
-    {
-      "id": "openai-news-开放人工智能公司发布人工智能相关动态",
-      "title": "开放人工智能公司发布人工智能相关动态。",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "source": "开放人工智能公司",
-      "sourceId": "openai-news",
-      "sourceType": "official",
-      "language": "zh",
-      "publishedAt": "2026-12-10T15:00:00.000Z",
-      "summary": "开放人工智能公司向 $100 百万在向。向帮助在。",
-      "topics": [
-        "投融资"
-      ],
       "heat": 81,
-      "image": ""
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp"
     },
     {
       "id": "microsoft-ai-blog-构建向面向人工智能-云服务-和",
@@ -872,6 +873,23 @@
       "image": ""
     },
     {
+      "id": "the-decoder-开放人工智能公司首个用户人工智能",
+      "title": "开放人工智能公司首个用户人工智能",
+      "url": "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/",
+      "source": "人工智能解码媒体",
+      "sourceId": "the-decoder",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-11T16:19:10.000Z",
+      "summary": "开放人工智能公司首个 : 智能聊天助手智能编程工具使用 0.33，最 10 向 2.9。接口和，和开放人工智能公司公司。开放人工智能公司首个用户人工智能首个在人工智能解码媒体。",
+      "topics": [
+        "模型发布",
+        "产品应用"
+      ],
+      "heat": 99,
+      "image": ""
+    },
+    {
       "id": "techcrunch-ai-和安全-借助人工智能",
       "title": "和安全 : 借助人工智能",
       "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
@@ -885,7 +903,7 @@
         "监管安全",
         "研究论文"
       ],
-      "heat": 95,
+      "heat": 94,
       "image": ""
     },
     {
@@ -902,7 +920,7 @@
         "产品应用",
         "端侧智能"
       ],
-      "heat": 91,
+      "heat": 90,
       "image": ""
     },
     {
@@ -935,7 +953,7 @@
         "模型发布",
         "多模态"
       ],
-      "heat": 92,
+      "heat": 91,
       "image": ""
     },
     {
@@ -952,24 +970,6 @@
         "算力芯片"
       ],
       "heat": 92,
-      "image": ""
-    },
-    {
-      "id": "the-decoder-人工智能安全公司自动化人工智能研究风险向模型-7",
-      "title": "人工智能安全公司自动化人工智能研究风险向模型 7",
-      "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
-      "source": "人工智能解码媒体",
-      "sourceId": "the-decoder",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-11T12:29:30.000Z",
-      "summary": "人工智能安全公司来自模型 7 人工智能研究公司。借助模型构建在和顺利，人工智能安全公司面向模型。人工智能安全公司自动化人工智能研究风险向模型 7 首个在人工智能解码媒体。",
-      "topics": [
-        "模型发布",
-        "产品应用",
-        "监管安全"
-      ],
-      "heat": 99,
       "image": ""
     },
     {
@@ -1007,19 +1007,20 @@
       "image": ""
     },
     {
-      "id": "cnblogs-news-相关型号猛龙出洞-首曝下一代内部模型-跑分惊人",
-      "title": "相关型号猛龙出洞！首曝下一代内部模型，跑分惊人",
-      "url": "https://news.cnblogs.com/n/847704/",
+      "id": "cnblogs-news-中国队拿下全球首创-4-十亿实时视频理解模型-首字压进百毫秒",
+      "title": "中国队拿下全球首创！4 十亿实时视频理解模型，首字压进百毫秒",
+      "url": "https://news.cnblogs.com/n/847705/",
       "source": "博客园新闻",
       "sourceId": "cnblogs-news",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-11T05:41:00.000Z",
-      "summary": "新智元报道相关型号，真的要来了！今天，整个人工智能圈都在等一个大消息。开放人工智能公司智能编程工具大使刚散会，忍不住在上感慨，「刚开完会，通用人工智能太逆天了！」 没过几小时，他又发了一条全大写的神秘预告，「今天是个大日子！」 如今距离相关型号本文链接",
+      "publishedAt": "2026-12-11T05:50:00.000Z",
+      "summary": "新智元报道戴着人工智能眼镜边走边问路，或者盯着机械臂干活随口问一句「桌上还剩什么」，眼前的画面一秒都不会停。可市面上大多数实时视频模型还在用自回归（）逐字吐字，回复稍微长一点就明显卡顿，往往人已经走出十米远，助手还在慢半拍念上一帧的内容。近日，北京智源人工智能研究院（）、北京大学联本文链接",
       "topics": [
-        "模型发布"
+        "研究论文",
+        "多模态"
       ],
-      "heat": 84,
+      "heat": 81,
       "image": ""
     },
     {
@@ -1053,7 +1054,7 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 88,
+      "heat": 87,
       "image": "https://media.wired.com/photos/6b1afbc68bedcbea2e92c96b/master/pass/Model-Behavior-What-People-Get-Wrong-About-Jensen-Scandal-Business.jpg"
     },
     {
@@ -1105,7 +1106,7 @@
         "产品应用",
         "研究论文"
       ],
-      "heat": 82,
+      "heat": 81,
       "image": ""
     },
     {
@@ -1121,7 +1122,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 82,
+      "heat": 81,
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp"
     },
     {
@@ -1238,7 +1239,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 90,
+      "heat": 89,
       "image": ""
     },
     {
@@ -1256,7 +1257,7 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 96,
+      "heat": 95,
       "image": ""
     },
     {
@@ -1273,6 +1274,24 @@
         "机器人"
       ],
       "heat": 84,
+      "image": ""
+    },
+    {
+      "id": "the-decoder-人工智能安全公司自动化人工智能研究风险向模型-7",
+      "title": "人工智能安全公司自动化人工智能研究风险向模型 7",
+      "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+      "source": "人工智能解码媒体",
+      "sourceId": "the-decoder",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-11T12:29:30.000Z",
+      "summary": "人工智能安全公司来自模型 7 人工智能研究公司。借助模型构建在和顺利，人工智能安全公司面向模型。人工智能安全公司自动化人工智能研究风险向模型 7 首个在人工智能解码媒体。",
+      "topics": [
+        "模型发布",
+        "产品应用",
+        "监管安全"
+      ],
+      "heat": 99,
       "image": ""
     },
     {
@@ -1327,17 +1346,17 @@
       "image": ""
     },
     {
-      "id": "cnblogs-news-人工智能安全公司秘密会议曝光-椭圆曲线加密或已被破解-紧急介入",
-      "title": "人工智能安全公司秘密会议曝光：椭圆曲线加密或已被破解？紧急介入",
-      "url": "https://news.cnblogs.com/n/847703/",
+      "id": "cnblogs-news-相关型号猛龙出洞-首曝下一代内部模型-跑分惊人",
+      "title": "相关型号猛龙出洞！首曝下一代内部模型，跑分惊人",
+      "url": "https://news.cnblogs.com/n/847704/",
       "source": "博客园新闻",
       "sourceId": "cnblogs-news",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-11T05:33:00.000Z",
-      "summary": "新智元报道近日，一场涉及美国国家安全局（）与人工智能安全公司的秘密电话会议被曝光了。在旧金山的这场会议上，密码学家们探讨了一种全新算法，据说能极速破解椭圆曲线密码学。传说中，这种算法不仅碾压了经典的波拉德算法，破解速度甚至超越了传闻中的「立方根」加速，或(^1/3) 本文链接",
+      "publishedAt": "2026-12-11T05:41:00.000Z",
+      "summary": "新智元报道相关型号，真的要来了！今天，整个人工智能圈都在等一个大消息。开放人工智能公司智能编程工具大使刚散会，忍不住在上感慨，「刚开完会，通用人工智能太逆天了！」 没过几小时，他又发了一条全大写的神秘预告，「今天是个大日子！」 如今距离相关型号本文链接",
       "topics": [
-        "监管安全"
+        "模型发布"
       ],
       "heat": 84,
       "image": ""
@@ -1372,25 +1391,7 @@
         "模型发布",
         "产品应用"
       ],
-      "heat": 87,
-      "image": ""
-    },
-    {
-      "id": "the-decoder-谷歌发布双子座模型-1-和双子座模型实时-1-借助和",
-      "title": "谷歌发布双子座模型 1 和双子座模型实时 1 借助和",
-      "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
-      "source": "人工智能解码媒体",
-      "sourceId": "the-decoder",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-10T20:55:33.000Z",
-      "summary": "谷歌发布双子座模型 1 和双子座模型实时 1，语音识别模型更快，和向 36。实时模型在基准测试，借助向 2.58。谷歌发布双子座模型 1 和双子座模型实时 1 借助和首个在人工智能解码媒体。",
-      "topics": [
-        "模型发布",
-        "产品应用",
-        "研究论文"
-      ],
-      "heat": 90,
+      "heat": 86,
       "image": ""
     },
     {
@@ -1441,7 +1442,7 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 82,
+      "heat": 81,
       "image": ""
     },
     {
@@ -1493,7 +1494,7 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 76,
+      "heat": 75,
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp"
     },
     {
@@ -1576,7 +1577,7 @@
       "topics": [
         "投融资"
       ],
-      "heat": 85,
+      "heat": 84,
       "image": ""
     },
     {
@@ -1592,7 +1593,7 @@
       "topics": [
         "监管安全"
       ],
-      "heat": 92,
+      "heat": 91,
       "image": ""
     },
     {
@@ -1644,23 +1645,23 @@
         "产品应用",
         "投融资"
       ],
-      "heat": 88,
+      "heat": 87,
       "image": ""
     },
     {
-      "id": "cnblogs-news-3个月36篇-港中文等18校综述-视频模型集体变-生成式渲染器",
-      "title": "3个月36篇！港中文等18校综述：视频模型集体变「生成式渲染器」",
-      "url": "https://news.cnblogs.com/n/847702/",
+      "id": "cnblogs-news-人工智能安全公司秘密会议曝光-椭圆曲线加密或已被破解-紧急介入",
+      "title": "人工智能安全公司秘密会议曝光：椭圆曲线加密或已被破解？紧急介入",
+      "url": "https://news.cnblogs.com/n/847703/",
       "source": "博客园新闻",
       "sourceId": "cnblogs-news",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-11T05:20:00.000Z",
-      "summary": "新智元报道过去半年，视频生成与世界模型在逐渐推演物理规律，基模的原生视觉能力在重塑生成边界。当两条路径走向交叉、融合，甚至引发存废的激辩时，我们写下这篇，试图在这场「重构现实」的浪潮中，留下技术演进的真实刻度。2026 年下半年，视频生成和世界模型圈悄悄发生了一次集体转向。从字节本文链接",
+      "publishedAt": "2026-12-11T05:33:00.000Z",
+      "summary": "新智元报道近日，一场涉及美国国家安全局（）与人工智能安全公司的秘密电话会议被曝光了。在旧金山的这场会议上，密码学家们探讨了一种全新算法，据说能极速破解椭圆曲线密码学。传说中，这种算法不仅碾压了经典的波拉德算法，破解速度甚至超越了传闻中的「立方根」加速，或(^1/3) 本文链接",
       "topics": [
-        "多模态"
+        "监管安全"
       ],
-      "heat": 76,
+      "heat": 83,
       "image": ""
     },
     {
@@ -1698,6 +1699,24 @@
       "image": ""
     },
     {
+      "id": "the-decoder-谷歌发布双子座模型-1-和双子座模型实时-1-借助和",
+      "title": "谷歌发布双子座模型 1 和双子座模型实时 1 借助和",
+      "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
+      "source": "人工智能解码媒体",
+      "sourceId": "the-decoder",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-10T20:55:33.000Z",
+      "summary": "谷歌发布双子座模型 1 和双子座模型实时 1，语音识别模型更快，和向 36。实时模型在基准测试，借助向 2.58。谷歌发布双子座模型 1 和双子座模型实时 1 借助和首个在人工智能解码媒体。",
+      "topics": [
+        "模型发布",
+        "产品应用",
+        "研究论文"
+      ],
+      "heat": 90,
+      "image": ""
+    },
+    {
       "id": "wired-ai-英伟达企业模型",
       "title": "英伟达企业模型",
       "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
@@ -1712,26 +1731,8 @@
         "算力芯片",
         "监管安全"
       ],
-      "heat": 90,
+      "heat": 89,
       "image": "https://media.wired.com/photos/6b1afaaa0f41584849e929df/master/pass/GettyImages-2309233877.jpg"
-    },
-    {
-      "id": "the-decoder-人工智能安全公司推出克劳德模型在-150",
-      "title": "人工智能安全公司推出克劳德模型在 150",
-      "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
-      "source": "人工智能解码媒体",
-      "sourceId": "the-decoder",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-10T20:20:21.000Z",
-      "summary": "人工智能安全公司面向克劳德模型，人工智能智能体，和信息技术在 150。应用在克劳德模型旗舰模型 5.5，云服务，和向 15，000。用户在欧洲，和面向。人工智能安全公司推出克劳德模型在 150 首个在人工智能解码媒体。",
-      "topics": [
-        "模型发布",
-        "产品应用",
-        "监管安全"
-      ],
-      "heat": 90,
-      "image": ""
     },
     {
       "id": "arxiv-cs-ai-论文新进展-智能体-机器人方向研究",
@@ -1748,7 +1749,7 @@
         "研究论文",
         "机器人"
       ],
-      "heat": 82,
+      "heat": 81,
       "image": ""
     },
     {
@@ -1782,7 +1783,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 77,
+      "heat": 76,
       "image": ""
     },
     {
@@ -1941,6 +1942,22 @@
       "image": ""
     },
     {
+      "id": "cnblogs-news-3个月36篇-港中文等18校综述-视频模型集体变-生成式渲染器",
+      "title": "3个月36篇！港中文等18校综述：视频模型集体变「生成式渲染器」",
+      "url": "https://news.cnblogs.com/n/847702/",
+      "source": "博客园新闻",
+      "sourceId": "cnblogs-news",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-11T05:20:00.000Z",
+      "summary": "新智元报道过去半年，视频生成与世界模型在逐渐推演物理规律，基模的原生视觉能力在重塑生成边界。当两条路径走向交叉、融合，甚至引发存废的激辩时，我们写下这篇，试图在这场「重构现实」的浪潮中，留下技术演进的真实刻度。2026 年下半年，视频生成和世界模型圈悄悄发生了一次集体转向。从字节本文链接",
+      "topics": [
+        "多模态"
+      ],
+      "heat": 75,
+      "image": ""
+    },
+    {
       "id": "oschina-第2代-7-0-投屏不再中断-人工智能会话可查过程日志",
       "title": "第2代.7.0 投屏不再中断，人工智能会话可查过程日志",
       "url": "https://www.oschina.net/news/504212",
@@ -1957,22 +1974,6 @@
       "image": ""
     },
     {
-      "id": "cnblogs-news-谷歌早摸到人工智能造人工智能门路-却在最后一步刹车-加速派哈萨比斯怕什么",
-      "title": "谷歌早摸到人工智能造人工智能门路，却在最后一步刹车！加速派哈萨比斯怕什么",
-      "url": "https://news.cnblogs.com/n/847700/",
-      "source": "博客园新闻",
-      "sourceId": "cnblogs-news",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-11T04:55:00.000Z",
-      "summary": "新智元报道谷歌早就摸到了让人工智能自我改进的门路，却在最后一步主动踩了刹车？深度思维联合创始人、昔日掌门人的一段私下谈话，被曝了出来。当地时间 12 月 6 日，相关型号联合创始人在一期对谈里，转述了他的一个表态。相关型号本文链接",
-      "topics": [
-        "人工智能动态"
-      ],
-      "heat": 83,
-      "image": ""
-    },
-    {
       "id": "techcrunch-ai-谷歌工程师人工智能",
       "title": "谷歌工程师人工智能",
       "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
@@ -1985,25 +1986,25 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 82,
+      "heat": 81,
       "image": ""
     },
     {
-      "id": "the-decoder-实验室发布-8-十亿-首个语言模型构建借助图像",
-      "title": "实验室发布 8 十亿，首个语言模型构建借助图像",
-      "url": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/",
+      "id": "the-decoder-人工智能安全公司推出克劳德模型在-150",
+      "title": "人工智能安全公司推出克劳德模型在 150",
+      "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
       "source": "人工智能解码媒体",
       "sourceId": "the-decoder",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-10T19:35:48.000Z",
-      "summary": "实验室发布 8 十亿，首个语言模型。在时间，信息技术来自图像。公司模型向 6.5 词元借助质量模型，术语 : 单个模型和图像。实验室发布 8 十亿，首个语言模型构建借助图像，首个在人工智能解码媒体。",
+      "publishedAt": "2026-12-10T20:20:21.000Z",
+      "summary": "人工智能安全公司面向克劳德模型，人工智能智能体，和信息技术在 150。应用在克劳德模型旗舰模型 5.5，云服务，和向 15，000。用户在欧洲，和面向。人工智能安全公司推出克劳德模型在 150 首个在人工智能解码媒体。",
       "topics": [
         "模型发布",
         "产品应用",
-        "多模态"
+        "监管安全"
       ],
-      "heat": 81,
+      "heat": 89,
       "image": ""
     },
     {
@@ -2021,7 +2022,7 @@
         "产品应用",
         "多模态"
       ],
-      "heat": 90,
+      "heat": 89,
       "image": ""
     },
     {
@@ -2039,7 +2040,7 @@
         "监管安全",
         "研究论文"
       ],
-      "heat": 82,
+      "heat": 81,
       "image": ""
     },
     {
@@ -2073,7 +2074,7 @@
         "多模态",
         "端侧智能"
       ],
-      "heat": 74,
+      "heat": 73,
       "image": ""
     },
     {
@@ -2128,22 +2129,6 @@
       "image": ""
     },
     {
-      "id": "ars-technica-ai-机器人和",
-      "title": "机器人和",
-      "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
-      "source": "技术深度媒体人工智能",
-      "sourceId": "ars-technica-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-04T17:37:42.000Z",
-      "summary": "来自技术深度媒体人工智能的人工智能相关动态，已转写为中文摘要。",
-      "topics": [
-        "机器人"
-      ],
-      "heat": 50,
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg"
-    },
-    {
       "id": "ithome-苹果在上海办了场苹果-用苹果电脑和苹果平板跑端侧人工智能-这几家企业都干了",
       "title": "苹果在上海办了场苹果，用苹果电脑和苹果平板跑端侧人工智能，这几家企业都干了",
       "url": "https://www.ithome.com/1/040/757.htm",
@@ -2194,23 +2179,23 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 99,
+      "heat": 98,
       "image": ""
     },
     {
-      "id": "cnblogs-news-谷歌团队发布硬核论文-只要21秒-即可破解比特币和以太坊",
-      "title": "谷歌团队发布硬核论文：只要21秒，即可破解比特币和以太坊！",
-      "url": "https://news.cnblogs.com/n/847699/",
+      "id": "cnblogs-news-谷歌早摸到人工智能造人工智能门路-却在最后一步刹车-加速派哈萨比斯怕什么",
+      "title": "谷歌早摸到人工智能造人工智能门路，却在最后一步刹车！加速派哈萨比斯怕什么",
+      "url": "https://news.cnblogs.com/n/847700/",
       "source": "博客园新闻",
       "sourceId": "cnblogs-news",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-11T04:48:00.000Z",
-      "summary": "新智元报道比特币最后防线要塌了？最近，谷歌量子人工智能团队联合瑞典皇家理工学院（）发了一篇论文。在这篇论文中，他们破解了比特币和以太坊共同依赖的私钥，只需要短短 21 秒！怎么做到的？他们通过并行化算法，破解相关型号私钥的在线时间。相关型号，就是本文链接",
+      "publishedAt": "2026-12-11T04:55:00.000Z",
+      "summary": "新智元报道谷歌早就摸到了让人工智能自我改进的门路，却在最后一步主动踩了刹车？深度思维联合创始人、昔日掌门人的一段私下谈话，被曝了出来。当地时间 12 月 6 日，相关型号联合创始人在一期对谈里，转述了他的一个表态。相关型号本文链接",
       "topics": [
-        "研究论文"
+        "人工智能动态"
       ],
-      "heat": 75,
+      "heat": 83,
       "image": ""
     },
     {
@@ -2226,7 +2211,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 75,
+      "heat": 74,
       "image": ""
     },
     {
@@ -2246,19 +2231,19 @@
       "image": ""
     },
     {
-      "id": "the-decoder-规则人工智能模型训练在",
-      "title": "规则人工智能模型训练在",
-      "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
+      "id": "the-decoder-实验室发布-8-十亿-首个语言模型构建借助图像",
+      "title": "实验室发布 8 十亿，首个语言模型构建借助图像",
+      "url": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/",
       "source": "人工智能解码媒体",
       "sourceId": "the-decoder",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-10T19:01:31.000Z",
-      "summary": "图像人工智能。模型训练，和，来自在人工智能和。规则人工智能模型训练在首个在人工智能解码媒体。",
+      "publishedAt": "2026-12-10T19:35:48.000Z",
+      "summary": "实验室发布 8 十亿，首个语言模型。在时间，信息技术来自图像。公司模型向 6.5 词元借助质量模型，术语 : 单个模型和图像。实验室发布 8 十亿，首个语言模型构建借助图像，首个在人工智能解码媒体。",
       "topics": [
         "模型发布",
         "产品应用",
-        "监管安全"
+        "多模态"
       ],
       "heat": 81,
       "image": ""
@@ -2277,7 +2262,7 @@
         "模型发布",
         "产品应用"
       ],
-      "heat": 85,
+      "heat": 84,
       "image": ""
     },
     {
@@ -2293,7 +2278,7 @@
       "topics": [
         "监管安全"
       ],
-      "heat": 76,
+      "heat": 75,
       "image": ""
     },
     {
@@ -2327,7 +2312,7 @@
       "topics": [
         "模型发布"
       ],
-      "heat": 56,
+      "heat": 55,
       "image": ""
     },
     {
@@ -2431,23 +2416,23 @@
         "算力芯片",
         "研究论文"
       ],
-      "heat": 99,
+      "heat": 98,
       "image": ""
     },
     {
-      "id": "cnblogs-news-开放人工智能公司震撼出手-人工智能攻破一半杨振宁世纪悬念-诺奖得主亲自盖章",
-      "title": "开放人工智能公司震撼出手：人工智能攻破一半杨振宁世纪悬念，诺奖得主亲自盖章！",
-      "url": "https://news.cnblogs.com/n/847698/",
+      "id": "cnblogs-news-谷歌团队发布硬核论文-只要21秒-即可破解比特币和以太坊",
+      "title": "谷歌团队发布硬核论文：只要21秒，即可破解比特币和以太坊！",
+      "url": "https://news.cnblogs.com/n/847699/",
       "source": "博客园新闻",
       "sourceId": "cnblogs-news",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-11T04:41:00.000Z",
-      "summary": "新智元报道 1954 年的普林斯顿，32 岁的杨振宁刚写下自己与合作者构建的新规范场理论。台下，物理学巨头沃尔夫冈·泡利（ ）冷冷地发问：「这个场的质量是多少？」 杨振宁回答，还不知道。泡利紧追不舍，又问了一遍。杨振宁一时招架不住，最后奥本海默出面打圆场，才请他继续讲下去本文链接",
+      "publishedAt": "2026-12-11T04:48:00.000Z",
+      "summary": "新智元报道比特币最后防线要塌了？最近，谷歌量子人工智能团队联合瑞典皇家理工学院（）发了一篇论文。在这篇论文中，他们破解了比特币和以太坊共同依赖的私钥，只需要短短 21 秒！怎么做到的？他们通过并行化算法，破解相关型号私钥的在线时间。相关型号，就是本文链接",
       "topics": [
-        "人工智能动态"
+        "研究论文"
       ],
-      "heat": 83,
+      "heat": 75,
       "image": ""
     },
     {
@@ -2480,25 +2465,25 @@
         "产品应用",
         "端侧智能"
       ],
-      "heat": 83,
+      "heat": 82,
       "image": ""
     },
     {
-      "id": "the-decoder-克劳德模型帮助在在数据",
-      "title": "克劳德模型帮助在在数据",
-      "url": "https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/",
+      "id": "the-decoder-规则人工智能模型训练在",
+      "title": "规则人工智能模型训练在",
+      "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
       "source": "人工智能解码媒体",
       "sourceId": "the-decoder",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-10T16:40:59.000Z",
-      "summary": "使用人工智能安全公司克劳德模型 5.2 向在在五个。物体 700 向 900，和由团队。物体在数据，向由人工智能。克劳德模型帮助在在数据首个在人工智能解码媒体。",
+      "publishedAt": "2026-12-10T19:01:31.000Z",
+      "summary": "图像人工智能。模型训练，和，来自在人工智能和。规则人工智能模型训练在首个在人工智能解码媒体。",
       "topics": [
         "模型发布",
         "产品应用",
         "监管安全"
       ],
-      "heat": 87,
+      "heat": 80,
       "image": ""
     },
     {
@@ -2547,7 +2532,7 @@
       "topics": [
         "投融资"
       ],
-      "heat": 56,
+      "heat": 55,
       "image": ""
     },
     {
@@ -2613,7 +2598,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 84,
+      "heat": 83,
       "image": ""
     },
     {
@@ -2631,7 +2616,7 @@
         "多模态",
         "端侧智能"
       ],
-      "heat": 98,
+      "heat": 97,
       "image": ""
     },
     {
@@ -2653,21 +2638,19 @@
       "image": ""
     },
     {
-      "id": "cnblogs-news-不采真机数据-直接上真机-零样本成功率56-南洋理工开源",
-      "title": "不采真机数据，直接上真机，零样本成功率56%！南洋理工开源",
-      "url": "https://news.cnblogs.com/n/847697/",
+      "id": "cnblogs-news-开放人工智能公司震撼出手-人工智能攻破一半杨振宁世纪悬念-诺奖得主亲自盖章",
+      "title": "开放人工智能公司震撼出手：人工智能攻破一半杨振宁世纪悬念，诺奖得主亲自盖章！",
+      "url": "https://news.cnblogs.com/n/847698/",
       "source": "博客园新闻",
       "sourceId": "cnblogs-news",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-11T04:32:00.000Z",
-      "summary": "新智元报道南洋理工大学开源的，在合成仿真中学习机器人操作，再零样本迁移到真机。操作训练没用过一条真机数据，也没见过一帧真实相机画面。相关型号写代码，在里生成5，000 个可自动判定任务成败的环境。团队用这些环境继续训练相关型号十亿，本文链接",
+      "publishedAt": "2026-12-11T04:41:00.000Z",
+      "summary": "新智元报道 1954 年的普林斯顿，32 岁的杨振宁刚写下自己与合作者构建的新规范场理论。台下，物理学巨头沃尔夫冈·泡利（ ）冷冷地发问：「这个场的质量是多少？」 杨振宁回答，还不知道。泡利紧追不舍，又问了一遍。杨振宁一时招架不住，最后奥本海默出面打圆场，才请他继续讲下去本文链接",
       "topics": [
-        "模型发布",
-        "开源生态",
-        "机器人"
+        "人工智能动态"
       ],
-      "heat": 93,
+      "heat": 83,
       "image": ""
     },
     {
@@ -2684,6 +2667,24 @@
         "算力芯片"
       ],
       "heat": 85,
+      "image": ""
+    },
+    {
+      "id": "the-decoder-克劳德模型帮助在在数据",
+      "title": "克劳德模型帮助在在数据",
+      "url": "https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/",
+      "source": "人工智能解码媒体",
+      "sourceId": "the-decoder",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-10T16:40:59.000Z",
+      "summary": "使用人工智能安全公司克劳德模型 5.2 向在在五个。物体 700 向 900，和由团队。物体在数据，向由人工智能。克劳德模型帮助在在数据首个在人工智能解码媒体。",
+      "topics": [
+        "模型发布",
+        "产品应用",
+        "监管安全"
+      ],
+      "heat": 86,
       "image": ""
     },
     {
@@ -2720,24 +2721,6 @@
       "image": ""
     },
     {
-      "id": "the-decoder-创业公司转化-50-000-进入训练数据面向单个人工智能模型",
-      "title": "创业公司转化 50，000 进入训练数据面向单个人工智能模型",
-      "url": "https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model/",
-      "source": "人工智能解码媒体",
-      "sourceId": "the-decoder",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-10T12:46:43.000Z",
-      "summary": "创业公司实验室，人工智能模型训练在 50，000。信息技术模型，信息技术，和训练新作为，借助，术语训练。创业公司转化 50，000 进入训练数据面向单个人工智能模型首个在人工智能解码媒体。",
-      "topics": [
-        "模型发布",
-        "产品应用",
-        "投融资"
-      ],
-      "heat": 75,
-      "image": ""
-    },
-    {
       "id": "wired-ai-开放人工智能公司驱动用户和使用",
       "title": "开放人工智能公司驱动用户和使用",
       "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
@@ -2750,7 +2733,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 60,
+      "heat": 59,
       "image": "https://media.wired.com/photos/6b18168cfb467321a63eb98b/master/pass/120826-OpenAI%20Water%20Usage.jpg"
     },
     {
@@ -2804,7 +2787,7 @@
         "多模态",
         "端侧智能"
       ],
-      "heat": 90,
+      "heat": 89,
       "image": ""
     },
     {
@@ -2825,20 +2808,21 @@
       "image": ""
     },
     {
-      "id": "cnblogs-news-开源社区骂开了-开源模型下载要实名登记",
-      "title": "开源社区骂开了！****“开源模型下载要实名登记”",
-      "url": "https://news.cnblogs.com/n/847696/",
+      "id": "cnblogs-news-不采真机数据-直接上真机-零样本成功率56-南洋理工开源",
+      "title": "不采真机数据，直接上真机，零样本成功率56%！南洋理工开源",
+      "url": "https://news.cnblogs.com/n/847697/",
       "source": "博客园新闻",
       "sourceId": "cnblogs-news",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-11T04:20:00.000Z",
-      "summary": "衡宇发自凹非寺量子位，公众号一睁眼就给老娘气笑了，以后下个开源大模型，还搞起实名制那一套了！美国国会刚刚联合提出一项名为的法案，要求、代码托管平台等平台对上传和下载特定开源人工智能模型的用户实行实名登记，一众前沿开源大模型本文链接",
+      "publishedAt": "2026-12-11T04:32:00.000Z",
+      "summary": "新智元报道南洋理工大学开源的，在合成仿真中学习机器人操作，再零样本迁移到真机。操作训练没用过一条真机数据，也没见过一帧真实相机画面。相关型号写代码，在里生成5，000 个可自动判定任务成败的环境。团队用这些环境继续训练相关型号十亿，本文链接",
       "topics": [
         "模型发布",
-        "开源生态"
+        "开源生态",
+        "机器人"
       ],
-      "heat": 88,
+      "heat": 93,
       "image": ""
     },
     {
@@ -2855,6 +2839,24 @@
         "端侧智能"
       ],
       "heat": 77,
+      "image": ""
+    },
+    {
+      "id": "oschina-智能体框架第1代-1-8-发布-相关型号协议补齐-工具运行时加固",
+      "title": "智能体框架第1代.1.8 发布、相关型号协议补齐，工具运行时加固",
+      "url": "https://www.oschina.net/news/504199",
+      "source": "开源中国",
+      "sourceId": "oschina",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-10T14:44:39.000Z",
+      "summary": "是一个面向生产环境的智能体框架，许可，要求 1.25 以上。框架包含智能体运行时（）、内置工具集、多个模型 （开放人工智能公司兼容、人工智能安全公司、双子座模型、欧洲大模型、智能副驾）、终端界面，以及、相关型号、相关型号四种协议的接入层。第1代.1.8 已经发布，相比第1代.1.7 有。",
+      "topics": [
+        "模型发布",
+        "产品应用",
+        "监管安全"
+      ],
+      "heat": 82,
       "image": ""
     }
   ]
