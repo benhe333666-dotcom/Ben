@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-12T20:28:11.361Z",
+  "generatedAt": "2026-12-12T20:58:22.603Z",
   "cadenceMinutes": 30,
-  "nextUpdateHint": "2026-12-12T20:30:00.000Z",
+  "nextUpdateHint": "2026-12-12T21:00:00.000Z",
   "stats": {
     "total": 140,
     "sourceCount": 26,
     "sourcesSucceeded": 25,
     "sourcesFailed": 1,
     "windowHours": 168,
-    "latestPublishedAt": "2026-12-12T19:13:02.000Z"
+    "latestPublishedAt": "2026-12-12T20:50:56.000Z"
   },
   "topics": [
     {
       "name": "产品应用",
-      "count": 65,
+      "count": 64,
       "heat": 76
     },
     {
@@ -23,7 +23,7 @@
     },
     {
       "name": "监管安全",
-      "count": 30,
+      "count": 31,
       "heat": 78
     },
     {
@@ -44,7 +44,7 @@
     {
       "name": "多模态",
       "count": 16,
-      "heat": 78
+      "heat": 77
     },
     {
       "name": "端侧智能",
@@ -54,17 +54,17 @@
     {
       "name": "投融资",
       "count": 10,
-      "heat": 74
+      "heat": 76
     },
     {
       "name": "开源生态",
-      "count": 7,
-      "heat": 67
+      "count": 6,
+      "heat": 70
     },
     {
       "name": "机器人",
       "count": 5,
-      "heat": 83
+      "heat": 82
     }
   ],
   "sources": [
@@ -208,9 +208,9 @@
       "fallback": false,
       "fallbackReason": "",
       "itemCount": 10,
-      "displayedCount": 7,
-      "latestFetchedAt": "2026-12-12T18:00:00.000Z",
-      "latestDisplayedAt": "2026-12-12T18:00:00.000Z"
+      "displayedCount": 8,
+      "latestFetchedAt": "2026-12-12T20:50:56.000Z",
+      "latestDisplayedAt": "2026-12-12T20:50:56.000Z"
     },
     {
       "id": "ars-technica-ai",
@@ -319,8 +319,8 @@
       "liveOk": true,
       "fallback": false,
       "fallbackReason": "",
-      "itemCount": 1,
-      "displayedCount": 1,
+      "itemCount": 2,
+      "displayedCount": 2,
       "latestFetchedAt": "2026-12-12T14:19:14.000Z",
       "latestDisplayedAt": "2026-12-12T14:19:14.000Z"
     },
@@ -448,7 +448,7 @@
       "fallback": false,
       "fallbackReason": "",
       "itemCount": 20,
-      "displayedCount": 10,
+      "displayedCount": 9,
       "latestFetchedAt": "2026-12-12T13:38:45.000Z",
       "latestDisplayedAt": "2026-12-12T13:38:45.000Z"
     },
@@ -464,7 +464,7 @@
       "fallback": false,
       "fallbackReason": "",
       "itemCount": 20,
-      "displayedCount": 9,
+      "displayedCount": 8,
       "latestFetchedAt": "2026-12-12T12:19:37.000Z",
       "latestDisplayedAt": "2026-12-12T12:19:37.000Z"
     },
@@ -486,9 +486,25 @@
     }
   ],
   "failures": [
-    "reddit-artificial: HTTP 404"
+    "reddit-artificial: HTTP 429"
   ],
   "items": [
+    {
+      "id": "techcrunch-ai-谷歌借助数据创业公司",
+      "title": "谷歌借助数据创业公司",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "source": "科技创投媒体人工智能",
+      "sourceId": "techcrunch-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-12T20:50:56.000Z",
+      "summary": "新闻向关于企业在。",
+      "topics": [
+        "投融资"
+      ],
+      "heat": 99,
+      "image": ""
+    },
     {
       "id": "the-verge-ai-研究人工智能借助视频",
       "title": "研究人工智能借助视频",
@@ -525,22 +541,6 @@
       "image": ""
     },
     {
-      "id": "techcrunch-ai-开放人工智能公司和人工智能安全公司安全转化向立法者向在",
-      "title": "开放人工智能公司和人工智能安全公司安全转化向立法者向在",
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "source": "科技创投媒体人工智能",
-      "sourceId": "techcrunch-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-12T18:00:00.000Z",
-      "summary": "开放人工智能公司和人工智能安全公司安全员工面向向人工智能，内部实验室向人工智能安全。",
-      "topics": [
-        "监管安全"
-      ],
-      "heat": 97,
-      "image": ""
-    },
-    {
       "id": "hacker-news-ai-技术社区人工智能热榜发布人工智能相关动态",
       "title": "技术社区人工智能热榜发布人工智能相关动态。",
       "url": "https://news.ycombinator.com/item?id=50865757",
@@ -553,7 +553,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 82,
+      "heat": 81,
       "image": ""
     },
     {
@@ -587,7 +587,7 @@
       "topics": [
         "算力芯片"
       ],
-      "heat": 82,
+      "heat": 81,
       "image": ""
     },
     {
@@ -603,7 +603,7 @@
       "topics": [
         "开源生态"
       ],
-      "heat": 80,
+      "heat": 79,
       "image": ""
     },
     {
@@ -619,7 +619,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 86,
+      "heat": 85,
       "image": ""
     },
     {
@@ -683,7 +683,7 @@
       "topics": [
         "模型发布"
       ],
-      "heat": 82,
+      "heat": 81,
       "image": ""
     },
     {
@@ -699,7 +699,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 68,
+      "heat": 67,
       "image": ""
     },
     {
@@ -715,7 +715,7 @@
       "topics": [
         "研究论文"
       ],
-      "heat": 70,
+      "heat": 69,
       "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/AIEyeScreeningsFigure1-RetinalFundusScreening.png"
     },
     {
@@ -871,19 +871,19 @@
       "image": ""
     },
     {
-      "id": "techcrunch-ai-开放人工智能公司据报道重要",
-      "title": "开放人工智能公司据报道重要",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "id": "techcrunch-ai-开放人工智能公司和人工智能安全公司安全转化向立法者向在",
+      "title": "开放人工智能公司和人工智能安全公司安全转化向立法者向在",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-12T17:27:55.000Z",
-      "summary": "开放人工智能公司据报道最在。",
+      "publishedAt": "2026-12-12T18:00:00.000Z",
+      "summary": "开放人工智能公司和人工智能安全公司安全员工面向向人工智能，内部实验室向人工智能安全。",
       "topics": [
-        "人工智能动态"
+        "监管安全"
       ],
-      "heat": 96,
+      "heat": 97,
       "image": ""
     },
     {
@@ -955,7 +955,7 @@
         "研究论文",
         "多模态"
       ],
-      "heat": 91,
+      "heat": 90,
       "image": ""
     },
     {
@@ -988,7 +988,23 @@
         "模型发布",
         "机器人"
       ],
-      "heat": 90,
+      "heat": 89,
+      "image": ""
+    },
+    {
+      "id": "hacker-news-ai-为什么人工智能安全公司交付软件",
+      "title": ": 为什么人工智能安全公司交付软件？",
+      "url": "https://news.ycombinator.com/item?id=50859956",
+      "source": "技术社区人工智能热榜",
+      "sourceId": "hacker-news-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-11T22:04:24.000Z",
+      "summary": "来自技术社区人工智能热榜的人工智能相关动态，已转写为中文摘要。",
+      "topics": [
+        "监管安全"
+      ],
+      "heat": 76,
       "image": ""
     },
     {
@@ -1005,7 +1021,7 @@
         "模型发布",
         "算力芯片"
       ],
-      "heat": 72,
+      "heat": 71,
       "image": ""
     },
     {
@@ -1021,7 +1037,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 56,
+      "heat": 55,
       "image": ""
     },
     {
@@ -1055,7 +1071,7 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 65,
+      "heat": 64,
       "image": "https://media.wired.com/photos/6b1afbc68bedcbea2e92c96b/master/pass/Model-Behavior-What-People-Get-Wrong-About-Jensen-Scandal-Business.jpg"
     },
     {
@@ -1228,6 +1244,22 @@
       "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/logo-lockup-social-perplexity-press-1920x1080-6050229-r3.png"
     },
     {
+      "id": "techcrunch-ai-开放人工智能公司据报道重要",
+      "title": "开放人工智能公司据报道重要",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "source": "科技创投媒体人工智能",
+      "sourceId": "techcrunch-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-12T17:27:55.000Z",
+      "summary": "开放人工智能公司据报道最在。",
+      "topics": [
+        "人工智能动态"
+      ],
+      "heat": 96,
+      "image": ""
+    },
+    {
       "id": "the-decoder-3-带来打开-来源三维向视觉模型",
       "title": "3 带来打开，来源三维向视觉模型",
       "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
@@ -1260,7 +1292,7 @@
         "产品应用",
         "多模态"
       ],
-      "heat": 99,
+      "heat": 98,
       "image": ""
     },
     {
@@ -1293,7 +1325,7 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 90,
+      "heat": 89,
       "image": ""
     },
     {
@@ -1328,23 +1360,7 @@
         "产品应用",
         "端侧智能"
       ],
-      "heat": 81,
-      "image": ""
-    },
-    {
-      "id": "techcrunch-ai-构建-64-数据中心-信息技术",
-      "title": "构建 64，数据中心。信息技术？",
-      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-      "source": "科技创投媒体人工智能",
-      "sourceId": "techcrunch-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-11T20:57:05.000Z",
-      "summary": "数据中心。修复？",
-      "topics": [
-        "监管安全"
-      ],
-      "heat": 71,
+      "heat": 80,
       "image": ""
     },
     {
@@ -1362,7 +1378,7 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 77,
+      "heat": 76,
       "image": ""
     },
     {
@@ -1563,7 +1579,7 @@
       "topics": [
         "机器人"
       ],
-      "heat": 81,
+      "heat": 80,
       "image": ""
     },
     {
@@ -1599,7 +1615,7 @@
         "研究论文",
         "投融资"
       ],
-      "heat": 95,
+      "heat": 94,
       "image": ""
     },
     {
@@ -1635,19 +1651,19 @@
       "image": ""
     },
     {
-      "id": "techcrunch-ai-创业公司-320-百万向数据中心",
-      "title": "创业公司 $320 百万向数据中心",
-      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "id": "techcrunch-ai-构建-64-数据中心-信息技术",
+      "title": "构建 64，数据中心。信息技术？",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-11T16:10:27.000Z",
-      "summary": "来自科技创投媒体人工智能的人工智能相关动态，已转写为中文摘要。",
+      "publishedAt": "2026-12-11T20:57:05.000Z",
+      "summary": "数据中心。修复？",
       "topics": [
-        "投融资"
+        "监管安全"
       ],
-      "heat": 67,
+      "heat": 71,
       "image": ""
     },
     {
@@ -1855,7 +1871,7 @@
         "研究论文",
         "机器人"
       ],
-      "heat": 91,
+      "heat": 90,
       "image": ""
     },
     {
@@ -1890,7 +1906,7 @@
         "算力芯片",
         "监管安全"
       ],
-      "heat": 81,
+      "heat": 80,
       "image": ""
     },
     {
@@ -1907,24 +1923,23 @@
         "模型发布",
         "多模态"
       ],
-      "heat": 82,
+      "heat": 81,
       "image": ""
     },
     {
-      "id": "techcrunch-ai-和安全-借助人工智能",
-      "title": "和安全 : 借助人工智能",
-      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "id": "techcrunch-ai-创业公司-320-百万向数据中心",
+      "title": "创业公司 $320 百万向数据中心",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-11T16:05:06.000Z",
-      "summary": "人工智能，使用，和安全面向最人工智能研究。",
+      "publishedAt": "2026-12-11T16:10:27.000Z",
+      "summary": "来自科技创投媒体人工智能的人工智能相关动态，已转写为中文摘要。",
       "topics": [
-        "监管安全",
-        "研究论文"
+        "投融资"
       ],
-      "heat": 72,
+      "heat": 67,
       "image": ""
     },
     {
@@ -1941,7 +1956,7 @@
         "模型发布",
         "多模态"
       ],
-      "heat": 78,
+      "heat": 77,
       "image": ""
     },
     {
@@ -2163,23 +2178,24 @@
       "topics": [
         "模型发布"
       ],
-      "heat": 84,
+      "heat": 83,
       "image": ""
     },
     {
-      "id": "techcrunch-ai-科技创投媒体人工智能发布人工智能相关动态",
-      "title": "科技创投媒体人工智能发布人工智能相关动态。",
-      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "id": "techcrunch-ai-和安全-借助人工智能",
+      "title": "和安全 : 借助人工智能",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-11T15:59:27.000Z",
-      "summary": "来自科技创投媒体人工智能的人工智能相关动态，已转写为中文摘要。",
+      "publishedAt": "2026-12-11T16:05:06.000Z",
+      "summary": "人工智能，使用，和安全面向最人工智能研究。",
       "topics": [
-        "人工智能动态"
+        "监管安全",
+        "研究论文"
       ],
-      "heat": 67,
+      "heat": 71,
       "image": ""
     },
     {
@@ -2211,7 +2227,7 @@
       "topics": [
         "多模态"
       ],
-      "heat": 65,
+      "heat": 64,
       "image": ""
     },
     {
@@ -2229,7 +2245,7 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 79,
+      "heat": 78,
       "image": ""
     },
     {
@@ -2363,7 +2379,7 @@
         "算力芯片",
         "投融资"
       ],
-      "heat": 90,
+      "heat": 89,
       "image": ""
     },
     {
@@ -2402,6 +2418,22 @@
       "image": ""
     },
     {
+      "id": "techcrunch-ai-科技创投媒体人工智能发布人工智能相关动态",
+      "title": "科技创投媒体人工智能发布人工智能相关动态。",
+      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "source": "科技创投媒体人工智能",
+      "sourceId": "techcrunch-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-11T15:59:27.000Z",
+      "summary": "来自科技创投媒体人工智能的人工智能相关动态，已转写为中文摘要。",
+      "topics": [
+        "人工智能动态"
+      ],
+      "heat": 66,
+      "image": ""
+    },
+    {
       "id": "the-verge-ai-面向人工智能",
       "title": "面向人工智能",
       "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
@@ -2415,7 +2447,7 @@
         "模型发布",
         "多模态"
       ],
-      "heat": 69,
+      "heat": 68,
       "image": ""
     },
     {
@@ -2453,23 +2485,6 @@
       "image": ""
     },
     {
-      "id": "techcrunch-ai-人工智能智能体应用",
-      "title": "人工智能智能体应用",
-      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-      "source": "科技创投媒体人工智能",
-      "sourceId": "techcrunch-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-11T07:41:20.000Z",
-      "summary": "人工智能智能体 ; 创业公司作为。",
-      "topics": [
-        "产品应用",
-        "投融资"
-      ],
-      "heat": 65,
-      "image": ""
-    },
-    {
       "id": "cnblogs-news-相关型号猛龙出洞-首曝下一代内部模型-跑分惊人",
       "title": "相关型号猛龙出洞！首曝下一代内部模型，跑分惊人",
       "url": "https://news.cnblogs.com/n/847704/",
@@ -2498,7 +2513,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 52,
+      "heat": 51,
       "image": ""
     },
     {
@@ -2617,7 +2632,7 @@
         "产品应用",
         "多模态"
       ],
-      "heat": 79,
+      "heat": 78,
       "image": ""
     },
     {
@@ -2656,6 +2671,23 @@
       "image": ""
     },
     {
+      "id": "techcrunch-ai-人工智能智能体应用",
+      "title": "人工智能智能体应用",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "source": "科技创投媒体人工智能",
+      "sourceId": "techcrunch-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-11T07:41:20.000Z",
+      "summary": "人工智能智能体 ; 创业公司作为。",
+      "topics": [
+        "产品应用",
+        "投融资"
+      ],
+      "heat": 64,
+      "image": ""
+    },
+    {
       "id": "cnblogs-news-人工智能安全公司秘密会议曝光-椭圆曲线加密或已被破解-紧急介入",
       "title": "人工智能安全公司秘密会议曝光：椭圆曲线加密或已被破解？紧急介入",
       "url": "https://news.cnblogs.com/n/847703/",
@@ -2668,7 +2700,7 @@
       "topics": [
         "监管安全"
       ],
-      "heat": 61,
+      "heat": 60,
       "image": ""
     },
     {
@@ -2701,7 +2733,7 @@
         "模型发布",
         "产品应用"
       ],
-      "heat": 64,
+      "heat": 63,
       "image": ""
     },
     {
@@ -2754,7 +2786,7 @@
         "模型发布",
         "开源生态"
       ],
-      "heat": 88,
+      "heat": 87,
       "image": ""
     },
     {
@@ -2790,7 +2822,7 @@
         "算力芯片",
         "端侧智能"
       ],
-      "heat": 77,
+      "heat": 76,
       "image": ""
     },
     {
@@ -2822,40 +2854,7 @@
       "topics": [
         "多模态"
       ],
-      "heat": 53,
-      "image": ""
-    },
-    {
-      "id": "oschina-新版本-星极规则引擎发布-确定性规则流与大语言模型智能体双核合体",
-      "title": "【新版本】星极规则引擎发布：确定性规则流与大语言模型智能体双核合体",
-      "url": "https://www.oschina.net/news/504200",
-      "source": "开源中国",
-      "sourceId": "oschina",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-10T16:21:56.000Z",
-      "summary": "【新版本】星极规则引擎发布：确定性规则流与大语言模型智能体双核合体面向企业与开发者的开源规则引擎星极 （阿帕奇 2.0）发布新版本。本次更新的核心，是把能理解意图、自主调用工具的大语言模型智能体完整接入原有的可视化规则流平台：规则流负责必须精确、必须留痕的确定性执行，智能体负责理解需求与决策—。",
-      "topics": [
-        "产品应用",
-        "开源生态"
-      ],
-      "heat": 51,
-      "image": ""
-    },
-    {
-      "id": "ithome-消费者需求疲软-闪迪下调-2027-年消费级需求预期",
-      "title": "消费者需求疲软，闪迪下调 2027 年消费级需求预期",
-      "url": "https://www.ithome.com/1/041/020.htm",
-      "source": "科技之家",
-      "sourceId": "ithome",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-12T10:28:43.000Z",
-      "summary": "科技之家 12 月 12 日消息，当地时间 12 月 10 日，闪迪首席执行官戴维 · 戈克勒（ ）在巴克莱银行第 24 届年度全球科技大会上表达了他对于市场走势的看法。据称，过去两到三个月，消费电子设备市场需求略低于公司预期。受此影响，闪迪下调了对 2027 年消费级闪存市场的需求预期，预计相关市场的闪存比特需求将持平或小幅下降。戈克勒表示，人工智能带来的存储需求仍然强劲，……",
-      "topics": [
-        "投融资"
-      ],
-      "heat": 79,
+      "heat": 52,
       "image": ""
     }
   ]
