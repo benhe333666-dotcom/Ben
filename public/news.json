@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-14T20:32:39.237Z",
+  "generatedAt": "2026-12-14T21:02:40.065Z",
   "cadenceMinutes": 30,
-  "nextUpdateHint": "2026-12-14T21:00:00.000Z",
+  "nextUpdateHint": "2026-12-14T21:30:00.000Z",
   "stats": {
     "total": 140,
     "sourceCount": 26,
     "sourcesSucceeded": 25,
     "sourcesFailed": 1,
     "windowHours": 168,
-    "latestPublishedAt": "2026-12-14T20:08:32.000Z"
+    "latestPublishedAt": "2026-12-14T20:41:52.000Z"
   },
   "topics": [
     {
@@ -23,12 +23,12 @@
     },
     {
       "name": "算力芯片",
-      "count": 27,
+      "count": 28,
       "heat": 83
     },
     {
       "name": "监管安全",
-      "count": 27,
+      "count": 25,
       "heat": 81
     },
     {
@@ -44,7 +44,7 @@
     {
       "name": "人工智能动态",
       "count": 15,
-      "heat": 72
+      "heat": 71
     },
     {
       "name": "端侧智能",
@@ -53,18 +53,18 @@
     },
     {
       "name": "投融资",
-      "count": 8,
-      "heat": 73
+      "count": 9,
+      "heat": 76
     },
     {
       "name": "机器人",
       "count": 5,
-      "heat": 85
+      "heat": 84
     },
     {
       "name": "开源生态",
       "count": 5,
-      "heat": 72
+      "heat": 71
     }
   ],
   "sources": [
@@ -176,9 +176,9 @@
       "fallback": false,
       "fallbackReason": "",
       "itemCount": 8,
-      "displayedCount": 0,
-      "latestFetchedAt": "2026-12-02T17:00:00.000Z",
-      "latestDisplayedAt": ""
+      "displayedCount": 1,
+      "latestFetchedAt": "2026-12-09T18:00:00.000Z",
+      "latestDisplayedAt": "2026-12-09T18:00:00.000Z"
     },
     {
       "id": "huggingface-blog",
@@ -209,8 +209,8 @@
       "fallbackReason": "",
       "itemCount": 10,
       "displayedCount": 9,
-      "latestFetchedAt": "2026-12-14T19:38:11.000Z",
-      "latestDisplayedAt": "2026-12-14T19:38:11.000Z"
+      "latestFetchedAt": "2026-12-14T20:41:52.000Z",
+      "latestDisplayedAt": "2026-12-14T20:41:52.000Z"
     },
     {
       "id": "ars-technica-ai",
@@ -416,7 +416,7 @@
       "fallback": false,
       "fallbackReason": "",
       "itemCount": 16,
-      "displayedCount": 10,
+      "displayedCount": 9,
       "latestFetchedAt": "2026-12-14T08:12:00.000Z",
       "latestDisplayedAt": "2026-12-14T08:12:00.000Z"
     },
@@ -490,6 +490,23 @@
   ],
   "items": [
     {
+      "id": "techcrunch-ai-在-35-十亿借助来自英伟达",
+      "title": "在 $35 十亿借助来自英伟达",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "source": "科技创投媒体人工智能",
+      "sourceId": "techcrunch-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-14T20:41:52.000Z",
+      "summary": "向企业人工智能。",
+      "topics": [
+        "算力芯片",
+        "投融资"
+      ],
+      "heat": 99,
+      "image": ""
+    },
+    {
       "id": "the-decoder-开放人工智能公司推出向智能聊天助手控制实时视频",
       "title": "开放人工智能公司推出向智能聊天助手控制实时视频",
       "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
@@ -524,22 +541,6 @@
       "image": ""
     },
     {
-      "id": "techcrunch-ai-开放人工智能公司使用",
-      "title": "开放人工智能公司使用",
-      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-      "source": "科技创投媒体人工智能",
-      "sourceId": "techcrunch-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-14T19:38:11.000Z",
-      "summary": "向控制由向开放人工智能公司模型。",
-      "topics": [
-        "模型发布"
-      ],
-      "heat": 98,
-      "image": ""
-    },
-    {
       "id": "hacker-news-ai-技术社区人工智能热榜发布人工智能相关动态",
       "title": "技术社区人工智能热榜发布人工智能相关动态。",
       "url": "https://openai.com/index/meet-skydive/",
@@ -552,7 +553,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 86,
+      "heat": 85,
       "image": ""
     },
     {
@@ -568,7 +569,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 88,
+      "heat": 87,
       "image": ""
     },
     {
@@ -602,7 +603,7 @@
         "端侧智能",
         "机器人"
       ],
-      "heat": 91,
+      "heat": 90,
       "image": ""
     },
     {
@@ -706,7 +707,7 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 97,
+      "heat": 96,
       "image": ""
     },
     {
@@ -722,7 +723,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 80,
+      "heat": 79,
       "image": ""
     },
     {
@@ -859,6 +860,23 @@
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp"
     },
     {
+      "id": "microsoft-ai-blog-构建向面向人工智能-云服务-和",
+      "title": ": 构建向面向人工智能，云服务，和",
+      "url": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
+      "source": "微软云与人工智能博客",
+      "sourceId": "microsoft-ai-blog",
+      "sourceType": "official",
+      "language": "zh",
+      "publishedAt": "2026-12-09T18:00:00.000Z",
+      "summary": "记忆面向人工智能。查看我们宣布在微软 2026，来自和面向图形处理器向智能体记忆，和规模面向云服务，和。: 构建向面向人工智能，云服务，和首个在微软。",
+      "topics": [
+        "产品应用",
+        "算力芯片"
+      ],
+      "heat": 57,
+      "image": ""
+    },
+    {
       "id": "the-decoder-开放人工智能公司智能聊天助手智能体模式进入",
       "title": "开放人工智能公司智能聊天助手智能体模式进入",
       "url": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/",
@@ -876,21 +894,19 @@
       "image": ""
     },
     {
-      "id": "techcrunch-ai-苹果和实时交付借助软件更新",
-      "title": "苹果和实时交付借助软件更新",
-      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "id": "techcrunch-ai-开放人工智能公司使用",
+      "title": "开放人工智能公司使用",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-14T19:32:28.000Z",
-      "summary": "苹果信息技术向音频智能功能新人工智能工具应用和。",
+      "publishedAt": "2026-12-14T19:38:11.000Z",
+      "summary": "向控制由向开放人工智能公司模型。",
       "topics": [
-        "产品应用",
-        "多模态",
-        "端侧智能"
+        "模型发布"
       ],
-      "heat": 99,
+      "heat": 98,
       "image": ""
     },
     {
@@ -907,7 +923,7 @@
         "产品应用",
         "端侧智能"
       ],
-      "heat": 94,
+      "heat": 93,
       "image": ""
     },
     {
@@ -924,7 +940,7 @@
         "产品应用",
         "机器人"
       ],
-      "heat": 91,
+      "heat": 90,
       "image": ""
     },
     {
@@ -1008,7 +1024,7 @@
         "产品应用",
         "端侧智能"
       ],
-      "heat": 87,
+      "heat": 86,
       "image": ""
     },
     {
@@ -1024,7 +1040,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 82,
+      "heat": 81,
       "image": "https://media.wired.com/photos/6b1c9a723b120d6c3db81a91/master/pass/Tell-You-AI-Worker-I-Love-You-Business.jpg"
     },
     {
@@ -1075,7 +1091,7 @@
         "算力芯片",
         "开源生态"
       ],
-      "heat": 88,
+      "heat": 87,
       "image": ""
     },
     {
@@ -1214,6 +1230,24 @@
       "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/WMOFloodPilots1_RiverNetwork.png"
     },
     {
+      "id": "techcrunch-ai-苹果和实时交付借助软件更新",
+      "title": "苹果和实时交付借助软件更新",
+      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "source": "科技创投媒体人工智能",
+      "sourceId": "techcrunch-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-14T19:32:28.000Z",
+      "summary": "苹果信息技术向音频智能功能新人工智能工具应用和。",
+      "topics": [
+        "产品应用",
+        "多模态",
+        "端侧智能"
+      ],
+      "heat": 99,
+      "image": ""
+    },
+    {
       "id": "the-decoder-谷歌新双子座模型智能体和双子座模型-4-实时转化人工智能进入助手",
       "title": "谷歌新双子座模型智能体和双子座模型 4 实时转化人工智能进入助手",
       "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
@@ -1248,23 +1282,6 @@
       "image": ""
     },
     {
-      "id": "techcrunch-ai-谷歌新双子座模型智能体在和",
-      "title": "谷歌新双子座模型智能体在和",
-      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-      "source": "科技创投媒体人工智能",
-      "sourceId": "techcrunch-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-14T17:00:00.000Z",
-      "summary": "谷歌新双子座模型智能体可用向用户在，和。",
-      "topics": [
-        "模型发布",
-        "产品应用"
-      ],
-      "heat": 99,
-      "image": ""
-    },
-    {
       "id": "ithome-程序员问答平台首席执行官否认自家平台正在消亡-称已为人工智能打造专属编程社区",
       "title": "程序员问答平台首席执行官否认自家平台正在消亡，称已为人工智能打造专属编程社区",
       "url": "https://www.ithome.com/1/041/811.htm",
@@ -1294,7 +1311,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 90,
+      "heat": 89,
       "image": ""
     },
     {
@@ -1311,7 +1328,7 @@
         "算力芯片",
         "监管安全"
       ],
-      "heat": 95,
+      "heat": 94,
       "image": ""
     },
     {
@@ -1345,7 +1362,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 79,
+      "heat": 78,
       "image": ""
     },
     {
@@ -1361,7 +1378,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 75,
+      "heat": 74,
       "image": ""
     },
     {
@@ -1377,7 +1394,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 78,
+      "heat": 77,
       "image": ""
     },
     {
@@ -1548,7 +1565,7 @@
         "产品应用",
         "机器人"
       ],
-      "heat": 98,
+      "heat": 97,
       "image": ""
     },
     {
@@ -1564,7 +1581,24 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 88,
+      "heat": 87,
+      "image": ""
+    },
+    {
+      "id": "techcrunch-ai-谷歌新双子座模型智能体在和",
+      "title": "谷歌新双子座模型智能体在和",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "source": "科技创投媒体人工智能",
+      "sourceId": "techcrunch-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "summary": "谷歌新双子座模型智能体可用向用户在，和。",
+      "topics": [
+        "模型发布",
+        "产品应用"
+      ],
+      "heat": 99,
       "image": ""
     },
     {
@@ -1667,24 +1701,7 @@
         "模型发布",
         "开源生态"
       ],
-      "heat": 85,
-      "image": ""
-    },
-    {
-      "id": "techcrunch-ai-科技创投媒体人工智能发布人工智能相关动态",
-      "title": "科技创投媒体人工智能发布人工智能相关动态。",
-      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-      "source": "科技创投媒体人工智能",
-      "sourceId": "techcrunch-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-13T21:51:05.000Z",
-      "summary": "苹果 20，苹果手机借助新产品。",
-      "topics": [
-        "产品应用",
-        "端侧智能"
-      ],
-      "heat": 77,
+      "heat": 84,
       "image": ""
     },
     {
@@ -1872,7 +1889,7 @@
       "topics": [
         "多模态"
       ],
-      "heat": 83,
+      "heat": 82,
       "image": ""
     },
     {
@@ -1941,24 +1958,24 @@
         "模型发布",
         "多模态"
       ],
-      "heat": 85,
+      "heat": 84,
       "image": ""
     },
     {
-      "id": "techcrunch-ai-克劳德模型用户人工智能安全",
-      "title": "克劳德模型用户人工智能安全",
-      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "id": "techcrunch-ai-科技创投媒体人工智能发布人工智能相关动态",
+      "title": "科技创投媒体人工智能发布人工智能相关动态。",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-13T19:33:17.000Z",
-      "summary": "人工智能安全公司询问 490，074 克劳德模型和克劳德模型代码用户关于人工智能和来自公司。",
+      "publishedAt": "2026-12-13T21:51:05.000Z",
+      "summary": "苹果 20，苹果手机借助新产品。",
       "topics": [
-        "模型发布",
-        "监管安全"
+        "产品应用",
+        "端侧智能"
       ],
-      "heat": 83,
+      "heat": 76,
       "image": ""
     },
     {
@@ -2112,7 +2129,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 83,
+      "heat": 82,
       "image": ""
     },
     {
@@ -2164,7 +2181,24 @@
         "研究论文",
         "端侧智能"
       ],
-      "heat": 81,
+      "heat": 80,
+      "image": ""
+    },
+    {
+      "id": "techcrunch-ai-克劳德模型用户人工智能安全",
+      "title": "克劳德模型用户人工智能安全",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "source": "科技创投媒体人工智能",
+      "sourceId": "techcrunch-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-13T19:33:17.000Z",
+      "summary": "人工智能安全公司询问 490，074 克劳德模型和克劳德模型代码用户关于人工智能和来自公司。",
+      "topics": [
+        "模型发布",
+        "监管安全"
+      ],
+      "heat": 82,
       "image": ""
     },
     {
@@ -2182,22 +2216,6 @@
         "端侧智能"
       ],
       "heat": 68,
-      "image": ""
-    },
-    {
-      "id": "techcrunch-ai-向人工智能在",
-      "title": "向人工智能在",
-      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
-      "source": "科技创投媒体人工智能",
-      "sourceId": "techcrunch-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-13T16:00:00.000Z",
-      "summary": "来自科技创投媒体人工智能的人工智能相关动态，已转写为中文摘要。",
-      "topics": [
-        "多模态"
-      ],
-      "heat": 67,
       "image": ""
     },
     {
@@ -2313,7 +2331,7 @@
         "监管安全",
         "研究论文"
       ],
-      "heat": 88,
+      "heat": 87,
       "image": ""
     },
     {
@@ -2364,24 +2382,23 @@
         "研究论文",
         "投融资"
       ],
-      "heat": 94,
+      "heat": 93,
       "image": ""
     },
     {
-      "id": "techcrunch-ai-研究视频人工智能",
-      "title": "研究视频人工智能",
-      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "id": "techcrunch-ai-向人工智能在",
+      "title": "向人工智能在",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-13T15:00:00.000Z",
-      "summary": "研究工具帮助人工智能，驱动。",
+      "publishedAt": "2026-12-13T16:00:00.000Z",
+      "summary": "来自科技创投媒体人工智能的人工智能相关动态，已转写为中文摘要。",
       "topics": [
-        "研究论文",
         "多模态"
       ],
-      "heat": 71,
+      "heat": 66,
       "image": ""
     },
     {
@@ -2517,7 +2534,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 76,
+      "heat": 75,
       "image": ""
     },
     {
@@ -2553,7 +2570,24 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 91,
+      "heat": 90,
+      "image": ""
+    },
+    {
+      "id": "techcrunch-ai-研究视频人工智能",
+      "title": "研究视频人工智能",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "source": "科技创投媒体人工智能",
+      "sourceId": "techcrunch-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-13T15:00:00.000Z",
+      "summary": "研究工具帮助人工智能，驱动。",
+      "topics": [
+        "研究论文",
+        "多模态"
+      ],
+      "heat": 71,
       "image": ""
     },
     {
@@ -2570,23 +2604,7 @@
         "监管安全",
         "机器人"
       ],
-      "heat": 62,
-      "image": ""
-    },
-    {
-      "id": "techcrunch-ai-谷歌借助数据-创业公司",
-      "title": "谷歌借助数据，创业公司",
-      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "source": "科技创投媒体人工智能",
-      "sourceId": "techcrunch-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-12T20:50:56.000Z",
-      "summary": "新闻向关于企业在。",
-      "topics": [
-        "投融资"
-      ],
-      "heat": 59,
+      "heat": 61,
       "image": ""
     },
     {
@@ -2674,7 +2692,7 @@
         "产品应用",
         "多模态"
       ],
-      "heat": 92,
+      "heat": 91,
       "image": ""
     },
     {
@@ -2691,7 +2709,7 @@
         "模型发布",
         "监管安全"
       ],
-      "heat": 89,
+      "heat": 88,
       "image": ""
     },
     {
@@ -2727,7 +2745,7 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 91,
+      "heat": 90,
       "image": ""
     },
     {
@@ -2745,21 +2763,21 @@
         "产品应用",
         "开源生态"
       ],
-      "heat": 67,
+      "heat": 66,
       "image": ""
     },
     {
-      "id": "techcrunch-ai-开放人工智能公司和人工智能安全公司安全转化向立法者向在",
-      "title": "开放人工智能公司和人工智能安全公司安全转化向立法者向在",
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "id": "techcrunch-ai-谷歌借助数据-创业公司",
+      "title": "谷歌借助数据，创业公司",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-12T18:00:00.000Z",
-      "summary": "开放人工智能公司和人工智能安全公司安全员工面向向人工智能，内部实验室向人工智能安全。",
+      "publishedAt": "2026-12-12T20:50:56.000Z",
+      "summary": "新闻向关于企业在。",
       "topics": [
-        "监管安全"
+        "投融资"
       ],
       "heat": 58,
       "image": ""
@@ -2846,25 +2864,7 @@
         "投融资",
         "端侧智能"
       ],
-      "heat": 83,
-      "image": ""
-    },
-    {
-      "id": "leiphone-九章云极亮相-2026-算力建在本地效率算到每瓦",
-      "title": "九章云极亮相 2026：算力建在本地效率算到每瓦",
-      "url": "https://www.leiphone.com/category/chips/3Bd7lmv9Qjo9VLby.html",
-      "source": "雷峰网",
-      "sourceId": "leiphone",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-14T01:59:00.000Z",
-      "summary": "12月7日至11日，第46届在迪拜举行。九章云极参展，围绕主权人工智能与人工智能工厂两条主线，展示一套可在本地部署、可由本地伙伴运营、按实际用量结算的智算云能力。本届展会首次将展览迁至迪拜博览城的迪拜展览中心，官方主题定为“ 2027 – ”，同时新设数据展区，专供人工智能算力与数据中心基础设施展示。九章云极将主题中的“重置”理解为需求结构的一次调整。全球每天产生的词元已远超……",
-      "topics": [
-        "产品应用",
-        "算力芯片",
-        "监管安全"
-      ],
-      "heat": 83,
+      "heat": 82,
       "image": ""
     }
   ]
