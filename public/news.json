@@ -1,30 +1,30 @@
 {
-  "generatedAt": "2026-12-17T22:24:56.769Z",
+  "generatedAt": "2026-12-17T22:55:08.248Z",
   "cadenceMinutes": 30,
-  "nextUpdateHint": "2026-12-17T22:30:00.000Z",
+  "nextUpdateHint": "2026-12-17T23:00:00.000Z",
   "stats": {
     "total": 140,
     "sourceCount": 26,
     "sourcesSucceeded": 25,
     "sourcesFailed": 1,
     "windowHours": 168,
-    "latestPublishedAt": "2026-12-17T21:45:45.000Z"
+    "latestPublishedAt": "2026-12-17T22:51:03.000Z"
   },
   "topics": [
     {
       "name": "产品应用",
-      "count": 67,
+      "count": 69,
       "heat": 82
     },
     {
       "name": "模型发布",
       "count": 55,
-      "heat": 89
+      "heat": 90
     },
     {
       "name": "算力芯片",
       "count": 29,
-      "heat": 85
+      "heat": 87
     },
     {
       "name": "监管安全",
@@ -38,13 +38,13 @@
     },
     {
       "name": "投融资",
-      "count": 18,
-      "heat": 78
+      "count": 17,
+      "heat": 79
     },
     {
       "name": "多模态",
       "count": 13,
-      "heat": 85
+      "heat": 84
     },
     {
       "name": "端侧智能",
@@ -58,13 +58,13 @@
     },
     {
       "name": "机器人",
-      "count": 9,
-      "heat": 74
+      "count": 8,
+      "heat": 75
     },
     {
       "name": "开源生态",
       "count": 6,
-      "heat": 86
+      "heat": 85
     }
   ],
   "sources": [
@@ -176,9 +176,9 @@
       "fallback": false,
       "fallbackReason": "",
       "itemCount": 8,
-      "displayedCount": 1,
-      "latestFetchedAt": "2026-12-14T17:00:00.000Z",
-      "latestDisplayedAt": "2026-12-14T17:00:00.000Z"
+      "displayedCount": 3,
+      "latestFetchedAt": "2026-12-17T17:00:00.000Z",
+      "latestDisplayedAt": "2026-12-17T17:00:00.000Z"
     },
     {
       "id": "huggingface-blog",
@@ -193,8 +193,8 @@
       "fallbackReason": "",
       "itemCount": 8,
       "displayedCount": 5,
-      "latestFetchedAt": "2026-12-17T19:24:18.000Z",
-      "latestDisplayedAt": "2026-12-17T19:24:18.000Z"
+      "latestFetchedAt": "2026-12-17T22:51:03.000Z",
+      "latestDisplayedAt": "2026-12-17T22:51:03.000Z"
     },
     {
       "id": "techcrunch-ai",
@@ -288,7 +288,7 @@
       "fallback": false,
       "fallbackReason": "",
       "itemCount": 10,
-      "displayedCount": 10,
+      "displayedCount": 9,
       "latestFetchedAt": "2026-12-17T21:19:42.000Z",
       "latestDisplayedAt": "2026-12-17T21:19:42.000Z"
     },
@@ -432,7 +432,7 @@
       "fallback": false,
       "fallbackReason": "",
       "itemCount": 12,
-      "displayedCount": 10,
+      "displayedCount": 9,
       "latestFetchedAt": "2026-12-17T12:59:46.000Z",
       "latestDisplayedAt": "2026-12-17T12:59:46.000Z"
     },
@@ -486,9 +486,27 @@
     }
   ],
   "failures": [
-    "reddit-artificial: HTTP 429"
+    "reddit-artificial: HTTP 404"
   ],
   "items": [
+    {
+      "id": "huggingface-blog-英伟达-3-5-决策面向模型在智能体",
+      "title": "英伟达 3.5 决策面向模型在智能体",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "source": "模型社区博客",
+      "sourceId": "huggingface-blog",
+      "sourceType": "official",
+      "language": "zh",
+      "publishedAt": "2026-12-17T22:51:03.000Z",
+      "summary": "来自权威公开来源的人工智能相关动态，点击原文查看完整报道。",
+      "topics": [
+        "模型发布",
+        "产品应用",
+        "算力芯片"
+      ],
+      "heat": 99,
+      "image": ""
+    },
     {
       "id": "ars-technica-ai-开放人工智能公司据报道作为信息技术企业使用",
       "title": "开放人工智能公司据报道作为信息技术企业使用",
@@ -559,22 +577,6 @@
       "image": ""
     },
     {
-      "id": "huggingface-blog-模型社区博客发布人工智能相关动态",
-      "title": "模型社区博客发布人工智能相关动态。",
-      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "source": "模型社区博客",
-      "sourceId": "huggingface-blog",
-      "sourceType": "official",
-      "language": "zh",
-      "publishedAt": "2026-12-17T19:24:18.000Z",
-      "summary": "来自权威公开来源的人工智能相关动态，点击原文查看完整报道。",
-      "topics": [
-        "人工智能动态"
-      ],
-      "heat": 88,
-      "image": ""
-    },
-    {
       "id": "the-verge-ai-前沿科技媒体人工智能发布人工智能相关动态",
       "title": "前沿科技媒体人工智能发布人工智能相关动态。",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
@@ -627,6 +629,23 @@
       "image": ""
     },
     {
+      "id": "microsoft-ai-blog-内部人工智能-微软和英伟达工程师面向规模",
+      "title": "内部人工智能 : 微软和英伟达工程师面向规模",
+      "url": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
+      "source": "微软云与人工智能博客",
+      "sourceId": "microsoft-ai-blog",
+      "sourceType": "official",
+      "language": "zh",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "summary": "交付在规模在人工智能在，构建，和。内部人工智能 : 微软和英伟达工程师面向规模首个在微软。",
+      "topics": [
+        "产品应用",
+        "算力芯片"
+      ],
+      "heat": 99,
+      "image": ""
+    },
+    {
       "id": "google-ai-blog-新谷歌应用在苹果移动系统面向-时间数据和",
       "title": "新谷歌应用在苹果移动系统面向，时间数据和。",
       "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
@@ -639,7 +658,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 98,
+      "heat": 97,
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp"
     },
     {
@@ -674,7 +693,7 @@
         "算力芯片",
         "监管安全"
       ],
-      "heat": 95,
+      "heat": 94,
       "image": ""
     },
     {
@@ -758,7 +777,7 @@
       "topics": [
         "机器人"
       ],
-      "heat": 82,
+      "heat": 81,
       "image": ""
     },
     {
@@ -863,23 +882,6 @@
       "image": ""
     },
     {
-      "id": "microsoft-ai-blog-来自人工智能向人工智能基础设施",
-      "title": "来自人工智能向人工智能基础设施",
-      "url": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
-      "source": "微软云与人工智能博客",
-      "sourceId": "microsoft-ai-blog",
-      "sourceType": "official",
-      "language": "zh",
-      "publishedAt": "2026-12-14T17:00:00.000Z",
-      "summary": "在，微软向帮助组织人工智能投资。来自人工智能向人工智能基础设施首个在微软。",
-      "topics": [
-        "产品应用",
-        "投融资"
-      ],
-      "heat": 57,
-      "image": ""
-    },
-    {
       "id": "techcrunch-ai-由英伟达首席执行官",
       "title": "由英伟达首席执行官",
       "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
@@ -894,6 +896,22 @@
         "监管安全"
       ],
       "heat": 99,
+      "image": ""
+    },
+    {
+      "id": "huggingface-blog-模型社区博客发布人工智能相关动态",
+      "title": "模型社区博客发布人工智能相关动态。",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "source": "模型社区博客",
+      "sourceId": "huggingface-blog",
+      "sourceType": "official",
+      "language": "zh",
+      "publishedAt": "2026-12-17T19:24:18.000Z",
+      "summary": "来自权威公开来源的人工智能相关动态，点击原文查看完整报道。",
+      "topics": [
+        "人工智能动态"
+      ],
+      "heat": 88,
       "image": ""
     },
     {
@@ -964,22 +982,6 @@
       "image": ""
     },
     {
-      "id": "huggingface-blog-4-1-2-前沿模型借助",
-      "title": "4.1.2: 前沿模型借助",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "source": "模型社区博客",
-      "sourceId": "huggingface-blog",
-      "sourceType": "official",
-      "language": "zh",
-      "publishedAt": "2026-12-17T17:52:43.000Z",
-      "summary": "来自权威公开来源的人工智能相关动态，点击原文查看完整报道。",
-      "topics": [
-        "模型发布"
-      ],
-      "heat": 87,
-      "image": ""
-    },
-    {
       "id": "google-ai-blog-谷歌人工智能博客发布人工智能相关动态",
       "title": "谷歌人工智能博客发布人工智能相关动态。",
       "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
@@ -992,7 +994,7 @@
       "topics": [
         "多模态"
       ],
-      "heat": 90,
+      "heat": 89,
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp"
     },
     {
@@ -1008,7 +1010,7 @@
       "topics": [
         "多模态"
       ],
-      "heat": 90,
+      "heat": 89,
       "image": ""
     },
     {
@@ -1130,7 +1132,7 @@
         "模型发布",
         "端侧智能"
       ],
-      "heat": 88,
+      "heat": 87,
       "image": ""
     },
     {
@@ -1146,7 +1148,23 @@
       "topics": [
         "研究论文"
       ],
-      "heat": 71,
+      "heat": 70,
+      "image": ""
+    },
+    {
+      "id": "microsoft-ai-blog-微软和-构建进入每个",
+      "title": ": 微软和 ® 构建进入每个",
+      "url": "https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/",
+      "source": "微软云与人工智能博客",
+      "sourceId": "microsoft-ai-blog",
+      "sourceType": "official",
+      "language": "zh",
+      "publishedAt": "2026-12-16T21:00:00.000Z",
+      "summary": "人工智能扩展数据。了解微软云服务和帮助组织正确控制向每个和控制，来自向云服务。: 微软和 ® 构建进入每个首个在微软。",
+      "topics": [
+        "产品应用"
+      ],
+      "heat": 70,
       "image": ""
     },
     {
@@ -1199,7 +1217,7 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 61,
+      "heat": 60,
       "image": ""
     },
     {
@@ -1269,6 +1287,22 @@
       ],
       "heat": 99,
       "image": "https://media.wired.com/photos/6b2438e3a270127231ddec84/master/pass/Audit-Frontier-Labs-Business.jpg"
+    },
+    {
+      "id": "huggingface-blog-4-1-2-前沿模型借助",
+      "title": "4.1.2: 前沿模型借助",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "source": "模型社区博客",
+      "sourceId": "huggingface-blog",
+      "sourceType": "official",
+      "language": "zh",
+      "publishedAt": "2026-12-17T17:52:43.000Z",
+      "summary": "来自权威公开来源的人工智能相关动态，点击原文查看完整报道。",
+      "topics": [
+        "模型发布"
+      ],
+      "heat": 87,
+      "image": ""
     },
     {
       "id": "the-decoder-和人工智能安全公司面向人工智能智能体在机器人和",
@@ -1350,7 +1384,7 @@
       "topics": [
         "投融资"
       ],
-      "heat": 80,
+      "heat": 79,
       "image": ""
     },
     {
@@ -1367,7 +1401,7 @@
         "模型发布",
         "开源生态"
       ],
-      "heat": 87,
+      "heat": 86,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/open-models-year-2026-1152x648.jpg"
     },
     {
@@ -1385,7 +1419,7 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 98,
+      "heat": 97,
       "image": ""
     },
     {
@@ -1403,7 +1437,7 @@
         "算力芯片",
         "开源生态"
       ],
-      "heat": 99,
+      "heat": 98,
       "image": ""
     },
     {
@@ -1422,23 +1456,6 @@
         "开源生态"
       ],
       "heat": 84,
-      "image": ""
-    },
-    {
-      "id": "huggingface-blog-人工智能评测生态-访问和",
-      "title": "人工智能评测生态:，访问和",
-      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "source": "模型社区博客",
-      "sourceId": "huggingface-blog",
-      "sourceType": "official",
-      "language": "zh",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "summary": "来自权威公开来源的人工智能相关动态，点击原文查看完整报道。",
-      "topics": [
-        "产品应用",
-        "投融资"
-      ],
-      "heat": 77,
       "image": ""
     },
     {
@@ -1490,7 +1507,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 62,
+      "heat": 61,
       "image": ""
     },
     {
@@ -1507,6 +1524,23 @@
         "模型发布"
       ],
       "heat": 63,
+      "image": ""
+    },
+    {
+      "id": "microsoft-ai-blog-来自人工智能向人工智能基础设施",
+      "title": "来自人工智能向人工智能基础设施",
+      "url": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
+      "source": "微软云与人工智能博客",
+      "sourceId": "microsoft-ai-blog",
+      "sourceType": "official",
+      "language": "zh",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "summary": "在，微软向帮助组织人工智能投资。来自人工智能向人工智能基础设施首个在微软。",
+      "topics": [
+        "产品应用",
+        "投融资"
+      ],
+      "heat": 57,
       "image": ""
     },
     {
@@ -1538,7 +1572,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 89,
+      "heat": 88,
       "image": ""
     },
     {
@@ -1640,7 +1674,7 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 97,
+      "heat": 96,
       "image": ""
     },
     {
@@ -1656,7 +1690,24 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 82,
+      "heat": 81,
+      "image": ""
+    },
+    {
+      "id": "huggingface-blog-人工智能评测生态-访问和",
+      "title": "人工智能评测生态:，访问和",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "source": "模型社区博客",
+      "sourceId": "huggingface-blog",
+      "sourceType": "official",
+      "language": "zh",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "summary": "来自权威公开来源的人工智能相关动态，点击原文查看完整报道。",
+      "topics": [
+        "产品应用",
+        "投融资"
+      ],
+      "heat": 77,
       "image": ""
     },
     {
@@ -1672,7 +1723,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 68,
+      "heat": 67,
       "image": "https://media.wired.com/photos/6b20656f1ac77be7227050c9/master/pass/AI-Lab-My-AI-Agents-Starting-to-Anticipate-My-Needs-Business.jpg"
     },
     {
@@ -1708,7 +1759,7 @@
         "研究论文",
         "端侧智能"
       ],
-      "heat": 77,
+      "heat": 76,
       "image": ""
     },
     {
@@ -1741,25 +1792,8 @@
         "模型发布",
         "产品应用"
       ],
-      "heat": 75,
+      "heat": 74,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gavel-circuit-1152x648.jpg"
-    },
-    {
-      "id": "huggingface-blog-英伟达-实验室语言模型带来在-上下文向大语言模型",
-      "title": "英伟达，实验室语言模型带来在，上下文向大语言模型",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "source": "模型社区博客",
-      "sourceId": "huggingface-blog",
-      "sourceType": "official",
-      "language": "zh",
-      "publishedAt": "2026-12-15T18:00:53.000Z",
-      "summary": "来自权威公开来源的人工智能相关动态，点击原文查看完整报道。",
-      "topics": [
-        "模型发布",
-        "算力芯片"
-      ],
-      "heat": 63,
-      "image": ""
     },
     {
       "id": "towards-data-science-构建-20-在-3-借助大语言模型-变成部件",
@@ -1824,7 +1858,7 @@
         "产品应用",
         "端侧智能"
       ],
-      "heat": 98,
+      "heat": 97,
       "image": ""
     },
     {
@@ -1872,7 +1906,7 @@
       "topics": [
         "机器人"
       ],
-      "heat": 80,
+      "heat": 79,
       "image": ""
     },
     {
@@ -2143,7 +2177,7 @@
       "topics": [
         "机器人"
       ],
-      "heat": 88,
+      "heat": 87,
       "image": ""
     },
     {
@@ -2161,7 +2195,7 @@
         "研究论文",
         "多模态"
       ],
-      "heat": 96,
+      "heat": 95,
       "image": ""
     },
     {
@@ -2179,7 +2213,7 @@
         "产品应用",
         "多模态"
       ],
-      "heat": 89,
+      "heat": 88,
       "image": ""
     },
     {
@@ -2215,7 +2249,7 @@
         "研究论文",
         "多模态"
       ],
-      "heat": 77,
+      "heat": 76,
       "image": ""
     },
     {
@@ -2318,7 +2352,7 @@
         "算力芯片",
         "投融资"
       ],
-      "heat": 91,
+      "heat": 90,
       "image": ""
     },
     {
@@ -2334,7 +2368,7 @@
       "topics": [
         "算力芯片"
       ],
-      "heat": 87,
+      "heat": 86,
       "image": ""
     },
     {
@@ -2368,7 +2402,7 @@
       "topics": [
         "机器人"
       ],
-      "heat": 77,
+      "heat": 76,
       "image": ""
     },
     {
@@ -2384,7 +2418,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 71,
+      "heat": 70,
       "image": ""
     },
     {
@@ -2485,7 +2519,7 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 99,
+      "heat": 98,
       "image": ""
     },
     {
@@ -2502,7 +2536,7 @@
         "模型发布",
         "监管安全"
       ],
-      "heat": 92,
+      "heat": 91,
       "image": ""
     },
     {
@@ -2653,7 +2687,7 @@
       "topics": [
         "端侧智能"
       ],
-      "heat": 81,
+      "heat": 80,
       "image": ""
     },
     {
@@ -2670,7 +2704,7 @@
         "多模态",
         "机器人"
       ],
-      "heat": 84,
+      "heat": 83,
       "image": ""
     },
     {
@@ -2687,7 +2721,7 @@
         "模型发布",
         "产品应用"
       ],
-      "heat": 94,
+      "heat": 93,
       "image": ""
     },
     {
@@ -2703,7 +2737,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 77,
+      "heat": 76,
       "image": ""
     },
     {
@@ -2721,7 +2755,7 @@
         "算力芯片",
         "多模态"
       ],
-      "heat": 77,
+      "heat": 76,
       "image": ""
     },
     {
@@ -2738,7 +2772,7 @@
         "投融资",
         "机器人"
       ],
-      "heat": 57,
+      "heat": 56,
       "image": ""
     },
     {
@@ -2806,7 +2840,7 @@
         "研究论文",
         "多模态"
       ],
-      "heat": 87,
+      "heat": 86,
       "image": ""
     },
     {
@@ -2823,42 +2857,8 @@
         "算力芯片",
         "开源生态"
       ],
-      "heat": 69,
+      "heat": 68,
       "image": ""
-    },
-    {
-      "id": "thirty-six-kr-创业项目如何获得36氪曝光-36氪项目推荐平台使用指南",
-      "title": "创业项目如何获得36氪曝光？36氪项目推荐平台使用指南",
-      "url": "https://36kr.com/p/4114281175533321?f=rss",
-      "source": "三十六氪",
-      "sourceId": "thirty-six-kr",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-16T03:19:40.000Z",
-      "summary": "让好项目，更早被看见。项目如何获得更多展示机会？如何让更多投资人、产业资源和行业用户了解自己的项目？36氪项目推荐面向创业项目开放，提供项目提交、审核及展示渠道。项目方可以自主提交项目信息，通过审核后，有机会获得36氪内容报道、项目展示及相关传播资源，让项目获得更多曝光机会，进一步触达潜在投资人与行业资源。为了帮助创业者更好地使用平台，我们整理了这份项目方使用指南，围绕项目提……",
-      "topics": [
-        "投融资",
-        "机器人"
-      ],
-      "heat": 57,
-      "image": ""
-    },
-    {
-      "id": "wired-ai-问题关于美国芯片借助得到在英伟达",
-      "title": "问题关于美国芯片借助得到在英伟达",
-      "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
-      "source": "连线杂志人工智能",
-      "sourceId": "wired-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-11T00:00:13.000Z",
-      "summary": "高级人工智能芯片进入。关于为什么。",
-      "topics": [
-        "产品应用",
-        "算力芯片"
-      ],
-      "heat": 62,
-      "image": "https://media.wired.com/photos/6b1afbc68bedcbea2e92c96b/master/pass/Model-Behavior-What-People-Get-Wrong-About-Jensen-Scandal-Business.jpg"
     }
   ]
 }
