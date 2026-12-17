@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T16:24:09.167Z",
+  "generatedAt": "2026-12-17T16:54:31.536Z",
   "cadenceMinutes": 30,
-  "nextUpdateHint": "2026-12-17T16:30:00.000Z",
+  "nextUpdateHint": "2026-12-17T17:00:00.000Z",
   "stats": {
     "total": 120,
     "sourceCount": 26,
@@ -13,13 +13,13 @@
   "topics": [
     {
       "name": "产品应用",
-      "count": 59,
+      "count": 60,
       "heat": 82
     },
     {
       "name": "模型发布",
-      "count": 47,
-      "heat": 86
+      "count": 46,
+      "heat": 87
     },
     {
       "name": "算力芯片",
@@ -29,12 +29,12 @@
     {
       "name": "研究论文",
       "count": 27,
-      "heat": 86
+      "heat": 85
     },
     {
       "name": "多模态",
-      "count": 23,
-      "heat": 84
+      "count": 22,
+      "heat": 85
     },
     {
       "name": "监管安全",
@@ -48,7 +48,7 @@
     },
     {
       "name": "投融资",
-      "count": 13,
+      "count": 14,
       "heat": 78
     },
     {
@@ -447,7 +447,7 @@
       "liveOk": true,
       "fallback": false,
       "fallbackReason": "",
-      "itemCount": 24,
+      "itemCount": 23,
       "displayedCount": 18,
       "latestFetchedAt": "2026-12-17T15:55:19.000Z",
       "latestDisplayedAt": "2026-12-17T15:55:19.000Z"
@@ -479,14 +479,14 @@
       "liveOk": true,
       "fallback": false,
       "fallbackReason": "",
-      "itemCount": 13,
+      "itemCount": 14,
       "displayedCount": 7,
-      "latestFetchedAt": "2026-12-17T14:44:00.000Z",
+      "latestFetchedAt": "2026-12-17T14:50:00.000Z",
       "latestDisplayedAt": "2026-12-17T14:44:00.000Z"
     }
   ],
   "failures": [
-    "reddit-artificial: HTTP 404"
+    "reddit-artificial: HTTP 429"
   ],
   "items": [
     {
@@ -555,7 +555,7 @@
       "topics": [
         "模型发布"
       ],
-      "heat": 93,
+      "heat": 92,
       "image": ""
     },
     {
@@ -706,7 +706,7 @@
       "topics": [
         "模型发布"
       ],
-      "heat": 86,
+      "heat": 85,
       "image": ""
     },
     {
@@ -727,9 +727,9 @@
       "image": ""
     },
     {
-      "id": "huggingface-blog-模型社区博客发布人工智能相关动态",
-      "title": "模型社区博客发布人工智能相关动态。",
-      "url": "https://huggingface.co/blog/smolswarm",
+      "id": "huggingface-blog-人工智能评测生态-访问和",
+      "title": "人工智能评测生态:，访问和",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
       "source": "模型社区博客",
       "sourceId": "huggingface-blog",
       "sourceType": "official",
@@ -737,9 +737,10 @@
       "publishedAt": "2026-12-17T00:00:00.000Z",
       "summary": "来自权威公开来源的人工智能相关动态，点击原文查看完整报道。",
       "topics": [
-        "人工智能动态"
+        "产品应用",
+        "投融资"
       ],
-      "heat": 77,
+      "heat": 82,
       "image": ""
     },
     {
@@ -808,7 +809,7 @@
         "模型发布",
         "算力芯片"
       ],
-      "heat": 70,
+      "heat": 69,
       "image": ""
     },
     {
@@ -1014,7 +1015,7 @@
         "模型发布",
         "端侧智能"
       ],
-      "heat": 93,
+      "heat": 92,
       "image": ""
     },
     {
@@ -1032,6 +1033,22 @@
         "多模态"
       ],
       "heat": 86,
+      "image": ""
+    },
+    {
+      "id": "huggingface-blog-模型社区博客发布人工智能相关动态",
+      "title": "模型社区博客发布人工智能相关动态。",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "source": "模型社区博客",
+      "sourceId": "huggingface-blog",
+      "sourceType": "official",
+      "language": "zh",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "summary": "来自权威公开来源的人工智能相关动态，点击原文查看完整报道。",
+      "topics": [
+        "人工智能动态"
+      ],
+      "heat": 77,
       "image": ""
     },
     {
@@ -1099,7 +1116,7 @@
       "topics": [
         "模型发布"
       ],
-      "heat": 82,
+      "heat": 81,
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp"
     },
     {
@@ -1151,23 +1168,6 @@
       ],
       "heat": 64,
       "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/EOY2026Figure0-HeroCollage.gif"
-    },
-    {
-      "id": "huggingface-blog-英伟达-实验室语言模型带来在-上下文向大语言模型",
-      "title": "英伟达，实验室语言模型带来在，上下文向大语言模型",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "source": "模型社区博客",
-      "sourceId": "huggingface-blog",
-      "sourceType": "official",
-      "language": "zh",
-      "publishedAt": "2026-12-15T18:00:53.000Z",
-      "summary": "来自权威公开来源的人工智能相关动态，点击原文查看完整报道。",
-      "topics": [
-        "模型发布",
-        "算力芯片"
-      ],
-      "heat": 65,
-      "image": ""
     },
     {
       "id": "wired-ai-问题关于美国芯片借助得到在英伟达",
@@ -1269,7 +1269,7 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 98,
+      "heat": 97,
       "image": ""
     },
     {
@@ -1305,7 +1305,7 @@
         "研究论文",
         "多模态"
       ],
-      "heat": 92,
+      "heat": 91,
       "image": ""
     },
     {
@@ -1321,7 +1321,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 87,
+      "heat": 86,
       "image": ""
     },
     {
@@ -1391,8 +1391,25 @@
         "模型发布",
         "产品应用"
       ],
-      "heat": 80,
+      "heat": 79,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gavel-circuit-1152x648.jpg"
+    },
+    {
+      "id": "huggingface-blog-英伟达-实验室语言模型带来在-上下文向大语言模型",
+      "title": "英伟达，实验室语言模型带来在，上下文向大语言模型",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "source": "模型社区博客",
+      "sourceId": "huggingface-blog",
+      "sourceType": "official",
+      "language": "zh",
+      "publishedAt": "2026-12-15T18:00:53.000Z",
+      "summary": "来自权威公开来源的人工智能相关动态，点击原文查看完整报道。",
+      "topics": [
+        "模型发布",
+        "算力芯片"
+      ],
+      "heat": 64,
+      "image": ""
     },
     {
       "id": "google-ai-blog-智能体在谷歌",
@@ -1408,24 +1425,8 @@
         "产品应用",
         "多模态"
       ],
-      "heat": 68,
+      "heat": 67,
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp"
-    },
-    {
-      "id": "huggingface-blog-机器人来自-8-借助技能在仿真",
-      "title": "机器人来自 8，借助技能在仿真",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "source": "模型社区博客",
-      "sourceId": "huggingface-blog",
-      "sourceType": "official",
-      "language": "zh",
-      "publishedAt": "2026-12-15T15:47:52.000Z",
-      "summary": "来自权威公开来源的人工智能相关动态，点击原文查看完整报道。",
-      "topics": [
-        "机器人"
-      ],
-      "heat": 50,
-      "image": ""
     },
     {
       "id": "towards-data-science-构建-20-在-3-借助大语言模型-变成部件",
@@ -1508,7 +1509,7 @@
         "算力芯片",
         "投融资"
       ],
-      "heat": 96,
+      "heat": 95,
       "image": ""
     },
     {
@@ -1577,7 +1578,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 73,
+      "heat": 72,
       "image": ""
     },
     {
@@ -1631,7 +1632,7 @@
         "研究论文",
         "端侧智能"
       ],
-      "heat": 82,
+      "heat": 81,
       "image": ""
     },
     {
@@ -1688,17 +1689,17 @@
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp"
     },
     {
-      "id": "huggingface-blog-构建和基础模型",
-      "title": "构建和基础模型",
-      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "id": "huggingface-blog-机器人来自-8-借助技能在仿真",
+      "title": "机器人来自 8，借助技能在仿真",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
       "source": "模型社区博客",
       "sourceId": "huggingface-blog",
       "sourceType": "official",
       "language": "zh",
-      "publishedAt": "2026-12-15T15:13:08.000Z",
+      "publishedAt": "2026-12-15T15:47:52.000Z",
       "summary": "来自权威公开来源的人工智能相关动态，点击原文查看完整报道。",
       "topics": [
-        "模型发布"
+        "机器人"
       ],
       "heat": 50,
       "image": ""
@@ -1749,7 +1750,7 @@
       "topics": [
         "端侧智能"
       ],
-      "heat": 86,
+      "heat": 85,
       "image": ""
     },
     {
@@ -1766,7 +1767,7 @@
         "模型发布",
         "监管安全"
       ],
-      "heat": 97,
+      "heat": 96,
       "image": ""
     },
     {
@@ -1784,7 +1785,7 @@
         "算力芯片",
         "多模态"
       ],
-      "heat": 99,
+      "heat": 98,
       "image": ""
     },
     {
@@ -1855,7 +1856,7 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 82,
+      "heat": 81,
       "image": ""
     },
     {
@@ -1872,7 +1873,7 @@
         "算力芯片",
         "开源生态"
       ],
-      "heat": 74,
+      "heat": 73,
       "image": ""
     },
     {
@@ -1894,6 +1895,22 @@
       "image": ""
     },
     {
+      "id": "huggingface-blog-构建和基础模型",
+      "title": "构建和基础模型",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "source": "模型社区博客",
+      "sourceId": "huggingface-blog",
+      "sourceType": "official",
+      "language": "zh",
+      "publishedAt": "2026-12-15T15:13:08.000Z",
+      "summary": "来自权威公开来源的人工智能相关动态，点击原文查看完整报道。",
+      "topics": [
+        "模型发布"
+      ],
+      "heat": 50,
+      "image": ""
+    },
+    {
       "id": "google-ai-blog-使用人工智能-向新数据",
       "title": "使用人工智能，向新数据",
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
@@ -1908,23 +1925,6 @@
       ],
       "heat": 61,
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp"
-    },
-    {
-      "id": "huggingface-blog-推出-本地图像-视频和在",
-      "title": "推出 : 本地图像，视频和在",
-      "url": "https://huggingface.co/blog/diffusersjs",
-      "source": "模型社区博客",
-      "sourceId": "huggingface-blog",
-      "sourceType": "official",
-      "language": "zh",
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "summary": "来自权威公开来源的人工智能相关动态，点击原文查看完整报道。",
-      "topics": [
-        "多模态",
-        "端侧智能"
-      ],
-      "heat": 55,
-      "image": ""
     },
     {
       "id": "ars-technica-ai-亚马逊发布人工智能在-2027-客户信息技术",
@@ -2043,7 +2043,7 @@
         "产品应用",
         "端侧智能"
       ],
-      "heat": 78,
+      "heat": 77,
       "image": ""
     },
     {
@@ -2060,7 +2060,7 @@
         "投融资",
         "机器人"
       ],
-      "heat": 62,
+      "heat": 61,
       "image": ""
     },
     {
@@ -2080,9 +2080,9 @@
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.max-600x600.format-webp.webp"
     },
     {
-      "id": "huggingface-blog-打开-向-语音模型来自-12-向-22",
-      "title": ": 打开，向，语音模型来自 12 向 22",
-      "url": "https://huggingface.co/blog/phonon-small",
+      "id": "huggingface-blog-推出-本地图像-视频和在",
+      "title": "推出 : 本地图像，视频和在",
+      "url": "https://huggingface.co/blog/diffusersjs",
       "source": "模型社区博客",
       "sourceId": "huggingface-blog",
       "sourceType": "official",
@@ -2090,8 +2090,8 @@
       "publishedAt": "2026-12-15T00:00:00.000Z",
       "summary": "来自权威公开来源的人工智能相关动态，点击原文查看完整报道。",
       "topics": [
-        "模型发布",
-        "多模态"
+        "多模态",
+        "端侧智能"
       ],
       "heat": 55,
       "image": ""
@@ -2180,7 +2180,7 @@
         "投融资",
         "机器人"
       ],
-      "heat": 62,
+      "heat": 61,
       "image": ""
     },
     {
@@ -2527,7 +2527,7 @@
         "算力芯片",
         "研究论文"
       ],
-      "heat": 93,
+      "heat": 92,
       "image": ""
     },
     {
@@ -2543,7 +2543,7 @@
       "topics": [
         "端侧智能"
       ],
-      "heat": 82,
+      "heat": 81,
       "image": ""
     }
   ]
