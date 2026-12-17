@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-17T15:09:49.591Z",
+  "generatedAt": "2026-12-17T15:24:01.785Z",
   "cadenceMinutes": 30,
   "nextUpdateHint": "2026-12-17T15:30:00.000Z",
   "stats": {
-    "total": 114,
+    "total": 116,
     "sourceCount": 26,
     "sourcesSucceeded": 25,
     "sourcesFailed": 1,
@@ -13,7 +13,7 @@
   "topics": [
     {
       "name": "产品应用",
-      "count": 59,
+      "count": 60,
       "heat": 82
     },
     {
@@ -23,8 +23,8 @@
     },
     {
       "name": "算力芯片",
-      "count": 32,
-      "heat": 85
+      "count": 33,
+      "heat": 86
     },
     {
       "name": "研究论文",
@@ -176,9 +176,9 @@
       "fallback": false,
       "fallbackReason": "",
       "itemCount": 8,
-      "displayedCount": 1,
-      "latestFetchedAt": "2026-12-14T17:00:00.000Z",
-      "latestDisplayedAt": "2026-12-14T17:00:00.000Z"
+      "displayedCount": 2,
+      "latestFetchedAt": "2026-12-16T21:00:00.000Z",
+      "latestDisplayedAt": "2026-12-16T21:00:00.000Z"
     },
     {
       "id": "huggingface-blog",
@@ -208,9 +208,9 @@
       "fallback": false,
       "fallbackReason": "",
       "itemCount": 10,
-      "displayedCount": 7,
-      "latestFetchedAt": "2026-12-17T14:30:22.000Z",
-      "latestDisplayedAt": "2026-12-17T04:53:24.000Z"
+      "displayedCount": 8,
+      "latestFetchedAt": "2026-12-17T15:21:16.000Z",
+      "latestDisplayedAt": "2026-12-17T14:30:22.000Z"
     },
     {
       "id": "ars-technica-ai",
@@ -273,7 +273,7 @@
       "fallbackReason": "",
       "itemCount": 10,
       "displayedCount": 5,
-      "latestFetchedAt": "2026-12-17T15:06:45.000Z",
+      "latestFetchedAt": "2026-12-17T15:19:58.000Z",
       "latestDisplayedAt": "2026-12-17T15:06:45.000Z"
     },
     {
@@ -319,7 +319,7 @@
       "liveOk": true,
       "fallback": false,
       "fallbackReason": "",
-      "itemCount": 6,
+      "itemCount": 5,
       "displayedCount": 4,
       "latestFetchedAt": "2026-12-17T14:24:41.000Z",
       "latestDisplayedAt": "2026-12-17T14:18:13.000Z"
@@ -479,14 +479,14 @@
       "liveOk": true,
       "fallback": false,
       "fallbackReason": "",
-      "itemCount": 11,
+      "itemCount": 10,
       "displayedCount": 2,
       "latestFetchedAt": "2026-12-17T12:57:00.000Z",
       "latestDisplayedAt": "2026-12-17T12:57:00.000Z"
     }
   ],
   "failures": [
-    "reddit-artificial: HTTP 429"
+    "reddit-artificial: HTTP 404"
   ],
   "items": [
     {
@@ -540,6 +540,22 @@
         "投融资"
       ],
       "heat": 92,
+      "image": ""
+    },
+    {
+      "id": "techcrunch-ai-科技创投媒体人工智能发布人工智能相关动态",
+      "title": "科技创投媒体人工智能发布人工智能相关动态。",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+      "source": "科技创投媒体人工智能",
+      "sourceId": "techcrunch-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-17T14:30:22.000Z",
+      "summary": "在英伟达作为在为什么。",
+      "topics": [
+        "算力芯片"
+      ],
+      "heat": 98,
       "image": ""
     },
     {
@@ -692,24 +708,7 @@
       "topics": [
         "模型发布"
       ],
-      "heat": 87,
-      "image": ""
-    },
-    {
-      "id": "techcrunch-ai-构建企业人工智能视频",
-      "title": "构建企业人工智能视频",
-      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-      "source": "科技创投媒体人工智能",
-      "sourceId": "techcrunch-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-17T04:53:24.000Z",
-      "summary": "解释人工智能视频创业公司和信息技术目标是向。",
-      "topics": [
-        "投融资",
-        "多模态"
-      ],
-      "heat": 87,
+      "heat": 86,
       "image": ""
     },
     {
@@ -746,6 +745,22 @@
       "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/OutbreakResilienceFigure1-GoogleEarthAIHero.gif"
     },
     {
+      "id": "microsoft-ai-blog-微软和-构建进入每个",
+      "title": ": 微软和 ® 构建进入每个",
+      "url": "https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/",
+      "source": "微软云与人工智能博客",
+      "sourceId": "microsoft-ai-blog",
+      "sourceType": "official",
+      "language": "zh",
+      "publishedAt": "2026-12-16T21:00:00.000Z",
+      "summary": "人工智能扩展数据。了解微软云服务和帮助组织正确控制向每个和控制，来自向云服务。: 微软和 ® 构建进入每个首个在微软。",
+      "topics": [
+        "产品应用"
+      ],
+      "heat": 77,
+      "image": ""
+    },
+    {
       "id": "arxiv-cs-ai-论文新进展-扩散模型-多模态-模型安全-自然语言处理方向研究",
       "title": "论文新进展：扩散模型、多模态、模型安全、自然语言处理方向研究",
       "url": "https://arxiv.org/abs/2612.27231v1",
@@ -760,7 +775,7 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 84,
+      "heat": 83,
       "image": ""
     },
     {
@@ -811,7 +826,7 @@
         "模型发布",
         "算力芯片"
       ],
-      "heat": 71,
+      "heat": 70,
       "image": ""
     },
     {
@@ -864,23 +879,6 @@
         "算力芯片"
       ],
       "heat": 70,
-      "image": ""
-    },
-    {
-      "id": "microsoft-ai-blog-来自人工智能向人工智能基础设施",
-      "title": "来自人工智能向人工智能基础设施",
-      "url": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
-      "source": "微软云与人工智能博客",
-      "sourceId": "microsoft-ai-blog",
-      "sourceType": "official",
-      "language": "zh",
-      "publishedAt": "2026-12-14T17:00:00.000Z",
-      "summary": "在，微软向帮助组织人工智能投资。来自人工智能向人工智能基础设施首个在微软。",
-      "topics": [
-        "产品应用",
-        "投融资"
-      ],
-      "heat": 57,
       "image": ""
     },
     {
@@ -1024,20 +1022,20 @@
       "image": ""
     },
     {
-      "id": "techcrunch-ai-元宇宙平台公司图像和视频-面向人工智能",
-      "title": "元宇宙平台公司图像和视频，面向人工智能",
-      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "id": "techcrunch-ai-构建企业人工智能视频",
+      "title": "构建企业人工智能视频",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-17T01:09:22.000Z",
-      "summary": "用户元宇宙平台公司智能体生成图像和视频和分享应用。",
+      "publishedAt": "2026-12-17T04:53:24.000Z",
+      "summary": "解释人工智能视频创业公司和信息技术目标是向。",
       "topics": [
-        "产品应用",
+        "投融资",
         "多模态"
       ],
-      "heat": 84,
+      "heat": 87,
       "image": ""
     },
     {
@@ -1055,7 +1053,7 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 84,
+      "heat": 83,
       "image": ""
     },
     {
@@ -1089,7 +1087,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 81,
+      "heat": 80,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg"
     },
     {
@@ -1105,7 +1103,7 @@
       "topics": [
         "模型发布"
       ],
-      "heat": 83,
+      "heat": 82,
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp"
     },
     {
@@ -1172,7 +1170,24 @@
         "模型发布",
         "算力芯片"
       ],
-      "heat": 66,
+      "heat": 65,
+      "image": ""
+    },
+    {
+      "id": "microsoft-ai-blog-来自人工智能向人工智能基础设施",
+      "title": "来自人工智能向人工智能基础设施",
+      "url": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
+      "source": "微软云与人工智能博客",
+      "sourceId": "microsoft-ai-blog",
+      "sourceType": "official",
+      "language": "zh",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "summary": "在，微软向帮助组织人工智能投资。来自人工智能向人工智能基础设施首个在微软。",
+      "topics": [
+        "产品应用",
+        "投融资"
+      ],
+      "heat": 57,
       "image": ""
     },
     {
@@ -1223,7 +1238,7 @@
       "topics": [
         "端侧智能"
       ],
-      "heat": 87,
+      "heat": 86,
       "image": ""
     },
     {
@@ -1258,7 +1273,7 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 99,
+      "heat": 98,
       "image": ""
     },
     {
@@ -1292,24 +1307,24 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 88,
+      "heat": 87,
       "image": ""
     },
     {
-      "id": "techcrunch-ai-人工智能研究开放人工智能公司和人工智能安全公司安全向",
-      "title": "人工智能研究开放人工智能公司和人工智能安全公司安全向",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "id": "techcrunch-ai-元宇宙平台公司图像和视频-面向人工智能",
+      "title": "元宇宙平台公司图像和视频，面向人工智能",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-17T00:21:58.000Z",
-      "summary": "来自开放人工智能公司和人工智能安全公司研究问题关于，员工，和公司向人工智能安全。",
+      "publishedAt": "2026-12-17T01:09:22.000Z",
+      "summary": "用户元宇宙平台公司智能体生成图像和视频和分享应用。",
       "topics": [
-        "监管安全",
-        "研究论文"
+        "产品应用",
+        "多模态"
       ],
-      "heat": 91,
+      "heat": 84,
       "image": ""
     },
     {
@@ -1343,7 +1358,7 @@
         "监管安全",
         "研究论文"
       ],
-      "heat": 84,
+      "heat": 83,
       "image": ""
     },
     {
@@ -1516,20 +1531,20 @@
       "image": ""
     },
     {
-      "id": "techcrunch-ai-谷歌推出-首个模型",
-      "title": "谷歌推出，首个模型",
-      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "id": "techcrunch-ai-人工智能研究开放人工智能公司和人工智能安全公司安全向",
+      "title": "人工智能研究开放人工智能公司和人工智能安全公司安全向",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-16T22:01:11.000Z",
-      "summary": "谷歌首个模型驱动和使用向帮助研究在，公司。",
+      "publishedAt": "2026-12-17T00:21:58.000Z",
+      "summary": "来自开放人工智能公司和人工智能安全公司研究问题关于，员工，和公司向人工智能安全。",
       "topics": [
-        "模型发布",
+        "监管安全",
         "研究论文"
       ],
-      "heat": 89,
+      "heat": 91,
       "image": ""
     },
     {
@@ -1718,7 +1733,7 @@
         "产品应用",
         "多模态"
       ],
-      "heat": 91,
+      "heat": 90,
       "image": ""
     },
     {
@@ -1740,19 +1755,20 @@
       "image": ""
     },
     {
-      "id": "techcrunch-ai-新向在人工智能",
-      "title": "新向在人工智能",
-      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "id": "techcrunch-ai-谷歌推出-首个模型",
+      "title": "谷歌推出，首个模型",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-16T20:48:54.000Z",
-      "summary": "和向人工智能，面向立法者向新安全。",
+      "publishedAt": "2026-12-16T22:01:11.000Z",
+      "summary": "谷歌首个模型驱动和使用向帮助研究在，公司。",
       "topics": [
-        "监管安全"
+        "模型发布",
+        "研究论文"
       ],
-      "heat": 75,
+      "heat": 89,
       "image": ""
     },
     {
@@ -1806,7 +1822,7 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 83,
+      "heat": 82,
       "image": ""
     },
     {
@@ -1929,20 +1945,19 @@
       "image": ""
     },
     {
-      "id": "techcrunch-ai-在元宇宙平台公司人工智能在",
-      "title": "在元宇宙平台公司人工智能在",
-      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "id": "techcrunch-ai-新向在人工智能",
+      "title": "新向在人工智能",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-16T20:38:07.000Z",
-      "summary": "访问应用和服务，和使用。",
+      "publishedAt": "2026-12-16T20:48:54.000Z",
+      "summary": "和向人工智能，面向立法者向新安全。",
       "topics": [
-        "产品应用",
-        "端侧智能"
+        "监管安全"
       ],
-      "heat": 80,
+      "heat": 75,
       "image": ""
     },
     {
@@ -1978,7 +1993,7 @@
         "产品应用",
         "端侧智能"
       ],
-      "heat": 79,
+      "heat": 78,
       "image": ""
     },
     {
@@ -2066,21 +2081,20 @@
       "image": ""
     },
     {
-      "id": "techcrunch-ai-创业公司在智能体安全-1-十亿",
-      "title": "创业公司在智能体安全，$1 十亿",
-      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "id": "techcrunch-ai-在元宇宙平台公司人工智能在",
+      "title": "在元宇宙平台公司人工智能在",
+      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-16T19:13:34.000Z",
-      "summary": "软件平台向帮助公司和智能体，在 $20 十亿。",
+      "publishedAt": "2026-12-16T20:38:07.000Z",
+      "summary": "访问应用和服务，和使用。",
       "topics": [
         "产品应用",
-        "监管安全",
-        "投融资"
+        "端侧智能"
       ],
-      "heat": 84,
+      "heat": 80,
       "image": ""
     },
     {
@@ -2164,6 +2178,24 @@
       "topics": [
         "算力芯片",
         "研究论文"
+      ],
+      "heat": 84,
+      "image": ""
+    },
+    {
+      "id": "techcrunch-ai-创业公司在智能体安全-1-十亿",
+      "title": "创业公司在智能体安全，$1 十亿",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "source": "科技创投媒体人工智能",
+      "sourceId": "techcrunch-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-16T19:13:34.000Z",
+      "summary": "软件平台向帮助公司和智能体，在 $20 十亿。",
+      "topics": [
+        "产品应用",
+        "监管安全",
+        "投融资"
       ],
       "heat": 84,
       "image": ""
@@ -2322,7 +2354,7 @@
         "多模态",
         "端侧智能"
       ],
-      "heat": 95,
+      "heat": 94,
       "image": ""
     },
     {
