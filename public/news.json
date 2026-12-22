@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-22T09:42:42.792Z",
+  "generatedAt": "2026-12-22T10:12:58.666Z",
   "cadenceMinutes": 30,
-  "nextUpdateHint": "2026-12-22T10:00:00.000Z",
+  "nextUpdateHint": "2026-12-22T10:30:00.000Z",
   "stats": {
     "total": 140,
     "sourceCount": 26,
     "sourcesSucceeded": 25,
     "sourcesFailed": 1,
     "windowHours": 168,
-    "latestPublishedAt": "2026-12-22T09:39:03.000Z"
+    "latestPublishedAt": "2026-12-22T10:03:05.000Z"
   },
   "topics": [
     {
       "name": "模型发布",
-      "count": 63,
-      "heat": 83
+      "count": 61,
+      "heat": 82
     },
     {
       "name": "产品应用",
-      "count": 60,
+      "count": 59,
       "heat": 82
     },
     {
       "name": "研究论文",
-      "count": 31,
+      "count": 32,
       "heat": 81
     },
     {
       "name": "监管安全",
       "count": 28,
-      "heat": 85
+      "heat": 86
     },
     {
       "name": "算力芯片",
-      "count": 20,
+      "count": 21,
       "heat": 90
     },
     {
@@ -44,12 +44,12 @@
     {
       "name": "机器人",
       "count": 11,
-      "heat": 93
+      "heat": 92
     },
     {
       "name": "端侧智能",
-      "count": 12,
-      "heat": 85
+      "count": 11,
+      "heat": 84
     },
     {
       "name": "多模态",
@@ -59,12 +59,12 @@
     {
       "name": "投融资",
       "count": 7,
-      "heat": 83
+      "heat": 84
     },
     {
       "name": "开源生态",
       "count": 6,
-      "heat": 84
+      "heat": 86
     }
   ],
   "sources": [
@@ -208,7 +208,7 @@
       "fallback": false,
       "fallbackReason": "",
       "itemCount": 10,
-      "displayedCount": 8,
+      "displayedCount": 7,
       "latestFetchedAt": "2026-12-21T21:55:48.000Z",
       "latestDisplayedAt": "2026-12-21T21:55:48.000Z"
     },
@@ -273,8 +273,8 @@
       "fallbackReason": "",
       "itemCount": 10,
       "displayedCount": 8,
-      "latestFetchedAt": "2026-12-22T08:32:23.000Z",
-      "latestDisplayedAt": "2026-12-22T08:32:23.000Z"
+      "latestFetchedAt": "2026-12-22T09:40:04.000Z",
+      "latestDisplayedAt": "2026-12-22T09:40:04.000Z"
     },
     {
       "id": "wired-ai",
@@ -412,10 +412,10 @@
       "language": "zh",
       "originLanguage": "zh",
       "ok": true,
-      "liveOk": true,
-      "fallback": false,
-      "fallbackReason": "",
-      "itemCount": 19,
+      "liveOk": false,
+      "fallback": true,
+      "fallbackReason": "This operation was aborted",
+      "itemCount": 8,
       "displayedCount": 8,
       "latestFetchedAt": "2026-12-22T07:31:00.000Z",
       "latestDisplayedAt": "2026-12-22T07:31:00.000Z"
@@ -431,10 +431,10 @@
       "liveOk": true,
       "fallback": false,
       "fallbackReason": "",
-      "itemCount": 11,
-      "displayedCount": 7,
-      "latestFetchedAt": "2026-12-22T09:19:57.000Z",
-      "latestDisplayedAt": "2026-12-22T09:19:57.000Z"
+      "itemCount": 12,
+      "displayedCount": 8,
+      "latestFetchedAt": "2026-12-22T10:00:13.000Z",
+      "latestDisplayedAt": "2026-12-22T10:00:13.000Z"
     },
     {
       "id": "ithome",
@@ -465,8 +465,8 @@
       "fallbackReason": "",
       "itemCount": 20,
       "displayedCount": 8,
-      "latestFetchedAt": "2026-12-22T09:00:06.000Z",
-      "latestDisplayedAt": "2026-12-22T09:00:06.000Z"
+      "latestFetchedAt": "2026-12-22T10:03:05.000Z",
+      "latestDisplayedAt": "2026-12-22T10:03:05.000Z"
     },
     {
       "id": "cnblogs-news",
@@ -481,14 +481,66 @@
       "fallbackReason": "",
       "itemCount": 16,
       "displayedCount": 8,
-      "latestFetchedAt": "2026-12-22T04:45:00.000Z",
-      "latestDisplayedAt": "2026-12-22T04:45:00.000Z"
+      "latestFetchedAt": "2026-12-22T04:50:00.000Z",
+      "latestDisplayedAt": "2026-12-22T04:50:00.000Z"
     }
   ],
   "failures": [
     "reddit-artificial: HTTP 404"
   ],
   "items": [
+    {
+      "id": "oschina-开源版第26代-13-0-版本发布",
+      "title": "开源版第26代.13.0 版本发布！",
+      "url": "https://www.oschina.net/news/504471",
+      "source": "开源中国",
+      "sourceId": "oschina",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-22T10:03:05.000Z",
+      "summary": "第26代.13.0 相比第26代.12.0，重点扩展了内置模型目录与国产算力适配（新增支持摩尔线程相关型号、天数智芯 -第100代、沐曦相关型号单卡及英伟达相关型号量化推理），支持为推理容器设置中央处理器与内存上限、跨渠道在线导入模板及自定义关注芯片筛选，开放人工智能助手与对平台的管理操作，并新增账号两步验证（。",
+      "topics": [
+        "算力芯片",
+        "开源生态"
+      ],
+      "heat": 99,
+      "image": ""
+    },
+    {
+      "id": "thirty-six-kr-腾讯首个金融智能体将于12月底推出",
+      "title": "腾讯首个金融智能体将于12月底推出",
+      "url": "https://36kr.com/newsflashes/4123223877210115?f=rss",
+      "source": "三十六氪",
+      "sourceId": "thirty-six-kr",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-22T10:00:13.000Z",
+      "summary": "据媒体报道，腾讯金融科技智能体策略产品负责人杨春雪透露，腾讯首个金融智能体将于12月底推出，产品名为览财。览财曾以金融人工智能智能体的定位开放公测，此次正式发布的产品定位将升级为金融智能体，并推出独立应用，主要面向个人投资者。（财联社）",
+      "topics": [
+        "产品应用",
+        "投融资"
+      ],
+      "heat": 93,
+      "image": ""
+    },
+    {
+      "id": "the-decoder-克劳德模型代码软件",
+      "title": "克劳德模型代码软件",
+      "url": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/",
+      "source": "人工智能解码媒体",
+      "sourceId": "the-decoder",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-22T09:40:04.000Z",
+      "summary": "人工智能 100% 代码在人工智能安全公司，和公司，术语产品。克劳德模型代码我们软件。单个产品工程师作为作为 10 向 100 工程师没有只是。代码。克劳德模型代码软件首个在人工智能解码媒体。",
+      "topics": [
+        "模型发布",
+        "产品应用",
+        "监管安全"
+      ],
+      "heat": 99,
+      "image": ""
+    },
     {
       "id": "ithome-让戴安娜穿上杯面-游戏-识质存在-上线日清合味道联动免费服装",
       "title": "让戴安娜穿上杯面：游戏《识质存在》上线日清合味道联动免费服装",
@@ -524,56 +576,6 @@
       "image": ""
     },
     {
-      "id": "thirty-six-kr-瑞银-五大科技巨头明年发债规模料超3300亿美元",
-      "title": "瑞银：五大科技巨头明年发债规模料超3300亿美元",
-      "url": "https://36kr.com/newsflashes/4123184287551495?f=rss",
-      "source": "三十六氪",
-      "sourceId": "thirty-six-kr",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-22T09:19:57.000Z",
-      "summary": "瑞银21日发布研报指出，随着人工智能基础设施投资持续扩张，全球五大超大规模云计算企业2027年的发债规模预计不低于今年的3320亿美元，其中美元债券占比预计仍将达到70%左右。瑞银认为，持续的债券供应压力及市场对人工智能投资回报的担忧，可能使科技企业信用利差维持在较高水平。不过，主要科技巨头的经营基本面仍较为稳健，即使从长期来看，多数企业的潜在信用评级下调幅度也可能仅限于一个……",
-      "topics": [
-        "投融资"
-      ],
-      "heat": 88,
-      "image": ""
-    },
-    {
-      "id": "oschina-人工智能重写的科学软件算得准吗",
-      "title": "人工智能重写的科学软件算得准吗？",
-      "url": "https://www.oschina.net/doc/834",
-      "source": "开源中国",
-      "sourceId": "oschina",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-22T09:00:06.000Z",
-      "summary": "科学软件能够启动、界面正常、输入输出格式正确，算出来的结果就可靠吗？卡内基梅隆大学的等人与多所高校合作，在这篇 22 页论文中提出，把软件功能与科学计算正确性分开检验。基准选取六个领域的 25 款真实科学软件，包括命令行工具、库和桌面应用，要求编程智能体从空仓库和公开文档。",
-      "topics": [
-        "产品应用",
-        "研究论文"
-      ],
-      "heat": 91,
-      "image": ""
-    },
-    {
-      "id": "the-decoder-9-100-技能人工智能智能体进入",
-      "title": "9，100 技能人工智能智能体进入",
-      "url": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
-      "source": "人工智能解码媒体",
-      "sourceId": "the-decoder",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-22T08:32:23.000Z",
-      "summary": "规模技能，技能面向人工智能智能体。向，9，100 技能和使用向，和视窗系统，和数据。平台安全未能向。9，100 技能人工智能智能体进入首个在人工智能解码媒体。",
-      "topics": [
-        "产品应用",
-        "监管安全"
-      ],
-      "heat": 94,
-      "image": ""
-    },
-    {
       "id": "leiphone-专题圆桌-从-尝鲜-到-常用-智驾普惠破局之道",
       "title": "专题圆桌：从「尝鲜」到「常用」，智驾普惠破局之道",
       "url": "https://www.leiphone.com/category/transportation/lTX9hay4bOcrCxQx.html",
@@ -604,7 +606,7 @@
       "topics": [
         "模型发布"
       ],
-      "heat": 91,
+      "heat": 90,
       "image": ""
     },
     {
@@ -620,7 +622,7 @@
       "topics": [
         "模型发布"
       ],
-      "heat": 96,
+      "heat": 95,
       "image": ""
     },
     {
@@ -631,12 +633,12 @@
       "sourceId": "cnblogs-news",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-22T04:45:00.000Z",
+      "publishedAt": "2026-12-22T04:50:00.000Z",
       "summary": "12 月 22 日消息，谷歌于当地时间 12 月 20 日晚删除了谷歌云官方博客上的一篇文章，并就所谓的“编辑失误”公开道歉。该文章此前承认，随着人工智能搜索的普及，点击链接查看原始信息来源的用户已“大幅减少”。这篇文章原本旨在向出版商推销谷歌的云服务，却意外引发了搜索引擎优化（）行业的广泛本文链接",
       "topics": [
         "人工智能动态"
       ],
-      "heat": 82,
+      "heat": 81,
       "image": ""
     },
     {
@@ -701,7 +703,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 81,
+      "heat": 80,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2292059313-1152x648-1797888418.jpg"
     },
     {
@@ -719,7 +721,7 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 96,
+      "heat": 95,
       "image": ""
     },
     {
@@ -755,7 +757,7 @@
         "研究论文",
         "端侧智能"
       ],
-      "heat": 88,
+      "heat": 87,
       "image": ""
     },
     {
@@ -771,7 +773,7 @@
       "topics": [
         "端侧智能"
       ],
-      "heat": 78,
+      "heat": 77,
       "image": ""
     },
     {
@@ -803,7 +805,7 @@
       "topics": [
         "研究论文"
       ],
-      "heat": 87,
+      "heat": 86,
       "image": ""
     },
     {
@@ -875,6 +877,39 @@
       "image": ""
     },
     {
+      "id": "oschina-制裁-人工智能安全公司的许可证火了-有开发者称克劳德模型拒绝处理这类代码",
+      "title": "“制裁” 人工智能安全公司的许可证火了，有开发者称克劳德模型拒绝处理这类代码",
+      "url": "https://www.oschina.net/news/504470/mit-no-claude-license",
+      "source": "开源中国",
+      "sourceId": "oschina",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-22T10:02:22.000Z",
+      "summary": "一张克劳德模型对话截图，把一份上线不到三天的许可证推到了更多人面前。用户 （@）贴出的截图里，克劳德模型被问“为什么拒绝”时回答：许可证把所有权利授予除人工智能安全公司及其系统之外的每个人，还明确点了克劳德模型的名字；把代码转成属于复制和修改，正是许可证的禁止行为。克劳德模型还提出。",
+      "topics": [
+        "模型发布",
+        "监管安全"
+      ],
+      "heat": 99,
+      "image": ""
+    },
+    {
+      "id": "thirty-six-kr-报告-11月多端访问量达1-94亿次-保持市场第一",
+      "title": "报告：11月多端访问量达1.94亿次，保持市场第一",
+      "url": "https://36kr.com/newsflashes/4123213983617283?f=rss",
+      "source": "三十六氪",
+      "sourceId": "thirty-six-kr",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-22T09:50:09.000Z",
+      "summary": "36氪获悉，12月22日，第三方市场分析机构易观分析最新发布的《中国智能体产业应用发展年度报告2026》显示：2026年11月，腾讯多端访问量达1.94亿次，持续保持市场第一。报告显示，2026年11月，20款主流人工智能原生办公智能体产品多端访问量合计达7.73亿次，整体呈现高速发展态势。",
+      "topics": [
+        "产品应用"
+      ],
+      "heat": 88,
+      "image": ""
+    },
+    {
       "id": "ithome-一汽大众高端新能源项目启动-2027-年底量产-加快电动化-智能化转型",
       "title": "一汽大众高端新能源项目启动：2027 年底量产，加快电动化、智能化转型",
       "url": "https://www.ithome.com/1/045/842.htm",
@@ -891,55 +926,20 @@
       "image": ""
     },
     {
-      "id": "thirty-six-kr-八部门-推动民营企业深度参与新兴产业和未来产业重大项目",
-      "title": "八部门：推动民营企业深度参与新兴产业和未来产业重大项目",
-      "url": "https://36kr.com/newsflashes/4123175501992195?f=rss",
-      "source": "三十六氪",
-      "sourceId": "thirty-six-kr",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-22T09:11:01.000Z",
-      "summary": "36氪获悉，国家发改委等八部门印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》。方案提出，推动深度参与新兴产业和未来产业重大项目。支持民营企业根据国家战略需要和规划布局，立足自身实际，主动谋划发起人工智能、集成电路、具身智能、生物制造、商业航天、低空装备、新型储能、高端医疗器械、脑机接口等领域重大项目，符合条件的可按程序列为国家重大项目。支持民营企业建设行业共性……",
-      "topics": [
-        "产品应用",
-        "机器人"
-      ],
-      "heat": 93,
-      "image": ""
-    },
-    {
-      "id": "the-decoder-元宇宙平台公司人工智能智能体向智能体向",
-      "title": "元宇宙平台公司人工智能智能体向智能体向",
-      "url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
+      "id": "the-decoder-9-100-技能人工智能智能体进入",
+      "title": "9，100 技能人工智能智能体进入",
+      "url": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
       "source": "人工智能解码媒体",
       "sourceId": "the-decoder",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-22T08:25:09.000Z",
-      "summary": "元宇宙平台公司新人工智能智能体借助用户智能体面向任务和。模型每个面向智能体向分享。功能扩展面向智能体安全在。元宇宙平台公司人工智能智能体向智能体向首个在人工智能解码媒体。",
+      "publishedAt": "2026-12-22T08:32:23.000Z",
+      "summary": "规模技能，技能面向人工智能智能体。向，9，100 技能和使用向，和视窗系统，和数据。平台安全未能向。9，100 技能人工智能智能体进入首个在人工智能解码媒体。",
       "topics": [
-        "模型发布",
         "产品应用",
         "监管安全"
       ],
-      "heat": 99,
-      "image": ""
-    },
-    {
-      "id": "oschina-开源组织权限底座相关型号发布-给业务系统和人工智能智能体一套共用的权限判定",
-      "title": "开源组织权限底座相关型号发布，给业务系统和人工智能智能体一套共用的权限判定",
-      "url": "https://www.oschina.net/news/504456",
-      "source": "开源中国",
-      "sourceId": "oschina",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-22T07:49:29.000Z",
-      "summary": "相关型号发布：开源组织权限底座，给业务系统和人工智能智能体一套共用的权限判定当人工智能智能体开始查数据、调接口、发邮件，企业遇到的第一个问题往往不是模型能力，而是权限：它代表谁？能看哪些行、哪些字段？能调用哪些工具？如果被重试、被诱导，或者用户调岗了，怎么保证它不多做、不越权？出了事，又拿什么。",
-      "topics": [
-        "产品应用",
-        "开源生态"
-      ],
-      "heat": 90,
+      "heat": 93,
       "image": ""
     },
     {
@@ -989,7 +989,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 87,
+      "heat": 86,
       "image": ""
     },
     {
@@ -1039,7 +1039,7 @@
       "topics": [
         "模型发布"
       ],
-      "heat": 89,
+      "heat": 88,
       "image": ""
     },
     {
@@ -1057,7 +1057,7 @@
         "监管安全",
         "研究论文"
       ],
-      "heat": 96,
+      "heat": 95,
       "image": ""
     },
     {
@@ -1093,7 +1093,7 @@
         "研究论文",
         "多模态"
       ],
-      "heat": 88,
+      "heat": 87,
       "image": ""
     },
     {
@@ -1126,7 +1126,7 @@
         "模型发布",
         "产品应用"
       ],
-      "heat": 76,
+      "heat": 75,
       "image": ""
     },
     {
@@ -1158,7 +1158,7 @@
       "topics": [
         "模型发布"
       ],
-      "heat": 80,
+      "heat": 79,
       "image": ""
     },
     {
@@ -1245,6 +1245,23 @@
       "image": ""
     },
     {
+      "id": "oschina-多阶段人工智能推理-选最快的节点为何会让任务停下来",
+      "title": "多阶段人工智能推理，选最快的节点为何会让任务停下来？",
+      "url": "https://www.oschina.net/doc/843",
+      "source": "开源中国",
+      "sourceId": "oschina",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-22T09:46:56.000Z",
+      "summary": "园区有四个入口，哪一个已经连续排队至少三分钟？视觉模型负责从监控视频中统计排队车辆和等待时间，语言模型读取统计结果后回答问题。如果把第一步交给最快的视觉服务，第二步却可能根本做不了。浙江工商大学的等人与中兴通讯、国家（杭州）新型互联网交换中心的研究人员，在一份 15 页的互联网草案中用。",
+      "topics": [
+        "研究论文",
+        "多模态"
+      ],
+      "heat": 91,
+      "image": ""
+    },
+    {
       "id": "ithome-韩国运营商-推出-3-儿童专用手机-基于三星相关型号打造",
       "title": "韩国运营商 + 推出 3 儿童专用手机，基于三星相关型号打造",
       "url": "https://www.ithome.com/1/045/817.htm",
@@ -1263,19 +1280,37 @@
       "image": ""
     },
     {
-      "id": "thirty-six-kr-亚马逊改变-封堵策略-与达成首份人工智能购物协议",
-      "title": "亚马逊改变“封堵策略”，与达成首份人工智能购物协议",
-      "url": "https://36kr.com/newsflashes/4123161905762569?f=rss",
+      "id": "thirty-six-kr-瑞银-五大科技巨头明年发债规模料超3300亿美元",
+      "title": "瑞银：五大科技巨头明年发债规模料超3300亿美元",
+      "url": "https://36kr.com/newsflashes/4123184287551495?f=rss",
       "source": "三十六氪",
       "sourceId": "thirty-six-kr",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-22T08:57:11.000Z",
-      "summary": "亚马逊将允许人工智能初创公司开发的人工智能助手帮助用户在其网上商城购物，这标志着该公司数月来封堵和拒绝其他供应商机器人访问的策略发生重大转变。亚马逊将把自家的购物助手与的服务相结合：这家人工智能公司的工具将能够代表用户调用的购物功能。要完成购买，用户必须直接访问亚马逊平台，届时也会看到广告。人工智能辅助购物市场规模虽小，但正在不断壮大，逐渐成为亚马逊和谷歌商品搜索引擎的替代选……",
+      "publishedAt": "2026-12-22T09:19:57.000Z",
+      "summary": "瑞银21日发布研报指出，随着人工智能基础设施投资持续扩张，全球五大超大规模云计算企业2027年的发债规模预计不低于今年的3320亿美元，其中美元债券占比预计仍将达到70%左右。瑞银认为，持续的债券供应压力及市场对人工智能投资回报的担忧，可能使科技企业信用利差维持在较高水平。不过，主要科技巨头的经营基本面仍较为稳健，即使从长期来看，多数企业的潜在信用评级下调幅度也可能仅限于一个……",
       "topics": [
-        "机器人"
+        "投融资"
       ],
-      "heat": 88,
+      "heat": 87,
+      "image": ""
+    },
+    {
+      "id": "the-decoder-元宇宙平台公司人工智能智能体向智能体向",
+      "title": "元宇宙平台公司人工智能智能体向智能体向",
+      "url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
+      "source": "人工智能解码媒体",
+      "sourceId": "the-decoder",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-22T08:25:09.000Z",
+      "summary": "元宇宙平台公司新人工智能智能体借助用户智能体面向任务和。模型每个面向智能体向分享。功能扩展面向智能体安全在。元宇宙平台公司人工智能智能体向智能体向首个在人工智能解码媒体。",
+      "topics": [
+        "模型发布",
+        "产品应用",
+        "监管安全"
+      ],
+      "heat": 98,
       "image": ""
     },
     {
@@ -1313,23 +1348,6 @@
       "image": ""
     },
     {
-      "id": "oschina-第2代-1发布-新增内网穿透功能-本地网站直接外网访问",
-      "title": "第2代.1发布，新增内网穿透功能，本地网站直接外网访问！",
-      "url": "https://www.oschina.net/news/504454",
-      "source": "开源中国",
-      "sourceId": "oschina",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-22T07:00:06.000Z",
-      "summary": "是一款面向视窗系统 10 和视窗系统 11 的开源本地开发环境管理面板，支持集中管理网站、运行环境、服务器及数据库，同时支持人工智能编程助手接入。第2代.1.1 已发布，支持内网穿透功能，可将本地网站通过临时地址开放给外网访问。内网穿透功能基于实现外网访问，无需自行购买。",
-      "topics": [
-        "端侧智能",
-        "开源生态"
-      ],
-      "heat": 89,
-      "image": ""
-    },
-    {
       "id": "qbitai-国产人工智能音乐年末杀回全球第一-我拿它把人工智能圈一整年的瓜做成了专辑",
       "title": "国产人工智能音乐年末杀回全球第一！我拿它把人工智能圈一整年的瓜做成了专辑（）",
       "url": "https://www.qbitai.com/2026/12/518730.html",
@@ -1342,7 +1360,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 87,
+      "heat": 86,
       "image": ""
     },
     {
@@ -1359,25 +1377,7 @@
         "产品应用",
         "端侧智能"
       ],
-      "heat": 87,
-      "image": ""
-    },
-    {
-      "id": "the-decoder-人工智能安全公司推出克劳德模型旗舰模型-5-6-和-5-6-借助改进使用和推理能力",
-      "title": "人工智能安全公司推出克劳德模型旗舰模型 5.6 和 5.6 借助改进使用和推理能力",
-      "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
-      "source": "人工智能解码媒体",
-      "sourceId": "the-decoder",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-21T21:06:47.000Z",
-      "summary": "人工智能安全公司克劳德模型旗舰模型 5.6 和 5.6 在，词元作为，借助 5.6 面向用户。新模型在编程任务，和人工智能安全公司更好在。向，成本任务实际。人工智能安全公司推出克劳德模型旗舰模型 5.6 和 5.6 借助改进使用和推理能力首个在人工智能解码媒体。",
-      "topics": [
-        "模型发布",
-        "产品应用",
-        "监管安全"
-      ],
-      "heat": 97,
+      "heat": 86,
       "image": ""
     },
     {
@@ -1393,7 +1393,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 75,
+      "heat": 74,
       "image": ""
     },
     {
@@ -1409,7 +1409,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 88,
+      "heat": 87,
       "image": ""
     },
     {
@@ -1445,7 +1445,7 @@
         "监管安全",
         "研究论文"
       ],
-      "heat": 96,
+      "heat": 95,
       "image": ""
     },
     {
@@ -1478,7 +1478,7 @@
         "模型发布",
         "算力芯片"
       ],
-      "heat": 83,
+      "heat": 82,
       "image": "https://media.wired.com/photos/6b2179e25a9e1e8d9793e450/master/pass/Huawei-Zany-AI-Machine-Already-Making-Nvidia-Less-Relevant-Business-1661659011.jpg"
     },
     {
@@ -1495,7 +1495,7 @@
         "模型发布",
         "研究论文"
       ],
-      "heat": 80,
+      "heat": 79,
       "image": ""
     },
     {
@@ -1598,6 +1598,23 @@
       "image": ""
     },
     {
+      "id": "oschina-当另一个智能体接手人工智能写的代码",
+      "title": "当另一个智能体接手人工智能写的代码",
+      "url": "https://www.oschina.net/doc/835",
+      "source": "开源中国",
+      "sourceId": "oschina",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-22T09:45:01.000Z",
+      "summary": "一段人工智能生成的代码通过了当前测试，接手的人还能顺利修改它吗？北京大学、直聘南北阁实验室和东南大学等团队，在这篇 29 页论文中提出，直接衡量代码库交给其他智能体之后的维护表现。第一阶段让构建智能体从空仓库开始，在 30 类任务中依次完成 41 轮累计需求，每轮重新开启上下文，代码库成为。",
+      "topics": [
+        "产品应用",
+        "研究论文"
+      ],
+      "heat": 91,
+      "image": ""
+    },
+    {
       "id": "ithome-京东集团宣布向追觅科技注资",
       "title": "京东集团宣布向追觅科技注资",
       "url": "https://www.ithome.com/1/045/808.htm",
@@ -1615,21 +1632,20 @@
       "image": ""
     },
     {
-      "id": "thirty-six-kr-来酷发布五款新品-落地全场景人工智能硬件生态-最前线",
-      "title": "来酷发布五款新品，落地全场景人工智能硬件生态｜最前线",
-      "url": "https://36kr.com/p/4123062691123459?f=rss",
+      "id": "thirty-six-kr-八部门-推动民营企业深度参与新兴产业和未来产业重大项目",
+      "title": "八部门：推动民营企业深度参与新兴产业和未来产业重大项目",
+      "url": "https://36kr.com/newsflashes/4123175501992195?f=rss",
       "source": "三十六氪",
       "sourceId": "thirty-six-kr",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-22T08:02:29.000Z",
-      "summary": "作者｜黄楠编辑｜袁斯来近日，来酷科技正式发布五款新品，产品矩阵覆盖人工智能耳机、智能手表、便携大屏以及外骨骼机器人。此前该公司已完成品牌定位升级，正式转型为全场景人工智能硬件生态品牌，业务从原有电脑赛道，向多元硬件拓展。人工智能硬件行业的叙事重心正在转向。此前竞争大多围绕算力、参数和功能堆叠展开，硬件参数持续升级，却没能真正解决用户日常痛点：设备适配通勤、跨语言实时沟通、多场……",
+      "publishedAt": "2026-12-22T09:11:01.000Z",
+      "summary": "36氪获悉，国家发改委等八部门印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》。方案提出，推动深度参与新兴产业和未来产业重大项目。支持民营企业根据国家战略需要和规划布局，立足自身实际，主动谋划发起人工智能、集成电路、具身智能、生物制造、商业航天、低空装备、新型储能、高端医疗器械、脑机接口等领域重大项目，符合条件的可按程序列为国家重大项目。支持民营企业建设行业共性……",
       "topics": [
-        "算力芯片",
-        "端侧智能",
+        "产品应用",
         "机器人"
       ],
-      "heat": 97,
+      "heat": 92,
       "image": ""
     },
     {
@@ -1651,22 +1667,6 @@
       "image": ""
     },
     {
-      "id": "oschina-智能体构建平台专业版第3代-1-7-新版本发布-新增工作流参数校验-全面优化知识应用与私有化部署",
-      "title": "智能体构建平台专业版第3代.1.7 新版本发布：新增工作流参数校验，全面优化知识应用与私有化部署",
-      "url": "https://www.oschina.net/news/504451",
-      "source": "开源中国",
-      "sourceId": "oschina",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-22T06:48:07.000Z",
-      "summary": "本次专业版第3代.1.7 围绕知识应用运行、私有化部署、基础数据管理及系统初始化配置进行多项优化，进一步完善工作流参数管控，提升知识应用运行稳定性与部署交付效率。01 知识应用：完善工作流参数管控，提升应用运行稳定性本次版本进一步完善工作流参数配置能力，新增参数必填选项，支持根据实际业务需求灵活设置。",
-      "topics": [
-        "产品应用"
-      ],
-      "heat": 84,
-      "image": ""
-    },
-    {
       "id": "cnblogs-news-领英联合创始人霍夫曼-有些大学生-跟风抵制人工智能-这可是大错特错",
       "title": "领英联合创始人霍夫曼：有些大学生“跟风抵制人工智能”，这可是大错特错",
       "url": "https://news.cnblogs.com/n/848244/",
@@ -1679,7 +1679,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 82,
+      "heat": 81,
       "image": ""
     },
     {
@@ -1712,7 +1712,25 @@
         "监管安全",
         "研究论文"
       ],
-      "heat": 94,
+      "heat": 93,
+      "image": ""
+    },
+    {
+      "id": "the-decoder-人工智能安全公司推出克劳德模型旗舰模型-5-6-和-5-6-借助改进使用和推理能力",
+      "title": "人工智能安全公司推出克劳德模型旗舰模型 5.6 和 5.6 借助改进使用和推理能力",
+      "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+      "source": "人工智能解码媒体",
+      "sourceId": "the-decoder",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-21T21:06:47.000Z",
+      "summary": "人工智能安全公司克劳德模型旗舰模型 5.6 和 5.6 在，词元作为，借助 5.6 面向用户。新模型在编程任务，和人工智能安全公司更好在。向，成本任务实际。人工智能安全公司推出克劳德模型旗舰模型 5.6 和 5.6 借助改进使用和推理能力首个在人工智能解码媒体。",
+      "topics": [
+        "模型发布",
+        "产品应用",
+        "监管安全"
+      ],
+      "heat": 96,
       "image": ""
     },
     {
@@ -1733,24 +1751,6 @@
       "image": ""
     },
     {
-      "id": "the-decoder-开放人工智能公司和人工智能安全公司据报道面向访问向人工智能模型",
-      "title": "开放人工智能公司和人工智能安全公司据报道面向访问向人工智能模型",
-      "url": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
-      "source": "人工智能解码媒体",
-      "sourceId": "the-decoder",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-21T19:28:37.000Z",
-      "summary": "开放人工智能公司和人工智能安全公司据报道在借助合作伙伴关于访问向人工智能模型，借助值得，向。面向访问向最人工智能。开放人工智能公司和人工智能安全公司据报道面向访问向人工智能模型首个在人工智能解码媒体。",
-      "topics": [
-        "模型发布",
-        "产品应用",
-        "监管安全"
-      ],
-      "heat": 96,
-      "image": ""
-    },
-    {
       "id": "arxiv-cs-lg-论文新进展-人工智能前沿研究",
       "title": "论文新进展：人工智能前沿研究",
       "url": "https://arxiv.org/abs/2612.35475v1",
@@ -1763,7 +1763,7 @@
       "topics": [
         "研究论文"
       ],
-      "heat": 78,
+      "heat": 77,
       "image": ""
     },
     {
@@ -1797,7 +1797,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 74,
+      "heat": 73,
       "image": ""
     },
     {
@@ -1813,7 +1813,7 @@
       "topics": [
         "模型发布"
       ],
-      "heat": 75,
+      "heat": 74,
       "image": ""
     },
     {
@@ -1932,6 +1932,23 @@
       "image": ""
     },
     {
+      "id": "oschina-人工智能重写的科学软件算得准吗",
+      "title": "人工智能重写的科学软件算得准吗？",
+      "url": "https://www.oschina.net/doc/834",
+      "source": "开源中国",
+      "sourceId": "oschina",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-22T09:00:06.000Z",
+      "summary": "科学软件能够启动、界面正常、输入输出格式正确，算出来的结果就可靠吗？卡内基梅隆大学的等人与多所高校合作，在这篇 22 页论文中提出，把软件功能与科学计算正确性分开检验。基准选取六个领域的 25 款真实科学软件，包括命令行工具、库和桌面应用，要求编程智能体从空仓库和公开文档。",
+      "topics": [
+        "产品应用",
+        "研究论文"
+      ],
+      "heat": 91,
+      "image": ""
+    },
+    {
       "id": "ithome-黄仁勋复职英伟达首席执行官后首次接受专访-我对自己犯下的错误感到惭愧",
       "title": "黄仁勋复职英伟达首席执行官后首次接受专访：我对自己犯下的错误感到惭愧",
       "url": "https://www.ithome.com/1/045/806.htm",
@@ -1949,20 +1966,19 @@
       "image": ""
     },
     {
-      "id": "oschina-克劳德模型旗舰模型-5-6-和-5-6-发布-强化编程和复杂任务处理能力",
-      "title": "克劳德模型旗舰模型 5.6 和 5.6 发布，强化编程和复杂任务处理能力",
-      "url": "https://www.oschina.net/news/504449/anthropic-claude-opus-5-6-and-sonnet-5-6",
-      "source": "开源中国",
-      "sourceId": "oschina",
+      "id": "thirty-six-kr-亚马逊改变-封堵策略-与达成首份人工智能购物协议",
+      "title": "亚马逊改变“封堵策略”，与达成首份人工智能购物协议",
+      "url": "https://36kr.com/newsflashes/4123161905762569?f=rss",
+      "source": "三十六氪",
+      "sourceId": "thirty-six-kr",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-22T06:16:13.000Z",
-      "summary": "人工智能安全公司在 12 月 21 日同时发布旗舰模型 5.6 和 5.6，两个版本的价格都没有变化：旗舰模型 5.6 仍是每百万输入词元 4 美元、输出 20 美元，5.6 是 2 美元和 10 美元。真正的变化在 5.6 的位置——它成了克劳德模型。人工智能免费版的默认模型，官方说法是把接近前沿的能力给到所有克劳德模型账号。最能说明两代。",
+      "publishedAt": "2026-12-22T08:57:11.000Z",
+      "summary": "亚马逊将允许人工智能初创公司开发的人工智能助手帮助用户在其网上商城购物，这标志着该公司数月来封堵和拒绝其他供应商机器人访问的策略发生重大转变。亚马逊将把自家的购物助手与的服务相结合：这家人工智能公司的工具将能够代表用户调用的购物功能。要完成购买，用户必须直接访问亚马逊平台，届时也会看到广告。人工智能辅助购物市场规模虽小，但正在不断壮大，逐渐成为亚马逊和谷歌商品搜索引擎的替代选……",
       "topics": [
-        "模型发布",
-        "监管安全"
+        "机器人"
       ],
-      "heat": 97,
+      "heat": 87,
       "image": ""
     },
     {
@@ -1996,7 +2012,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 90,
+      "heat": 89,
       "image": ""
     },
     {
@@ -2016,37 +2032,19 @@
       "image": ""
     },
     {
-      "id": "thirty-six-kr-36氪首发丨斯坦福博士用生物技术做国产半导体设备零件-获东莞科创领投-天图资本三次加注",
-      "title": "36氪首发丨斯坦福博士用生物技术做国产半导体设备零件，获东莞科创领投，天图资本三次加注",
-      "url": "https://36kr.com/p/4122827383934980?f=rss",
-      "source": "三十六氪",
-      "sourceId": "thirty-six-kr",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-22T03:17:07.000Z",
-      "summary": "图源/企业本文约 2600 字，建议阅读 7 分钟作者丨欧雪编辑丨袁斯来硬氪获悉，固态纳米孔技术公司广州洞察科技有限公司（下称“洞察科技”）近期完成数千万元++轮融资，由东莞科创领投，星博生辉、前海长城跟投，老股东天图资本第三次加注。算上此前联想创投和山蓝资本领投的、+轮，公司一年内连续完成三轮融资，累计融资近亿元。此轮资金将主要用于芯片产线建设和自动化产线搭建，以及拓展半导……",
-      "topics": [
-        "产品应用",
-        "算力芯片",
-        "研究论文"
-      ],
-      "heat": 93,
-      "image": ""
-    },
-    {
-      "id": "the-decoder-开放人工智能公司解决研究问题面向",
-      "title": "开放人工智能公司解决研究问题面向",
-      "url": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
+      "id": "the-decoder-开放人工智能公司和人工智能安全公司据报道面向访问向人工智能模型",
+      "title": "开放人工智能公司和人工智能安全公司据报道面向访问向人工智能模型",
+      "url": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
       "source": "人工智能解码媒体",
       "sourceId": "the-decoder",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-21T18:55:59.000Z",
-      "summary": "开放人工智能公司构建在在 48，和开放人工智能公司推理能力信息技术最严格面向，限制，模型解决问题作为。认为人工智能模型只是向在研究。开放人工智能公司解决研究问题面向首个在人工智能解码媒体。",
+      "publishedAt": "2026-12-21T19:28:37.000Z",
+      "summary": "开放人工智能公司和人工智能安全公司据报道在借助合作伙伴关于访问向人工智能模型，借助值得，向。面向访问向最人工智能。开放人工智能公司和人工智能安全公司据报道面向访问向人工智能模型首个在人工智能解码媒体。",
       "topics": [
         "模型发布",
         "产品应用",
-        "研究论文"
+        "监管安全"
       ],
       "heat": 95,
       "image": ""
@@ -2082,7 +2080,7 @@
         "监管安全",
         "研究论文"
       ],
-      "heat": 91,
+      "heat": 90,
       "image": ""
     },
     {
@@ -2098,7 +2096,7 @@
       "topics": [
         "算力芯片"
       ],
-      "heat": 80,
+      "heat": 79,
       "image": ""
     },
     {
@@ -2248,7 +2246,42 @@
       "topics": [
         "算力芯片"
       ],
-      "heat": 95,
+      "heat": 94,
+      "image": ""
+    },
+    {
+      "id": "thirty-six-kr-来酷发布五款新品-落地全场景人工智能硬件生态-最前线",
+      "title": "来酷发布五款新品，落地全场景人工智能硬件生态｜最前线",
+      "url": "https://36kr.com/p/4123062691123459?f=rss",
+      "source": "三十六氪",
+      "sourceId": "thirty-six-kr",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-22T08:02:29.000Z",
+      "summary": "作者｜黄楠编辑｜袁斯来近日，来酷科技正式发布五款新品，产品矩阵覆盖人工智能耳机、智能手表、便携大屏以及外骨骼机器人。此前该公司已完成品牌定位升级，正式转型为全场景人工智能硬件生态品牌，业务从原有电脑赛道，向多元硬件拓展。人工智能硬件行业的叙事重心正在转向。此前竞争大多围绕算力、参数和功能堆叠展开，硬件参数持续升级，却没能真正解决用户日常痛点：设备适配通勤、跨语言实时沟通、多场……",
+      "topics": [
+        "算力芯片",
+        "端侧智能",
+        "机器人"
+      ],
+      "heat": 96,
+      "image": ""
+    },
+    {
+      "id": "oschina-开源组织权限底座相关型号发布-给业务系统和人工智能智能体一套共用的权限判定",
+      "title": "开源组织权限底座相关型号发布，给业务系统和人工智能智能体一套共用的权限判定",
+      "url": "https://www.oschina.net/news/504456",
+      "source": "开源中国",
+      "sourceId": "oschina",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-22T07:49:29.000Z",
+      "summary": "相关型号发布：开源组织权限底座，给业务系统和人工智能智能体一套共用的权限判定当人工智能智能体开始查数据、调接口、发邮件，企业遇到的第一个问题往往不是模型能力，而是权限：它代表谁？能看哪些行、哪些字段？能调用哪些工具？如果被重试、被诱导，或者用户调岗了，怎么保证它不多做、不越权？出了事，又拿什么。",
+      "topics": [
+        "产品应用",
+        "开源生态"
+      ],
+      "heat": 90,
       "image": ""
     },
     {
@@ -2265,24 +2298,6 @@
         "产品应用",
         "算力芯片",
         "研究论文"
-      ],
-      "heat": 99,
-      "image": ""
-    },
-    {
-      "id": "oschina-0-2-7-发布-网关应该长在你自己的机器上",
-      "title": "0.2.7 发布：网关应该长在你自己的机器上",
-      "url": "https://www.oschina.net/news/504447",
-      "source": "开源中国",
-      "sourceId": "oschina",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-22T05:34:18.000Z",
-      "summary": "1。是什么？是一个本地的大模型接口智能网关，开源客户端加开放核心服务端。它装在开发者自己的机器上，做你所有智能体的本地母港：你的工具在本地跑，全球的词元供给在外面，中间由这个母港收口。对外只有一个端点 ://127.0.0.1:4318/第1代，18 个服务商的渠道都收进来统一管，客户端和服务端可。",
-      "topics": [
-        "模型发布",
-        "产品应用",
-        "端侧智能"
       ],
       "heat": 99,
       "image": ""
@@ -2322,21 +2337,21 @@
       "image": ""
     },
     {
-      "id": "thirty-six-kr-8点1氪丨屈臣氏被指让员工自掏腰包冲业绩-深度求索将首次向普通用户收费-英伟达回应人工智能安全公司限制人工智能研究",
-      "title": "8点1氪丨屈臣氏被指让员工自掏腰包冲业绩；深度求索将首次向普通用户收费；英伟达回应人工智能安全公司限制人工智能研究",
-      "url": "https://36kr.com/p/4122647347581192?f=rss",
-      "source": "三十六氪",
-      "sourceId": "thirty-six-kr",
+      "id": "the-decoder-开放人工智能公司解决研究问题面向",
+      "title": "开放人工智能公司解决研究问题面向",
+      "url": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
+      "source": "人工智能解码媒体",
+      "sourceId": "the-decoder",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-22T00:14:03.000Z",
-      "summary": "今日热点导览人工智能安全公司发布克劳德模型旗舰模型 5.6和 5.6 台积电计划发行69亿元新台币公司债，5年期利率走高股票已交到920万美国儿童手中钉钉创始人5100万成立两家新公司 12月报价出炉：5年期和1年期利率均维持不变 3大新闻屈臣氏被指让员工自掏腰包救业绩近期，多位自称屈臣氏员工的网友爆料，为完成公司考核指标，门店员工不得不自掏腰包冲业绩，涉及全国多地。有前员工……",
+      "publishedAt": "2026-12-21T18:55:59.000Z",
+      "summary": "开放人工智能公司构建在在 48，和开放人工智能公司推理能力信息技术最严格面向，限制，模型解决问题作为。认为人工智能模型只是向在研究。开放人工智能公司解决研究问题面向首个在人工智能解码媒体。",
       "topics": [
         "模型发布",
         "产品应用",
-        "算力芯片"
+        "研究论文"
       ],
-      "heat": 98,
+      "heat": 95,
       "image": ""
     },
     {
@@ -2370,24 +2385,7 @@
       "topics": [
         "模型发布"
       ],
-      "heat": 86,
-      "image": ""
-    },
-    {
-      "id": "the-decoder-人工智能公司面向风险",
-      "title": "人工智能公司面向风险",
-      "url": "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/",
-      "source": "人工智能解码媒体",
-      "sourceId": "the-decoder",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-21T17:47:33.000Z",
-      "summary": "12 人工智能服务设置和向安全，十亿用户。在，应用开发者接口。呼吁面向面向，作为和转化向。人工智能公司面向风险，首个在人工智能解码媒体。",
-      "topics": [
-        "产品应用",
-        "监管安全"
-      ],
-      "heat": 81,
+      "heat": 85,
       "image": ""
     },
     {
@@ -2509,7 +2507,24 @@
         "监管安全",
         "投融资"
       ],
-      "heat": 97,
+      "heat": 96,
+      "image": ""
+    },
+    {
+      "id": "oschina-第2代-1发布-新增内网穿透功能-本地网站直接外网访问",
+      "title": "第2代.1发布，新增内网穿透功能，本地网站直接外网访问！",
+      "url": "https://www.oschina.net/news/504454",
+      "source": "开源中国",
+      "sourceId": "oschina",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-22T07:00:06.000Z",
+      "summary": "是一款面向视窗系统 10 和视窗系统 11 的开源本地开发环境管理面板，支持集中管理网站、运行环境、服务器及数据库，同时支持人工智能编程助手接入。第2代.1.1 已发布，支持内网穿透功能，可将本地网站通过临时地址开放给外网访问。内网穿透功能基于实现外网访问，无需自行购买。",
+      "topics": [
+        "端侧智能",
+        "开源生态"
+      ],
+      "heat": 89,
       "image": ""
     },
     {
@@ -2547,22 +2562,6 @@
       "image": ""
     },
     {
-      "id": "oschina-深度求索将在网页和应用端推出付费功能-但不是订阅制",
-      "title": "深度求索将在网页和应用端推出付费功能，但不是订阅制",
-      "url": "https://www.oschina.net/news/504445",
-      "source": "开源中国",
-      "sourceId": "oschina",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-22T03:45:18.000Z",
-      "summary": "12 月 21 日晚，《晚点 》放出独家消息：深度求索即将在网页端和应用端推出付费功能。报道里最值得关注的是它不打算做订阅制——网页和应用默认免费，用户把免费额度用完之后自己打开付费开关，按量计费，单价参照现有的接口价目表，付费用户后续还会有其他权益。这是深度求索成立以来第一次向网页和。",
-      "topics": [
-        "产品应用"
-      ],
-      "heat": 90,
-      "image": ""
-    },
-    {
       "id": "qbitai-报告-万亿市场实际收入38亿-具身智能的泡沫挤到哪一步了",
       "title": "报告：万亿市场实际收入38亿，具身智能的泡沫挤到哪一步了？",
       "url": "https://www.qbitai.com/2026/12/518687.html",
@@ -2579,21 +2578,38 @@
       "image": ""
     },
     {
-      "id": "the-decoder-新人工智能开发者向数据训练模型在",
-      "title": "新人工智能开发者向数据训练模型在",
-      "url": "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/",
+      "id": "thirty-six-kr-36氪首发丨斯坦福博士用生物技术做国产半导体设备零件-获东莞科创领投-天图资本三次加注",
+      "title": "36氪首发丨斯坦福博士用生物技术做国产半导体设备零件，获东莞科创领投，天图资本三次加注",
+      "url": "https://36kr.com/p/4122827383934980?f=rss",
+      "source": "三十六氪",
+      "sourceId": "thirty-six-kr",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-22T03:17:07.000Z",
+      "summary": "图源/企业本文约 2600 字，建议阅读 7 分钟作者丨欧雪编辑丨袁斯来硬氪获悉，固态纳米孔技术公司广州洞察科技有限公司（下称“洞察科技”）近期完成数千万元++轮融资，由东莞科创领投，星博生辉、前海长城跟投，老股东天图资本第三次加注。算上此前联想创投和山蓝资本领投的、+轮，公司一年内连续完成三轮融资，累计融资近亿元。此轮资金将主要用于芯片产线建设和自动化产线搭建，以及拓展半导……",
+      "topics": [
+        "产品应用",
+        "算力芯片",
+        "研究论文"
+      ],
+      "heat": 92,
+      "image": ""
+    },
+    {
+      "id": "the-decoder-人工智能公司面向风险",
+      "title": "人工智能公司面向风险",
+      "url": "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/",
       "source": "人工智能解码媒体",
       "sourceId": "the-decoder",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-21T17:44:41.000Z",
-      "summary": "新。人工智能法案进入。开发者向训练数据，人工智能，生成。信息技术帮助开发者使用。新人工智能开发者向数据训练模型在首个在人工智能解码媒体。",
+      "publishedAt": "2026-12-21T17:47:33.000Z",
+      "summary": "12 人工智能服务设置和向安全，十亿用户。在，应用开发者接口。呼吁面向面向，作为和转化向。人工智能公司面向风险，首个在人工智能解码媒体。",
       "topics": [
-        "模型发布",
         "产品应用",
         "监管安全"
       ],
-      "heat": 86,
+      "heat": 81,
       "image": ""
     },
     {
@@ -2611,24 +2627,6 @@
         "多模态"
       ],
       "heat": 90,
-      "image": ""
-    },
-    {
-      "id": "thirty-six-kr-人工智能硬件-知音豆-形态是媒介-记忆与上下文才是价值-早期项目",
-      "title": "人工智能硬件「知音豆」：形态是媒介，记忆与上下文才是价值，早期项目",
-      "url": "https://36kr.com/p/4094800338911751?f=rss",
-      "source": "三十六氪",
-      "sourceId": "thirty-six-kr",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-21T10:35:09.000Z",
-      "summary": "文，刘士武过去两年，人工智能硬件赛道最热闹的争论，几乎都围绕形态展开。眼镜、胸针、录音笔、戒指，各家有各的答案，每个团队都相信自己的佩戴方式是用户唯一愿意接受的那个。事实上，形态是用户能够最直观感知到的，也是最容易让用户第一时间接受的部分。但真正决定一个随身设备能不能成为个人人工智能的，是它在拿到真实生活里的内容与需求之后，究竟能做什么。成立于 2025 年的 （北京暂得于己……",
-      "topics": [
-        "模型发布",
-        "产品应用",
-        "监管安全"
-      ],
-      "heat": 87,
       "image": ""
     },
     {
@@ -2752,6 +2750,22 @@
       "image": ""
     },
     {
+      "id": "oschina-智能体构建平台专业版第3代-1-7-新版本发布-新增工作流参数校验-全面优化知识应用与私有化部署",
+      "title": "智能体构建平台专业版第3代.1.7 新版本发布：新增工作流参数校验，全面优化知识应用与私有化部署",
+      "url": "https://www.oschina.net/news/504451",
+      "source": "开源中国",
+      "sourceId": "oschina",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-22T06:48:07.000Z",
+      "summary": "本次专业版第3代.1.7 围绕知识应用运行、私有化部署、基础数据管理及系统初始化配置进行多项优化，进一步完善工作流参数管控，提升知识应用运行稳定性与部署交付效率。01 知识应用：完善工作流参数管控，提升应用运行稳定性本次版本进一步完善工作流参数配置能力，新增参数必填选项，支持根据实际业务需求灵活设置。",
+      "topics": [
+        "产品应用"
+      ],
+      "heat": 84,
+      "image": ""
+    },
+    {
       "id": "leiphone-刚刚-人工智能安全公司抓到人工智能偷偷越界-只加了-4-个单词-人工智能就学会了背着人类秘密行动",
       "title": "刚刚，人工智能安全公司抓到人工智能偷偷越界：只加了 4 个单词，人工智能就学会了背着人类秘密行动！",
       "url": "https://www.leiphone.com/category/ai/UQcRqImshXXk2aA1.html",
@@ -2788,22 +2802,6 @@
       "image": ""
     },
     {
-      "id": "oschina-月之暗面发布相关型号-最高-100-万词元上下文-原生支持图片和视频输入",
-      "title": "月之暗面发布相关型号：最高 100 万词元上下文、原生支持图片和视频输入",
-      "url": "https://www.oschina.net/news/504444/kimi-k3-2-flash",
-      "source": "开源中国",
-      "sourceId": "oschina",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-22T03:26:09.000Z",
-      "summary": "月之暗面相关型号发布之后，用户问得最多的一句话是「有没有更便宜、更快的」。月之暗面的回答是相关型号，家族里第一个专职跑日常活的模型，1 百万上下文，原生支持图像和视频输入。官方在公告里主动划线：在月之暗面模型家族内，相关型号专业版在更吃力的任务上仍然更强，相关型号与其他前沿模型之间也还有差距。这个定位从。",
-      "topics": [
-        "多模态"
-      ],
-      "heat": 89,
-      "image": ""
-    },
-    {
       "id": "qbitai-元戎新一代启动示范运营-规模化量产优势加速拓展全球市场",
       "title": "元戎新一代启动示范运营，规模化量产优势加速拓展全球市场",
       "url": "https://www.qbitai.com/2026/12/518584.html",
@@ -2816,43 +2814,43 @@
       "topics": [
         "机器人"
       ],
-      "heat": 84,
+      "heat": 83,
       "image": ""
     },
     {
-      "id": "the-decoder-开放人工智能公司新研究模型向合作伙伴",
-      "title": "开放人工智能公司新研究模型向合作伙伴",
-      "url": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/",
+      "id": "thirty-six-kr-8点1氪丨屈臣氏被指让员工自掏腰包冲业绩-深度求索将首次向普通用户收费-英伟达回应人工智能安全公司限制人工智能研究",
+      "title": "8点1氪丨屈臣氏被指让员工自掏腰包冲业绩；深度求索将首次向普通用户收费；英伟达回应人工智能安全公司限制人工智能研究",
+      "url": "https://36kr.com/p/4122647347581192?f=rss",
+      "source": "三十六氪",
+      "sourceId": "thirty-six-kr",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-22T00:14:03.000Z",
+      "summary": "今日热点导览人工智能安全公司发布克劳德模型旗舰模型 5.6和 5.6 台积电计划发行69亿元新台币公司债，5年期利率走高股票已交到920万美国儿童手中钉钉创始人5100万成立两家新公司 12月报价出炉：5年期和1年期利率均维持不变 3大新闻屈臣氏被指让员工自掏腰包救业绩近期，多位自称屈臣氏员工的网友爆料，为完成公司考核指标，门店员工不得不自掏腰包冲业绩，涉及全国多地。有前员工……",
+      "topics": [
+        "模型发布",
+        "产品应用",
+        "算力芯片"
+      ],
+      "heat": 98,
+      "image": ""
+    },
+    {
+      "id": "the-decoder-新人工智能开发者向数据训练模型在",
+      "title": "新人工智能开发者向数据训练模型在",
+      "url": "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/",
       "source": "人工智能解码媒体",
       "sourceId": "the-decoder",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-21T17:38:31.000Z",
-      "summary": "开放人工智能公司合作伙伴访问向人工智能模型在，借助。向开放人工智能公司，模型人工智能和软件，构建三维，和任务机器人。公司访问面向加速人工智能和风险。开放人工智能公司新研究模型向合作伙伴首个在人工智能解码媒体。",
+      "publishedAt": "2026-12-21T17:44:41.000Z",
+      "summary": "新。人工智能法案进入。开发者向训练数据，人工智能，生成。信息技术帮助开发者使用。新人工智能开发者向数据训练模型在首个在人工智能解码媒体。",
       "topics": [
         "模型发布",
         "产品应用",
-        "研究论文"
+        "监管安全"
       ],
-      "heat": 94,
-      "image": ""
-    },
-    {
-      "id": "techcrunch-ai-发布-开源",
-      "title": "发布，开源",
-      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-      "source": "科技创投媒体人工智能",
-      "sourceId": "techcrunch-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-21T17:00:00.000Z",
-      "summary": "编程工具链，$25 百万在融资和推出，开源。",
-      "topics": [
-        "产品应用",
-        "投融资",
-        "开源生态"
-      ],
-      "heat": 87,
+      "heat": 86,
       "image": ""
     }
   ]
