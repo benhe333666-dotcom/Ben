@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-22T20:10:28.047Z",
+  "generatedAt": "2026-12-22T20:39:57.575Z",
   "cadenceMinutes": 30,
-  "nextUpdateHint": "2026-12-22T20:30:00.000Z",
+  "nextUpdateHint": "2026-12-22T21:00:00.000Z",
   "stats": {
     "total": 140,
     "sourceCount": 26,
@@ -13,18 +13,18 @@
   "topics": [
     {
       "name": "产品应用",
-      "count": 62,
+      "count": 61,
       "heat": 82
     },
     {
       "name": "模型发布",
-      "count": 57,
-      "heat": 81
+      "count": 56,
+      "heat": 80
     },
     {
       "name": "研究论文",
       "count": 34,
-      "heat": 79
+      "heat": 78
     },
     {
       "name": "监管安全",
@@ -38,7 +38,7 @@
     },
     {
       "name": "人工智能动态",
-      "count": 19,
+      "count": 20,
       "heat": 71
     },
     {
@@ -54,7 +54,7 @@
     {
       "name": "多模态",
       "count": 5,
-      "heat": 84
+      "heat": 83
     },
     {
       "name": "开源生态",
@@ -64,7 +64,7 @@
     {
       "name": "投融资",
       "count": 3,
-      "heat": 68
+      "heat": 67
     }
   ],
   "sources": [
@@ -176,9 +176,9 @@
       "fallback": false,
       "fallbackReason": "",
       "itemCount": 8,
-      "displayedCount": 3,
-      "latestFetchedAt": "2026-12-21T14:00:00.000Z",
-      "latestDisplayedAt": "2026-12-21T14:00:00.000Z"
+      "displayedCount": 2,
+      "latestFetchedAt": "2026-12-17T17:00:00.000Z",
+      "latestDisplayedAt": "2026-12-17T17:00:00.000Z"
     },
     {
       "id": "huggingface-blog",
@@ -268,10 +268,10 @@
       "language": "zh",
       "originLanguage": "en",
       "ok": true,
-      "liveOk": false,
-      "fallback": true,
-      "fallbackReason": "fetch failed",
-      "itemCount": 8,
+      "liveOk": true,
+      "fallback": false,
+      "fallbackReason": "",
+      "itemCount": 10,
       "displayedCount": 8,
       "latestFetchedAt": "2026-12-22T19:33:21.000Z",
       "latestDisplayedAt": "2026-12-22T19:33:21.000Z"
@@ -319,8 +319,8 @@
       "liveOk": true,
       "fallback": false,
       "fallbackReason": "",
-      "itemCount": 3,
-      "displayedCount": 3,
+      "itemCount": 5,
+      "displayedCount": 4,
       "latestFetchedAt": "2026-12-22T18:13:58.000Z",
       "latestDisplayedAt": "2026-12-22T18:13:58.000Z"
     },
@@ -486,7 +486,7 @@
     }
   ],
   "failures": [
-    "reddit-artificial: HTTP 404"
+    "reddit-artificial: HTTP 429"
   ],
   "items": [
     {
@@ -518,7 +518,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 90,
+      "heat": 89,
       "image": ""
     },
     {
@@ -584,7 +584,7 @@
       "topics": [
         "研究论文"
       ],
-      "heat": 98,
+      "heat": 97,
       "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/EmbeddingFreeTopicDisc1_Overview.png"
     },
     {
@@ -600,7 +600,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 92,
+      "heat": 91,
       "image": ""
     },
     {
@@ -632,7 +632,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 84,
+      "heat": 83,
       "image": ""
     },
     {
@@ -650,7 +650,7 @@
         "算力芯片",
         "监管安全"
       ],
-      "heat": 94,
+      "heat": 93,
       "image": ""
     },
     {
@@ -683,7 +683,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 88,
+      "heat": 87,
       "image": ""
     },
     {
@@ -716,7 +716,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 75,
+      "heat": 74,
       "image": ""
     },
     {
@@ -732,7 +732,7 @@
       "topics": [
         "模型发布"
       ],
-      "heat": 79,
+      "heat": 78,
       "image": ""
     },
     {
@@ -764,7 +764,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 72,
+      "heat": 71,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2292059313-1152x648-1797888418.jpg"
     },
     {
@@ -800,7 +800,7 @@
         "研究论文",
         "端侧智能"
       ],
-      "heat": 79,
+      "heat": 78,
       "image": ""
     },
     {
@@ -836,23 +836,6 @@
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/tips-2026-social-share-helpful-.max-600x600.format-webp.webp"
     },
     {
-      "id": "microsoft-ai-blog-6-3-在微软-智能面向问题-来自云服务客户",
-      "title": "6.3 在微软 : 智能面向问题，来自云服务客户",
-      "url": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
-      "source": "微软云与人工智能博客",
-      "sourceId": "microsoft-ai-blog",
-      "sourceType": "official",
-      "language": "zh",
-      "publishedAt": "2026-12-21T14:00:00.000Z",
-      "summary": "开放人工智能公司在微软在预览面向群组客户。6.3 在微软 : 智能面向问题，来自云服务客户首个在微软。",
-      "topics": [
-        "模型发布",
-        "产品应用"
-      ],
-      "heat": 80,
-      "image": ""
-    },
-    {
       "id": "nvidia-blog-进入-开发者转化进入借助人工智能智能体",
       "title": "进入 : 开发者转化进入借助人工智能智能体",
       "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
@@ -869,6 +852,23 @@
       ],
       "heat": 70,
       "image": "https://blogs.nvidia.com/wp-content/uploads/2026/10/Copy-of-nvidia-ov-x-astra-4up-KV-r1-press-4k-r2-scaled.png"
+    },
+    {
+      "id": "microsoft-ai-blog-内部人工智能-微软和英伟达工程师面向规模",
+      "title": "内部人工智能 : 微软和英伟达工程师面向规模",
+      "url": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
+      "source": "微软云与人工智能博客",
+      "sourceId": "microsoft-ai-blog",
+      "sourceType": "official",
+      "language": "zh",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "summary": "交付在规模在人工智能在，构建，和。内部人工智能 : 微软和英伟达工程师面向规模首个在微软。",
+      "topics": [
+        "产品应用",
+        "算力芯片"
+      ],
+      "heat": 65,
+      "image": ""
     },
     {
       "id": "the-decoder-人工智能安全公司人工智能智能体人工智能研究",
@@ -917,7 +917,7 @@
       "topics": [
         "端侧智能"
       ],
-      "heat": 84,
+      "heat": 83,
       "image": ""
     },
     {
@@ -950,7 +950,7 @@
       "topics": [
         "端侧智能"
       ],
-      "heat": 93,
+      "heat": 92,
       "image": ""
     },
     {
@@ -983,7 +983,7 @@
         "算力芯片",
         "监管安全"
       ],
-      "heat": 95,
+      "heat": 94,
       "image": ""
     },
     {
@@ -1068,7 +1068,7 @@
       "topics": [
         "算力芯片"
       ],
-      "heat": 83,
+      "heat": 82,
       "image": ""
     },
     {
@@ -1084,7 +1084,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 66,
+      "heat": 65,
       "image": ""
     },
     {
@@ -1138,7 +1138,7 @@
         "研究论文",
         "多模态"
       ],
-      "heat": 79,
+      "heat": 78,
       "image": ""
     },
     {
@@ -1224,20 +1224,19 @@
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp"
     },
     {
-      "id": "microsoft-ai-blog-内部人工智能-微软和英伟达工程师面向规模",
-      "title": "内部人工智能 : 微软和英伟达工程师面向规模",
-      "url": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
+      "id": "microsoft-ai-blog-微软和-构建进入每个",
+      "title": ": 微软和 ® 构建进入每个",
+      "url": "https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/",
       "source": "微软云与人工智能博客",
       "sourceId": "microsoft-ai-blog",
       "sourceType": "official",
       "language": "zh",
-      "publishedAt": "2026-12-17T17:00:00.000Z",
-      "summary": "交付在规模在人工智能在，构建，和。内部人工智能 : 微软和英伟达工程师面向规模首个在微软。",
+      "publishedAt": "2026-12-16T21:00:00.000Z",
+      "summary": "人工智能扩展数据。了解微软云服务和帮助组织正确控制向每个和控制，来自向云服务。: 微软和 ® 构建进入每个首个在微软。",
       "topics": [
-        "产品应用",
-        "算力芯片"
+        "产品应用"
       ],
-      "heat": 65,
+      "heat": 52,
       "image": ""
     },
     {
@@ -1256,6 +1255,22 @@
         "监管安全"
       ],
       "heat": 99,
+      "image": ""
+    },
+    {
+      "id": "hacker-news-ai-技术社区人工智能热榜发布人工智能相关动态",
+      "title": "技术社区人工智能热榜发布人工智能相关动态。",
+      "url": "https://news.ycombinator.com/item?id=51008888",
+      "source": "技术社区人工智能热榜",
+      "sourceId": "hacker-news-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-22T16:16:01.000Z",
+      "summary": "来自技术社区人工智能热榜的人工智能相关动态，已转写为中文摘要。",
+      "topics": [
+        "人工智能动态"
+      ],
+      "heat": 83,
       "image": ""
     },
     {
@@ -1377,22 +1392,6 @@
       "image": ""
     },
     {
-      "id": "hacker-news-ai-没有向来自克劳德模型代码",
-      "title": ": 没有向来自克劳德模型代码",
-      "url": "https://news.ycombinator.com/item?id=51002896",
-      "source": "技术社区人工智能热榜",
-      "sourceId": "hacker-news-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-22T07:21:28.000Z",
-      "summary": "来自技术社区人工智能热榜的人工智能相关动态，已转写为中文摘要。",
-      "topics": [
-        "模型发布"
-      ],
-      "heat": 84,
-      "image": ""
-    },
-    {
       "id": "cnblogs-news-人工智能安全公司为克劳德模型立下七条-宪法-禁止杀害人类-严禁夺取社会控制权",
       "title": "人工智能安全公司为克劳德模型立下七条“宪法 ”：禁止杀害人类，严禁夺取社会控制权",
       "url": "https://news.cnblogs.com/n/848253/",
@@ -1458,7 +1457,7 @@
         "监管安全",
         "研究论文"
       ],
-      "heat": 87,
+      "heat": 86,
       "image": ""
     },
     {
@@ -1578,22 +1577,6 @@
       "image": ""
     },
     {
-      "id": "microsoft-ai-blog-微软和-构建进入每个",
-      "title": ": 微软和 ® 构建进入每个",
-      "url": "https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/",
-      "source": "微软云与人工智能博客",
-      "sourceId": "microsoft-ai-blog",
-      "sourceType": "official",
-      "language": "zh",
-      "publishedAt": "2026-12-16T21:00:00.000Z",
-      "summary": "人工智能扩展数据。了解微软云服务和帮助组织正确控制向每个和控制，来自向云服务。: 微软和 ® 构建进入每个首个在微软。",
-      "topics": [
-        "产品应用"
-      ],
-      "heat": 52,
-      "image": ""
-    },
-    {
       "id": "ithome-支持侧载-华为鸿蒙电脑获鸿蒙系统-7-0-0-136-升级-允许安装非应用市场应用",
       "title": "支持侧载！华为鸿蒙电脑获鸿蒙系统 7.0.0.136 升级，允许安装非应用市场应用",
       "url": "https://www.ithome.com/1/045/994.htm",
@@ -1643,7 +1626,7 @@
         "产品应用",
         "研究论文"
       ],
-      "heat": 86,
+      "heat": 85,
       "image": ""
     },
     {
@@ -1660,7 +1643,7 @@
         "研究论文",
         "多模态"
       ],
-      "heat": 83,
+      "heat": 82,
       "image": ""
     },
     {
@@ -1682,6 +1665,22 @@
       "image": ""
     },
     {
+      "id": "hacker-news-ai-没有向来自克劳德模型代码",
+      "title": ": 没有向来自克劳德模型代码",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "source": "技术社区人工智能热榜",
+      "sourceId": "hacker-news-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-22T07:21:28.000Z",
+      "summary": "来自技术社区人工智能热榜的人工智能相关动态，已转写为中文摘要。",
+      "topics": [
+        "模型发布"
+      ],
+      "heat": 84,
+      "image": ""
+    },
+    {
       "id": "qbitai-灵巧操作-时刻-将至-东阳光未来实验室推出标准化-超清教材",
       "title": "灵巧操作“时刻”将至！东阳光未来实验室推出标准化“超清教材”",
       "url": "https://www.qbitai.com/2026/12/518786.html",
@@ -1694,7 +1693,7 @@
       "topics": [
         "模型发布"
       ],
-      "heat": 87,
+      "heat": 86,
       "image": ""
     },
     {
@@ -1761,7 +1760,7 @@
       "topics": [
         "研究论文"
       ],
-      "heat": 69,
+      "heat": 68,
       "image": ""
     },
     {
@@ -1795,7 +1794,7 @@
       "topics": [
         "研究论文"
       ],
-      "heat": 78,
+      "heat": 77,
       "image": ""
     },
     {
@@ -1926,7 +1925,7 @@
       "topics": [
         "算力芯片"
       ],
-      "heat": 92,
+      "heat": 91,
       "image": ""
     },
     {
@@ -1943,7 +1942,7 @@
         "产品应用",
         "投融资"
       ],
-      "heat": 90,
+      "heat": 89,
       "image": ""
     },
     {
@@ -1961,7 +1960,7 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 98,
+      "heat": 97,
       "image": ""
     },
     {
@@ -1978,7 +1977,7 @@
         "产品应用",
         "研究论文"
       ],
-      "heat": 83,
+      "heat": 82,
       "image": ""
     },
     {
@@ -1996,7 +1995,7 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 98,
+      "heat": 97,
       "image": ""
     },
     {
@@ -2012,7 +2011,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 78,
+      "heat": 77,
       "image": ""
     },
     {
@@ -2045,7 +2044,7 @@
       "topics": [
         "模型发布"
       ],
-      "heat": 80,
+      "heat": 79,
       "image": ""
     },
     {
@@ -2096,7 +2095,7 @@
       "topics": [
         "模型发布"
       ],
-      "heat": 71,
+      "heat": 70,
       "image": ""
     },
     {
@@ -2266,7 +2265,7 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 98,
+      "heat": 97,
       "image": ""
     },
     {
@@ -2301,7 +2300,7 @@
         "端侧智能",
         "机器人"
       ],
-      "heat": 88,
+      "heat": 87,
       "image": ""
     },
     {
@@ -2333,7 +2332,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 78,
+      "heat": 77,
       "image": ""
     },
     {
@@ -2349,7 +2348,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 79,
+      "heat": 78,
       "image": ""
     },
     {
@@ -2383,7 +2382,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 66,
+      "heat": 65,
       "image": ""
     },
     {
@@ -2400,7 +2399,7 @@
         "模型发布",
         "研究论文"
       ],
-      "heat": 71,
+      "heat": 70,
       "image": ""
     },
     {
@@ -2536,7 +2535,7 @@
         "研究论文",
         "多模态"
       ],
-      "heat": 85,
+      "heat": 84,
       "image": ""
     },
     {
@@ -2603,7 +2602,7 @@
         "算力芯片",
         "研究论文"
       ],
-      "heat": 84,
+      "heat": 83,
       "image": ""
     },
     {
@@ -2636,7 +2635,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 65,
+      "heat": 64,
       "image": ""
     },
     {
@@ -2652,7 +2651,7 @@
       "topics": [
         "模型发布"
       ],
-      "heat": 66,
+      "heat": 65,
       "image": ""
     },
     {
@@ -2740,7 +2739,7 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 99,
+      "heat": 98,
       "image": ""
     },
     {
@@ -2775,7 +2774,7 @@
         "端侧智能",
         "开源生态"
       ],
-      "heat": 81,
+      "heat": 80,
       "image": ""
     },
     {
@@ -2793,7 +2792,7 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 91,
+      "heat": 90,
       "image": ""
     },
     {
