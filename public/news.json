@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-22T21:10:26.430Z",
+  "generatedAt": "2026-12-22T21:32:22.297Z",
   "cadenceMinutes": 30,
-  "nextUpdateHint": "2026-12-22T21:30:00.000Z",
+  "nextUpdateHint": "2026-12-22T22:00:00.000Z",
   "stats": {
     "total": 140,
     "sourceCount": 26,
     "sourcesSucceeded": 25,
     "sourcesFailed": 1,
     "windowHours": 168,
-    "latestPublishedAt": "2026-12-22T20:43:51.000Z"
+    "latestPublishedAt": "2026-12-22T21:13:30.000Z"
   },
   "topics": [
     {
@@ -19,16 +19,16 @@
     {
       "name": "模型发布",
       "count": 58,
-      "heat": 80
+      "heat": 81
     },
     {
       "name": "研究论文",
       "count": 32,
-      "heat": 79
+      "heat": 78
     },
     {
       "name": "监管安全",
-      "count": 28,
+      "count": 27,
       "heat": 85
     },
     {
@@ -54,7 +54,7 @@
     {
       "name": "多模态",
       "count": 5,
-      "heat": 83
+      "heat": 82
     },
     {
       "name": "开源生态",
@@ -63,8 +63,8 @@
     },
     {
       "name": "投融资",
-      "count": 3,
-      "heat": 67
+      "count": 4,
+      "heat": 74
     }
   ],
   "sources": [
@@ -209,8 +209,8 @@
       "fallbackReason": "",
       "itemCount": 10,
       "displayedCount": 8,
-      "latestFetchedAt": "2026-12-22T20:43:51.000Z",
-      "latestDisplayedAt": "2026-12-22T20:43:51.000Z"
+      "latestFetchedAt": "2026-12-22T21:13:30.000Z",
+      "latestDisplayedAt": "2026-12-22T21:13:30.000Z"
     },
     {
       "id": "ars-technica-ai",
@@ -268,10 +268,10 @@
       "language": "zh",
       "originLanguage": "en",
       "ok": true,
-      "liveOk": false,
-      "fallback": true,
-      "fallbackReason": "fetch failed",
-      "itemCount": 8,
+      "liveOk": true,
+      "fallback": false,
+      "fallbackReason": "",
+      "itemCount": 10,
       "displayedCount": 8,
       "latestFetchedAt": "2026-12-22T19:33:21.000Z",
       "latestDisplayedAt": "2026-12-22T19:33:21.000Z"
@@ -486,23 +486,24 @@
     }
   ],
   "failures": [
-    "reddit-artificial: HTTP 404"
+    "reddit-artificial: HTTP 429"
   ],
   "items": [
     {
-      "id": "techcrunch-ai-人工智能智能体问题关于",
-      "title": "人工智能智能体问题关于",
-      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "id": "techcrunch-ai-人工智能-面向-999-月",
+      "title": "人工智能，面向 $999 月",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-22T20:43:51.000Z",
-      "summary": "人工智能智能体和，信息技术向。",
+      "publishedAt": "2026-12-22T21:13:30.000Z",
+      "summary": "人工智能新增和，作为创业公司向模型。",
       "topics": [
-        "产品应用"
+        "模型发布",
+        "投融资"
       ],
-      "heat": 91,
+      "heat": 96,
       "image": ""
     },
     {
@@ -550,7 +551,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 89,
+      "heat": 88,
       "image": ""
     },
     {
@@ -583,7 +584,7 @@
       "topics": [
         "研究论文"
       ],
-      "heat": 97,
+      "heat": 96,
       "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/EmbeddingFreeTopicDisc1_Overview.png"
     },
     {
@@ -615,7 +616,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 85,
+      "heat": 84,
       "image": ""
     },
     {
@@ -649,7 +650,7 @@
         "算力芯片",
         "监管安全"
       ],
-      "heat": 93,
+      "heat": 92,
       "image": ""
     },
     {
@@ -682,7 +683,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 87,
+      "heat": 86,
       "image": ""
     },
     {
@@ -731,7 +732,7 @@
       "topics": [
         "模型发布"
       ],
-      "heat": 78,
+      "heat": 77,
       "image": ""
     },
     {
@@ -747,7 +748,7 @@
       "topics": [
         "算力芯片"
       ],
-      "heat": 78,
+      "heat": 77,
       "image": "https://media.wired.com/photos/6b2984274f9ebb3ca28449a1/master/pass/Congress-Votes-to-Rein-In-Trump-Power-Over-AI-Chip-Exports-to-China-Business.jpg"
     },
     {
@@ -763,7 +764,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 71,
+      "heat": 70,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2292059313-1152x648-1797888418.jpg"
     },
     {
@@ -870,6 +871,22 @@
       "image": "https://blogs.nvidia.com/wp-content/uploads/2026/10/Copy-of-nvidia-ov-x-astra-4up-KV-r1-press-4k-r2-scaled.png"
     },
     {
+      "id": "techcrunch-ai-人工智能智能体问题关于",
+      "title": "人工智能智能体问题关于",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "source": "科技创投媒体人工智能",
+      "sourceId": "techcrunch-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-22T20:43:51.000Z",
+      "summary": "人工智能智能体和，信息技术向。",
+      "topics": [
+        "产品应用"
+      ],
+      "heat": 90,
+      "image": ""
+    },
+    {
       "id": "the-decoder-人工智能安全公司人工智能智能体人工智能研究",
       "title": "人工智能安全公司人工智能智能体人工智能研究",
       "url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
@@ -899,23 +916,6 @@
       "summary": "来自技术社区人工智能热榜的人工智能相关动态，已转写为中文摘要。",
       "topics": [
         "模型发布"
-      ],
-      "heat": 93,
-      "image": ""
-    },
-    {
-      "id": "techcrunch-ai-带来人工智能编程智能体向苹果手机和苹果平板",
-      "title": "带来人工智能编程智能体向苹果手机和苹果平板",
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "source": "科技创投媒体人工智能",
-      "sourceId": "techcrunch-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-22T16:41:50.000Z",
-      "summary": "开发者编程任务，评测，和代码向在。",
-      "topics": [
-        "产品应用",
-        "端侧智能"
       ],
       "heat": 92,
       "image": ""
@@ -949,7 +949,7 @@
       "topics": [
         "端侧智能"
       ],
-      "heat": 92,
+      "heat": 91,
       "image": ""
     },
     {
@@ -1067,7 +1067,7 @@
       "topics": [
         "算力芯片"
       ],
-      "heat": 82,
+      "heat": 81,
       "image": ""
     },
     {
@@ -1274,6 +1274,23 @@
       "image": ""
     },
     {
+      "id": "techcrunch-ai-带来人工智能编程智能体向苹果手机和苹果平板",
+      "title": "带来人工智能编程智能体向苹果手机和苹果平板",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "source": "科技创投媒体人工智能",
+      "sourceId": "techcrunch-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-22T16:41:50.000Z",
+      "summary": "开发者编程任务，评测，和代码向在。",
+      "topics": [
+        "产品应用",
+        "端侧智能"
+      ],
+      "heat": 92,
+      "image": ""
+    },
+    {
       "id": "ithome-无锡首个华为昇腾相关型号算力集群上线-已完成深度求索-月之暗面适配验证",
       "title": "无锡首个华为昇腾相关型号算力集群上线，已完成深度求索、月之暗面适配验证",
       "url": "https://www.ithome.com/1/045/995.htm",
@@ -1292,23 +1309,6 @@
       "image": ""
     },
     {
-      "id": "techcrunch-ai-科技创投媒体人工智能发布人工智能相关动态",
-      "title": "科技创投媒体人工智能发布人工智能相关动态。",
-      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-      "source": "科技创投媒体人工智能",
-      "sourceId": "techcrunch-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-22T15:45:15.000Z",
-      "summary": "元宇宙平台公司视觉面向未来人工智能智能体借助和系列。",
-      "topics": [
-        "产品应用",
-        "多模态"
-      ],
-      "heat": 91,
-      "image": ""
-    },
-    {
       "id": "thirty-six-kr-2026年-年轻人又在玩什么新东西-2026说透了",
       "title": "2026年，年轻人又在玩什么新东西？2026说透了",
       "url": "https://36kr.com/p/4123352844079106?f=rss",
@@ -1323,7 +1323,7 @@
         "监管安全",
         "研究论文"
       ],
-      "heat": 91,
+      "heat": 90,
       "image": ""
     },
     {
@@ -1356,7 +1356,7 @@
         "监管安全",
         "机器人"
       ],
-      "heat": 86,
+      "heat": 85,
       "image": ""
     },
     {
@@ -1406,7 +1406,7 @@
         "模型发布",
         "监管安全"
       ],
-      "heat": 86,
+      "heat": 85,
       "image": ""
     },
     {
@@ -1475,7 +1475,7 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 68,
+      "heat": 67,
       "image": ""
     },
     {
@@ -1628,6 +1628,23 @@
       "image": ""
     },
     {
+      "id": "techcrunch-ai-科技创投媒体人工智能发布人工智能相关动态",
+      "title": "科技创投媒体人工智能发布人工智能相关动态。",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "source": "科技创投媒体人工智能",
+      "sourceId": "techcrunch-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-22T15:45:15.000Z",
+      "summary": "元宇宙平台公司视觉面向未来人工智能智能体借助和系列。",
+      "topics": [
+        "产品应用",
+        "多模态"
+      ],
+      "heat": 91,
+      "image": ""
+    },
+    {
       "id": "the-decoder-人工智能安全公司训练数据转化克劳德模型公司",
       "title": "人工智能安全公司训练数据转化克劳德模型公司",
       "url": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
@@ -1643,22 +1660,6 @@
         "监管安全"
       ],
       "heat": 99,
-      "image": ""
-    },
-    {
-      "id": "techcrunch-ai-向在人工智能助手",
-      "title": "向在人工智能助手",
-      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-      "source": "科技创投媒体人工智能",
-      "sourceId": "techcrunch-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-22T13:33:18.000Z",
-      "summary": "元宇宙平台公司在只是。",
-      "topics": [
-        "产品应用"
-      ],
-      "heat": 85,
       "image": ""
     },
     {
@@ -1744,7 +1745,7 @@
         "算力芯片",
         "研究论文"
       ],
-      "heat": 91,
+      "heat": 90,
       "image": ""
     },
     {
@@ -1761,7 +1762,7 @@
         "算力芯片",
         "监管安全"
       ],
-      "heat": 85,
+      "heat": 84,
       "image": ""
     },
     {
@@ -1942,7 +1943,7 @@
       "topics": [
         "算力芯片"
       ],
-      "heat": 91,
+      "heat": 90,
       "image": ""
     },
     {
@@ -1959,7 +1960,23 @@
         "产品应用",
         "投融资"
       ],
-      "heat": 89,
+      "heat": 88,
+      "image": ""
+    },
+    {
+      "id": "techcrunch-ai-向在人工智能助手",
+      "title": "向在人工智能助手",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "source": "科技创投媒体人工智能",
+      "sourceId": "techcrunch-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-22T13:33:18.000Z",
+      "summary": "元宇宙平台公司在只是。",
+      "topics": [
+        "产品应用"
+      ],
+      "heat": 84,
       "image": ""
     },
     {
@@ -2062,22 +2079,6 @@
         "开源生态"
       ],
       "heat": 77,
-      "image": ""
-    },
-    {
-      "id": "techcrunch-ai-微软首席执行官人工智能实验室面向-在在信息技术",
-      "title": "微软首席执行官人工智能实验室面向，在在信息技术",
-      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "source": "科技创投媒体人工智能",
-      "sourceId": "techcrunch-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-21T21:55:48.000Z",
-      "summary": "在在在，人工智能实验室，只是面向，面向在在。",
-      "topics": [
-        "人工智能动态"
-      ],
-      "heat": 71,
       "image": ""
     },
     {
@@ -2365,23 +2366,23 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 77,
+      "heat": 76,
       "image": ""
     },
     {
-      "id": "techcrunch-ai-开放人工智能公司在模型面向",
-      "title": "开放人工智能公司在模型面向",
-      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "id": "techcrunch-ai-微软首席执行官人工智能实验室面向-在在信息技术",
+      "title": "微软首席执行官人工智能实验室面向，在在信息技术",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-21T21:35:40.000Z",
-      "summary": "企业，开放人工智能公司发布新模型向帮助。",
+      "publishedAt": "2026-12-21T21:55:48.000Z",
+      "summary": "在在在，人工智能实验室，只是面向，面向在在。",
       "topics": [
-        "模型发布"
+        "人工智能动态"
       ],
-      "heat": 79,
+      "heat": 71,
       "image": ""
     },
     {
@@ -2415,7 +2416,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 65,
+      "heat": 64,
       "image": ""
     },
     {
@@ -2552,7 +2553,7 @@
         "研究论文",
         "多模态"
       ],
-      "heat": 84,
+      "heat": 83,
       "image": ""
     },
     {
@@ -2601,7 +2602,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 76,
+      "heat": 75,
       "image": ""
     },
     {
@@ -2623,19 +2624,19 @@
       "image": ""
     },
     {
-      "id": "techcrunch-ai-谷歌面向在人工智能和",
-      "title": "谷歌面向在人工智能和",
-      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "id": "techcrunch-ai-开放人工智能公司在模型面向",
+      "title": "开放人工智能公司在模型面向",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-21T20:14:47.000Z",
-      "summary": "公司谷歌云服务和没有团队。",
+      "publishedAt": "2026-12-21T21:35:40.000Z",
+      "summary": "企业，开放人工智能公司发布新模型向帮助。",
       "topics": [
-        "人工智能动态"
+        "模型发布"
       ],
-      "heat": 78,
+      "heat": 79,
       "image": ""
     },
     {
@@ -2790,7 +2791,7 @@
         "端侧智能",
         "开源生态"
       ],
-      "heat": 80,
+      "heat": 79,
       "image": ""
     },
     {
@@ -2830,20 +2831,19 @@
       "image": ""
     },
     {
-      "id": "techcrunch-ai-人工智能安全公司发布新和旗舰模型模型借助三维技能",
-      "title": "人工智能安全公司发布新和旗舰模型模型借助三维技能",
-      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "id": "techcrunch-ai-谷歌面向在人工智能和",
+      "title": "谷歌面向在人工智能和",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-21T19:30:00.000Z",
-      "summary": "面向模型。",
+      "publishedAt": "2026-12-21T20:14:47.000Z",
+      "summary": "公司谷歌云服务和没有团队。",
       "topics": [
-        "模型发布",
-        "监管安全"
+        "人工智能动态"
       ],
-      "heat": 82,
+      "heat": 78,
       "image": ""
     }
   ]
