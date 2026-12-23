@@ -1,35 +1,35 @@
 {
-  "generatedAt": "2026-12-23T16:42:13.272Z",
+  "generatedAt": "2026-12-23T17:12:37.246Z",
   "cadenceMinutes": 30,
-  "nextUpdateHint": "2026-12-23T17:00:00.000Z",
+  "nextUpdateHint": "2026-12-23T17:30:00.000Z",
   "stats": {
     "total": 140,
     "sourceCount": 26,
     "sourcesSucceeded": 25,
     "sourcesFailed": 1,
     "windowHours": 168,
-    "latestPublishedAt": "2026-12-23T16:07:21.000Z"
+    "latestPublishedAt": "2026-12-23T17:00:00.000Z"
   },
   "topics": [
     {
       "name": "产品应用",
-      "count": 68,
+      "count": 66,
       "heat": 82
     },
     {
       "name": "模型发布",
-      "count": 61,
+      "count": 60,
       "heat": 82
     },
     {
       "name": "监管安全",
-      "count": 31,
+      "count": 32,
       "heat": 86
     },
     {
       "name": "研究论文",
       "count": 31,
-      "heat": 82
+      "heat": 83
     },
     {
       "name": "算力芯片",
@@ -39,12 +39,17 @@
     {
       "name": "人工智能动态",
       "count": 16,
-      "heat": 66
+      "heat": 67
     },
     {
       "name": "投融资",
-      "count": 10,
+      "count": 11,
       "heat": 84
+    },
+    {
+      "name": "多模态",
+      "count": 8,
+      "heat": 89
     },
     {
       "name": "端侧智能",
@@ -52,19 +57,14 @@
       "heat": 79
     },
     {
-      "name": "多模态",
-      "count": 7,
-      "heat": 88
-    },
-    {
       "name": "机器人",
       "count": 6,
-      "heat": 86
+      "heat": 85
     },
     {
       "name": "开源生态",
       "count": 5,
-      "heat": 87
+      "heat": 86
     }
   ],
   "sources": [
@@ -80,9 +80,9 @@
       "fallback": false,
       "fallbackReason": "",
       "itemCount": 12,
-      "displayedCount": 8,
-      "latestFetchedAt": "2026-12-22T19:00:00.000Z",
-      "latestDisplayedAt": "2026-12-22T19:00:00.000Z"
+      "displayedCount": 7,
+      "latestFetchedAt": "2026-12-23T00:00:00.000Z",
+      "latestDisplayedAt": "2026-12-23T00:00:00.000Z"
     },
     {
       "id": "google-ai-blog",
@@ -209,8 +209,8 @@
       "fallbackReason": "",
       "itemCount": 10,
       "displayedCount": 8,
-      "latestFetchedAt": "2026-12-22T21:13:30.000Z",
-      "latestDisplayedAt": "2026-12-22T21:13:30.000Z"
+      "latestFetchedAt": "2026-12-23T16:43:29.000Z",
+      "latestDisplayedAt": "2026-12-23T16:43:29.000Z"
     },
     {
       "id": "ars-technica-ai",
@@ -256,9 +256,9 @@
       "fallback": false,
       "fallbackReason": "",
       "itemCount": 10,
-      "displayedCount": 3,
-      "latestFetchedAt": "2026-12-22T10:00:00.000Z",
-      "latestDisplayedAt": "2026-12-22T10:00:00.000Z"
+      "displayedCount": 5,
+      "latestFetchedAt": "2026-12-23T17:00:00.000Z",
+      "latestDisplayedAt": "2026-12-23T17:00:00.000Z"
     },
     {
       "id": "the-decoder",
@@ -319,8 +319,8 @@
       "liveOk": true,
       "fallback": false,
       "fallbackReason": "",
-      "itemCount": 6,
-      "displayedCount": 5,
+      "itemCount": 5,
+      "displayedCount": 4,
       "latestFetchedAt": "2026-12-23T14:42:01.000Z",
       "latestDisplayedAt": "2026-12-23T14:42:01.000Z"
     },
@@ -396,10 +396,10 @@
       "language": "zh",
       "originLanguage": "zh",
       "ok": true,
-      "liveOk": true,
-      "fallback": false,
-      "fallbackReason": "",
-      "itemCount": 8,
+      "liveOk": false,
+      "fallback": true,
+      "fallbackReason": "fetch failed",
+      "itemCount": 7,
       "displayedCount": 7,
       "latestFetchedAt": "2026-12-23T14:10:35.000Z",
       "latestDisplayedAt": "2026-12-23T14:10:35.000Z"
@@ -449,8 +449,8 @@
       "fallbackReason": "",
       "itemCount": 24,
       "displayedCount": 8,
-      "latestFetchedAt": "2026-12-23T15:45:09.000Z",
-      "latestDisplayedAt": "2026-12-23T15:45:09.000Z"
+      "latestFetchedAt": "2026-12-23T16:25:56.000Z",
+      "latestDisplayedAt": "2026-12-23T16:25:56.000Z"
     },
     {
       "id": "oschina",
@@ -481,17 +481,68 @@
       "fallbackReason": "",
       "itemCount": 16,
       "displayedCount": 8,
-      "latestFetchedAt": "2026-12-23T07:40:00.000Z",
-      "latestDisplayedAt": "2026-12-23T07:40:00.000Z"
+      "latestFetchedAt": "2026-12-23T08:06:00.000Z",
+      "latestDisplayedAt": "2026-12-23T08:06:00.000Z"
     }
   ],
   "failures": [
-    "reddit-artificial: HTTP 404"
+    "reddit-artificial: HTTP 429"
   ],
   "items": [
     {
-      "id": "the-verge-ai-人工智能安全公司人工智能模型更好在-人工智能安全研究",
-      "title": "人工智能安全公司人工智能模型更好在，人工智能安全研究",
+      "id": "mit-tech-review-ai-视频真相关于-本地查看信息技术",
+      "title": "视频真相关于。本地查看信息技术。",
+      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "source": "麻省理工科技评论人工智能",
+      "sourceId": "mit-tech-review-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-23T17:00:00.000Z",
+      "summary": "í 呼吁来自。在 í。í 在在 2022，智能体在 …",
+      "topics": [
+        "产品应用",
+        "投融资",
+        "多模态"
+      ],
+      "heat": 99,
+      "image": ""
+    },
+    {
+      "id": "techcrunch-ai-3-000-在呼吁在作为人工智能",
+      "title": "3，000% 在呼吁在作为人工智能",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "source": "科技创投媒体人工智能",
+      "sourceId": "techcrunch-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-23T16:43:29.000Z",
+      "summary": "人工智能，驱动工具，向加速和安全。",
+      "topics": [
+        "监管安全"
+      ],
+      "heat": 91,
+      "image": ""
+    },
+    {
+      "id": "ithome-腾讯版-龙虾-退场-微信远程办公人工智能助手今日停运",
+      "title": "腾讯版“龙虾”退场，微信远程办公人工智能助手今日停运",
+      "url": "https://www.ithome.com/1/046/607.htm",
+      "source": "科技之家",
+      "sourceId": "ithome",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-23T16:25:56.000Z",
+      "summary": "科技之家 12 月 24 日消息，腾讯微信远程办公人工智能助手今日 00:00 正式停止运营。根据安排，除数据备份与迁移功能外，其他功能都会停止使用。科技之家注：由腾讯电脑管家团队基于打造，今年 3 月开启内测；可微信远程整理文件、执行复杂任务、无需编程基础，适配办公/ 创作/ 开发等多场景。今年 7 月，有报道称腾讯发布内部组织调整通知，腾讯产品中心相关业务和部分团队，将调……",
+      "topics": [
+        "产品应用",
+        "监管安全"
+      ],
+      "heat": 92,
+      "image": ""
+    },
+    {
+      "id": "the-verge-ai-人工智能安全公司人工智能模型更好在-安全研究",
+      "title": "人工智能安全公司人工智能模型更好在，安全研究",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
       "source": "前沿科技媒体人工智能",
       "sourceId": "the-verge-ai",
@@ -499,24 +550,6 @@
       "language": "zh",
       "publishedAt": "2026-12-23T16:07:21.000Z",
       "summary": "人工智能安全公司人工智能模型，和，和更好在信息技术得到。向新来自人工智能安全研究群组，人工智能安全公司模型信息技术规则 …",
-      "topics": [
-        "模型发布",
-        "监管安全",
-        "研究论文"
-      ],
-      "heat": 99,
-      "image": ""
-    },
-    {
-      "id": "ithome-人工智能安全公司克劳德模型旗舰模型-5-6-被曝大范围拒答科研问题-遭数学家集体吐槽",
-      "title": "人工智能安全公司克劳德模型旗舰模型 5.6 被曝大范围拒答科研问题，遭数学家集体吐槽",
-      "url": "https://www.ithome.com/1/046/602.htm",
-      "source": "科技之家",
-      "sourceId": "ithome",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-23T15:45:09.000Z",
-      "summary": "科技之家 12 月 23 日消息，据科技媒体前沿科技媒体今天报道，人工智能安全公司本周发布克劳德模型旗舰模型 5.6 和克劳德模型 5.6 模型。但数学家们开始集体吐槽新模型安全防护过严，以至于无法胜任日常科研工作。人工智能安全公司担心，人工智能可能发现人类数十年找不到的数学捷径，从而破解现代加密技术。因此这家公司对克劳德模型模型在密码学、数论、计算复杂性理论、量子算法等领域……",
       "topics": [
         "模型发布",
         "监管安全",
@@ -640,7 +673,7 @@
         "监管安全",
         "开源生态"
       ],
-      "heat": 88,
+      "heat": 87,
       "image": ""
     },
     {
@@ -678,19 +711,21 @@
       "image": ""
     },
     {
-      "id": "cnblogs-news-开放人工智能公司刚刚交出秩猜想证明-千禧年7大难题或仅剩3道-人类数学圣杯告急",
-      "title": "开放人工智能公司刚刚交出秩猜想证明，千禧年7大难题或仅剩3道！人类数学圣杯告急",
-      "url": "https://news.cnblogs.com/n/848337/",
+      "id": "cnblogs-news-突发-人工智能安全公司全面禁止下一代克劳德模型大模型预训练研发",
+      "title": "突发！人工智能安全公司全面禁止下一代克劳德模型大模型预训练研发",
+      "url": "https://news.cnblogs.com/n/848340/",
       "source": "博客园新闻",
       "sourceId": "cnblogs-news",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-23T07:40:00.000Z",
-      "summary": "新智元报道千禧年七大难题，又被人工智能拿下了一个！就在刚刚，开放人工智能公司甩出重磅论文，宣称给出了困扰人类数学家 60 余年的秩猜想证明！奥特曼亲自下场转发论文，开放人工智能公司科学家将其称为一次「千禧年级别」的更新。这一次，开放人工智能公司一口气甩出 4 本文链接",
+      "publishedAt": "2026-12-23T08:06:00.000Z",
+      "summary": "新智元报道就在 12 月 19 日，人工智能安全公司发出重磅禁令。联创亲自下场发文：从下一代克劳德模型旗舰模型开始，全面封杀所有人用大模型做预训练研究！这道禁令，面向的是所有外部团队。大厂研究员、高校教授、人工智能创业者、独立开发者，都在限制范围内。本文链接",
       "topics": [
+        "模型发布",
+        "监管安全",
         "研究论文"
       ],
-      "heat": 86,
+      "heat": 96,
       "image": ""
     },
     {
@@ -707,41 +742,23 @@
         "模型发布",
         "产品应用"
       ],
-      "heat": 90,
+      "heat": 89,
       "image": ""
     },
     {
-      "id": "techcrunch-ai-人工智能-面向-999-月",
-      "title": "人工智能，面向 $999 月",
-      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "source": "科技创投媒体人工智能",
-      "sourceId": "techcrunch-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-22T21:13:30.000Z",
-      "summary": "人工智能新增和，作为创业公司向模型。",
-      "topics": [
-        "模型发布",
-        "投融资"
-      ],
-      "heat": 79,
-      "image": ""
-    },
-    {
-      "id": "openai-news-新智能聊天助手面向服务更智能借助",
-      "title": "新智能聊天助手面向服务更智能借助",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "id": "openai-news-开放人工智能公司发布人工智能相关动态",
+      "title": "开放人工智能公司发布人工智能相关动态。",
+      "url": "https://openai.com/index/animating-worlds",
       "source": "开放人工智能公司",
       "sourceId": "openai-news",
       "sourceType": "official",
       "language": "zh",
-      "publishedAt": "2026-12-22T19:00:00.000Z",
-      "summary": "探索新智能聊天助手面向服务借助 : 推理能力，改进，公司工具，和扩展数据。",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "summary": "预览使用人工智能向创建和。",
       "topics": [
-        "模型发布",
-        "产品应用"
+        "人工智能动态"
       ],
-      "heat": 90,
+      "heat": 81,
       "image": ""
     },
     {
@@ -759,7 +776,7 @@
         "产品应用",
         "研究论文"
       ],
-      "heat": 90,
+      "heat": 89,
       "image": ""
     },
     {
@@ -778,23 +795,6 @@
         "研究论文"
       ],
       "heat": 82,
-      "image": ""
-    },
-    {
-      "id": "mit-tech-review-ai-人工智能在科学-5-问题",
-      "title": "人工智能在科学: 5 问题",
-      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-      "source": "麻省理工科技评论人工智能",
-      "sourceId": "mit-tech-review-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-22T10:00:00.000Z",
-      "summary": "首个机器人向研究在呼吁。安卓借助，信息技术，和人工智能借助。在，询问向，: 信息技术生成…",
-      "topics": [
-        "研究论文",
-        "机器人"
-      ],
-      "heat": 69,
       "image": ""
     },
     {
@@ -826,7 +826,7 @@
       "topics": [
         "端侧智能"
       ],
-      "heat": 52,
+      "heat": 51,
       "image": ""
     },
     {
@@ -881,20 +881,37 @@
       "image": "https://blogs.nvidia.com/wp-content/uploads/2026/10/Copy-of-nvidia-ov-x-astra-4up-KV-r1-press-4k-r2-scaled.png"
     },
     {
-      "id": "ithome-摩根士丹利-预计-2050-年全球机器人硬件销售额将达-25-万亿美元",
-      "title": "摩根士丹利：预计 2050 年全球机器人硬件销售额将达 25 万亿美元",
-      "url": "https://www.ithome.com/1/046/600.htm",
+      "id": "mit-tech-review-ai-麻省理工科技评论人工智能发布人工智能相关动态",
+      "title": "麻省理工科技评论人工智能发布人工智能相关动态。",
+      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+      "source": "麻省理工科技评论人工智能",
+      "sourceId": "mit-tech-review-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-23T17:00:00.000Z",
+      "summary": "进入为什么最高级我们借助数据，麻省理工科技评论数据面向向和构建。我们向 …",
+      "topics": [
+        "投融资"
+      ],
+      "heat": 90,
+      "image": ""
+    },
+    {
+      "id": "ithome-人工智能安全公司克劳德模型旗舰模型-5-6-被曝大范围拒答科研问题-遭数学家集体吐槽",
+      "title": "人工智能安全公司克劳德模型旗舰模型 5.6 被曝大范围拒答科研问题，遭数学家集体吐槽",
+      "url": "https://www.ithome.com/1/046/602.htm",
       "source": "科技之家",
       "sourceId": "ithome",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-23T15:34:27.000Z",
-      "summary": "科技之家 12 月 23 日消息，摩根士丹利具身智能团队近日预计，全球机器人硬件销售额将从 2030 年的约 4，500 亿美元 （科技之家注：现汇率约合 3.02 万亿元人民币），增至 2040 年的 8.6 万亿美元 （现汇率约合 57.73 万亿元人民币），并于 2050 年达到约 25 万亿美元 （现汇率约合 167.81 万亿元人民币）。届时，全球机器人年销量预计将……",
+      "publishedAt": "2026-12-23T15:45:09.000Z",
+      "summary": "科技之家 12 月 23 日消息，据科技媒体前沿科技媒体今天报道，人工智能安全公司本周发布克劳德模型旗舰模型 5.6 和克劳德模型 5.6 模型。但数学家们开始集体吐槽新模型安全防护过严，以至于无法胜任日常科研工作。人工智能安全公司担心，人工智能可能发现人类数十年找不到的数学捷径，从而破解现代加密技术。因此这家公司对克劳德模型模型在密码学、数论、计算复杂性理论、量子算法等领域……",
       "topics": [
-        "研究论文",
-        "机器人"
+        "模型发布",
+        "监管安全",
+        "研究论文"
       ],
-      "heat": 91,
+      "heat": 99,
       "image": ""
     },
     {
@@ -945,7 +962,7 @@
       "topics": [
         "机器人"
       ],
-      "heat": 85,
+      "heat": 84,
       "image": ""
     },
     {
@@ -977,7 +994,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 91,
+      "heat": 90,
       "image": ""
     },
     {
@@ -1017,19 +1034,21 @@
       "image": ""
     },
     {
-      "id": "cnblogs-news-太惊艳-国民智能体杀进人工智能办公四强-调用原生-让人工智能长出",
-      "title": "太惊艳！国民智能体杀进人工智能办公四强：调用原生，让人工智能长出",
-      "url": "https://news.cnblogs.com/n/848336/",
+      "id": "cnblogs-news-开放人工智能公司官方加入中国-角斗场-登顶-排名第一",
+      "title": "开放人工智能公司官方加入中国「角斗场」！登顶，排名第一",
+      "url": "https://news.cnblogs.com/n/848339/",
       "source": "博客园新闻",
       "sourceId": "cnblogs-news",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-23T07:30:00.000Z",
-      "summary": "新智元报道十二月过半，你的年终总结写好了吗？明明记得今年忙得脚不沾地，可真要落到纸面上，脑子里只剩一句话：我这一年到底干了啥？按理说，今年最不缺的就是人工智能。但实话实说，很多时候我们打开一个人工智能对话框准备干活，内心涌起的不是科技带来的解放感，而是一种微妙的疲惫——你得像给一个刚入职、且患有本文链接",
+      "publishedAt": "2026-12-23T08:00:00.000Z",
+      "summary": "新智元报道 12 月 21 日，开放人工智能公司正式发布计划，向企业和研究机构开放包括在内的前沿模型能力，机器人技术是此次发布的重点方向之一。为衡量在具身智能领域的性能，开放人工智能公司选用具身智能评测平台第二赛季（ 本文链接",
       "topics": [
-        "产品应用"
+        "模型发布",
+        "研究论文",
+        "机器人"
       ],
-      "heat": 78,
+      "heat": 96,
       "image": ""
     },
     {
@@ -1066,19 +1085,37 @@
       "image": ""
     },
     {
-      "id": "techcrunch-ai-人工智能智能体问题关于",
-      "title": "人工智能智能体问题关于",
-      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "id": "techcrunch-ai-人工智能-面向-999-月",
+      "title": "人工智能，面向 $999 月",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-22T20:43:51.000Z",
-      "summary": "人工智能智能体和，信息技术向。",
+      "publishedAt": "2026-12-22T21:13:30.000Z",
+      "summary": "人工智能新增和，作为创业公司向模型。",
       "topics": [
+        "模型发布",
+        "投融资"
+      ],
+      "heat": 79,
+      "image": ""
+    },
+    {
+      "id": "openai-news-新智能聊天助手面向服务更智能借助",
+      "title": "新智能聊天助手面向服务更智能借助",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "开放人工智能公司",
+      "sourceId": "openai-news",
+      "sourceType": "official",
+      "language": "zh",
+      "publishedAt": "2026-12-22T19:00:00.000Z",
+      "summary": "探索新智能聊天助手面向服务借助 : 推理能力，改进，公司工具，和扩展数据。",
+      "topics": [
+        "模型发布",
         "产品应用"
       ],
-      "heat": 74,
+      "heat": 89,
       "image": ""
     },
     {
@@ -1114,7 +1151,7 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 82,
+      "heat": 81,
       "image": ""
     },
     {
@@ -1134,23 +1171,6 @@
       "image": "https://storage.googleapis.com/gweb-research2023-media/original_images/EmbeddingFreeTopicDisc1_Overview.png"
     },
     {
-      "id": "openai-news-更新在开放人工智能公司向安全",
-      "title": "更新在开放人工智能公司向安全",
-      "url": "https://openai.com/index/openai-safety-cases-update",
-      "source": "开放人工智能公司",
-      "sourceId": "openai-news",
-      "sourceType": "official",
-      "language": "zh",
-      "publishedAt": "2026-12-22T12:00:00.000Z",
-      "summary": "开放人工智能公司使用安全向向训练。我们解释团队，和。",
-      "topics": [
-        "产品应用",
-        "监管安全"
-      ],
-      "heat": 84,
-      "image": ""
-    },
-    {
       "id": "wired-ai-只是人工智能芯片进入机械手",
       "title": "只是人工智能芯片进入机械手",
       "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
@@ -1167,24 +1187,6 @@
       "image": "https://media.wired.com/photos/6b2984274f9ebb3ca28449a1/master/pass/Congress-Votes-to-Rein-In-Trump-Power-Over-AI-Chip-Exports-to-China-Business.jpg"
     },
     {
-      "id": "mit-tech-review-ai-为什么人工智能",
-      "title": "为什么人工智能",
-      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-      "source": "麻省理工科技评论人工智能",
-      "sourceId": "mit-tech-review-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-21T19:26:41.000Z",
-      "summary": "在，在人工智能。向在首个，这里，人工智能安全公司发布 250，在来自向疾病。信息技术生成由克劳德模型向可用数据和 …",
-      "topics": [
-        "模型发布",
-        "产品应用",
-        "监管安全"
-      ],
-      "heat": 69,
-      "image": ""
-    },
-    {
       "id": "huggingface-blog-模型社区博客发布人工智能相关动态",
       "title": "模型社区博客发布人工智能相关动态。",
       "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
@@ -1197,7 +1199,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 51,
+      "heat": 50,
       "image": ""
     },
     {
@@ -1252,20 +1254,20 @@
       "image": ""
     },
     {
-      "id": "ithome-月之暗面取消老套餐周额度限制-同步为全体订阅用户重置一周额度",
-      "title": "月之暗面取消老套餐周额度限制，同步为全体订阅用户重置一周额度",
-      "url": "https://www.ithome.com/1/046/596.htm",
+      "id": "ithome-摩根士丹利-预计-2050-年全球机器人硬件销售额将达-25-万亿美元",
+      "title": "摩根士丹利：预计 2050 年全球机器人硬件销售额将达 25 万亿美元",
+      "url": "https://www.ithome.com/1/046/600.htm",
       "source": "科技之家",
       "sourceId": "ithome",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-23T15:15:34.000Z",
-      "summary": "科技之家 12 月 23 日消息，在月之暗面首款模型相关型号上线次日，月之暗面发布《关于套餐额度调整的说明》，宣布取消月之暗面老订阅套餐的周额度限制，并对所有订阅用户统一重置一周额度。根据说明，调整包含三项内容。首先，取消老套餐的周额度限制，官方承认“对老套餐的周额度设计考虑不周”。其次，新老订阅用户统一重置一周额度，回退月额度的 25%，用量不足 25% 的回退至 0。第三……",
+      "publishedAt": "2026-12-23T15:34:27.000Z",
+      "summary": "科技之家 12 月 23 日消息，摩根士丹利具身智能团队近日预计，全球机器人硬件销售额将从 2030 年的约 4，500 亿美元 （科技之家注：现汇率约合 3.02 万亿元人民币），增至 2040 年的 8.6 万亿美元 （现汇率约合 57.73 万亿元人民币），并于 2050 年达到约 25 万亿美元 （现汇率约合 167.81 万亿元人民币）。届时，全球机器人年销量预计将……",
       "topics": [
-        "算力芯片",
-        "多模态"
+        "研究论文",
+        "机器人"
       ],
-      "heat": 99,
+      "heat": 91,
       "image": ""
     },
     {
@@ -1299,7 +1301,7 @@
       "topics": [
         "机器人"
       ],
-      "heat": 85,
+      "heat": 84,
       "image": ""
     },
     {
@@ -1315,7 +1317,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 86,
+      "heat": 85,
       "image": ""
     },
     {
@@ -1349,7 +1351,24 @@
       "topics": [
         "监管安全"
       ],
-      "heat": 81,
+      "heat": 80,
+      "image": ""
+    },
+    {
+      "id": "cnblogs-news-克劳德模型-5-6首批全网实测炸了-把物理定律按在地上摩擦",
+      "title": "克劳德模型 5.6首批全网实测炸了！把物理定律按在地上摩擦",
+      "url": "https://news.cnblogs.com/n/848338/",
+      "source": "博客园新闻",
+      "sourceId": "cnblogs-news",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-23T07:50:00.000Z",
+      "summary": "新智元报道昨晚，人工智能圈的大战，只能用「疯狂」两个字来形容。一觉醒来，两家又把人工智能的天花板捅破了！上半夜，开放人工智能公司刚向少数受邀机构，秘密开放了内部大杀器。仅仅几个小时后，人工智能安全公司直接掀桌了：新一代旗舰模型克劳德模型旗舰模型 5.6，以及「中杯」 本文链接",
+      "topics": [
+        "模型发布",
+        "监管安全"
+      ],
+      "heat": 91,
       "image": ""
     },
     {
@@ -1370,22 +1389,6 @@
       "image": ""
     },
     {
-      "id": "cnblogs-news-刚刚-大睡理论-火到硅谷-之父提出技术通缩-别卷了-都去睡觉吧",
-      "title": "刚刚，「大睡理论」火到硅谷！之父提出技术通缩：别卷了，都去睡觉吧",
-      "url": "https://news.cnblogs.com/n/848335/",
-      "source": "博客园新闻",
-      "sourceId": "cnblogs-news",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-23T07:20:00.000Z",
-      "summary": "新智元报道最近，大睡理论真火了！克劳德模型代码之父和「义父」，都不约而同被「大睡理论」这股风刮到了。让人眩晕瘫坐的相关型号，再次验证了大睡理论的可靠性。本来，这是今年 10 月在小红书玩起的梗，现在在全网都火了——人类要做的，本文链接",
-      "topics": [
-        "模型发布"
-      ],
-      "heat": 86,
-      "image": ""
-    },
-    {
       "id": "qbitai-李开复被问到-大睡理论-有些公司睡一觉确实没了",
       "title": "李开复被问到「大睡理论」：有些公司睡一觉确实没了",
       "url": "https://www.qbitai.com/2026/12/519021.html",
@@ -1399,6 +1402,22 @@
         "人工智能动态"
       ],
       "heat": 81,
+      "image": ""
+    },
+    {
+      "id": "techcrunch-ai-人工智能智能体问题关于",
+      "title": "人工智能智能体问题关于",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "source": "科技创投媒体人工智能",
+      "sourceId": "techcrunch-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-22T20:43:51.000Z",
+      "summary": "人工智能智能体和，信息技术向。",
+      "topics": [
+        "产品应用"
+      ],
+      "heat": 74,
       "image": ""
     },
     {
@@ -1434,24 +1453,7 @@
         "研究论文",
         "多模态"
       ],
-      "heat": 82,
-      "image": ""
-    },
-    {
-      "id": "techcrunch-ai-带来人工智能编程智能体向苹果手机和苹果平板",
-      "title": "带来人工智能编程智能体向苹果手机和苹果平板",
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "source": "科技创投媒体人工智能",
-      "sourceId": "techcrunch-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-22T16:41:50.000Z",
-      "summary": "开发者编程任务，评测，和代码向在。",
-      "topics": [
-        "产品应用",
-        "端侧智能"
-      ],
-      "heat": 76,
+      "heat": 81,
       "image": ""
     },
     {
@@ -1471,19 +1473,37 @@
       "image": ""
     },
     {
-      "id": "openai-news-开放人工智能公司在",
-      "title": "开放人工智能公司在",
-      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "id": "openai-news-更新在开放人工智能公司向安全",
+      "title": "更新在开放人工智能公司向安全",
+      "url": "https://openai.com/index/openai-safety-cases-update",
       "source": "开放人工智能公司",
       "sourceId": "openai-news",
       "sourceType": "official",
       "language": "zh",
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "summary": "开放人工智能公司在和。查看公司使用人工智能向和评测。",
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "summary": "开放人工智能公司使用安全向向训练。我们解释团队，和。",
       "topics": [
-        "人工智能动态"
+        "产品应用",
+        "监管安全"
       ],
-      "heat": 69,
+      "heat": 84,
+      "image": ""
+    },
+    {
+      "id": "mit-tech-review-ai-人工智能在科学-5-问题",
+      "title": "人工智能在科学: 5 问题",
+      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "source": "麻省理工科技评论人工智能",
+      "sourceId": "mit-tech-review-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-22T10:00:00.000Z",
+      "summary": "首个机器人向研究在呼吁。安卓借助，信息技术，和人工智能借助。在，询问向，: 信息技术生成…",
+      "topics": [
+        "研究论文",
+        "机器人"
+      ],
+      "heat": 68,
       "image": ""
     },
     {
@@ -1568,22 +1588,6 @@
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp"
     },
     {
-      "id": "mit-tech-review-ai-10-在人工智能在-2026",
-      "title": "10 在人工智能在 2026",
-      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-      "source": "麻省理工科技评论人工智能",
-      "sourceId": "mit-tech-review-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-17T09:40:09.000Z",
-      "summary": "信息技术面向人工智能。使用向推出，解决问题在，和改进。在时间，人工智能向驱动和公司，借助向…",
-      "topics": [
-        "人工智能动态"
-      ],
-      "heat": 49,
-      "image": ""
-    },
-    {
       "id": "microsoft-ai-blog-微软和-构建进入每个",
       "title": ": 微软和 ® 构建进入每个",
       "url": "https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/",
@@ -1600,21 +1604,20 @@
       "image": ""
     },
     {
-      "id": "ithome-小米雷军拟入局芯片测试设备公司",
-      "title": "小米雷军拟入局芯片测试设备公司",
-      "url": "https://www.ithome.com/1/046/593.htm",
+      "id": "ithome-月之暗面取消老套餐周额度限制-同步为全体订阅用户重置一周额度",
+      "title": "月之暗面取消老套餐周额度限制，同步为全体订阅用户重置一周额度",
+      "url": "https://www.ithome.com/1/046/596.htm",
       "source": "科技之家",
       "sourceId": "ithome",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-23T15:05:46.000Z",
-      "summary": "科技之家 12 月 23 日消息，精测电子今日晚间发布公告称，公司控股子公司武汉精鸿电子技术有限公司（以下简称武汉精鸿）为了加快半导体测试设备业务的拓展进度，拟以增资扩股方式引入投资者。具体来看，武汉精鸿拟引入的投资者为北京小米智造股权投资基金合伙企业（有限合伙）（以下简称北京小米智造基金）、中电科（苏州）人工智能产业股权基金（有限合伙）（以下简称电科）。科技之家注意到，北京……",
+      "publishedAt": "2026-12-23T15:15:34.000Z",
+      "summary": "科技之家 12 月 23 日消息，在月之暗面首款模型相关型号上线次日，月之暗面发布《关于套餐额度调整的说明》，宣布取消月之暗面老订阅套餐的周额度限制，并对所有订阅用户统一重置一周额度。根据说明，调整包含三项内容。首先，取消老套餐的周额度限制，官方承认“对老套餐的周额度设计考虑不周”。其次，新老订阅用户统一重置一周额度，回退月额度的 25%，用量不足 25% 的回退至 0。第三……",
       "topics": [
-        "产品应用",
         "算力芯片",
-        "投融资"
+        "多模态"
       ],
-      "heat": 96,
+      "heat": 99,
       "image": ""
     },
     {
@@ -1686,33 +1689,17 @@
       "image": ""
     },
     {
-      "id": "hacker-news-ai-克劳德模型",
-      "title": ": 克劳德模型",
-      "url": "https://news.ycombinator.com/item?id=51019938",
-      "source": "技术社区人工智能热榜",
-      "sourceId": "hacker-news-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-23T08:07:08.000Z",
-      "summary": "来自技术社区人工智能热榜的人工智能相关动态，已转写为中文摘要。",
-      "topics": [
-        "模型发布"
-      ],
-      "heat": 88,
-      "image": ""
-    },
-    {
-      "id": "cnblogs-news-马斯克600亿美元买下-程序员却转身投奔克劳德模型",
-      "title": "马斯克600亿美元买下，程序员却转身投奔克劳德模型",
-      "url": "https://news.cnblogs.com/n/848334/",
+      "id": "cnblogs-news-开放人工智能公司刚刚交出秩猜想证明-千禧年7大难题或仅剩3道-人类数学圣杯告急",
+      "title": "开放人工智能公司刚刚交出秩猜想证明，千禧年7大难题或仅剩3道！人类数学圣杯告急",
+      "url": "https://news.cnblogs.com/n/848337/",
       "source": "博客园新闻",
       "sourceId": "cnblogs-news",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-23T07:10:00.000Z",
-      "summary": "新智元报道马斯克买下了，程序员却转身选了克劳德模型！就在今天，一组来自工程数据分析公司的最新数据曝光。今年 8 月，在中的使用份额一度冲到了 39%，到了 11 月只剩下 19%。短短三个月，几乎腰斩！要知道，这可是马斯克以本文链接",
+      "publishedAt": "2026-12-23T07:40:00.000Z",
+      "summary": "新智元报道千禧年七大难题，又被人工智能拿下了一个！就在刚刚，开放人工智能公司甩出重磅论文，宣称给出了困扰人类数学家 60 余年的秩猜想证明！奥特曼亲自下场转发论文，开放人工智能公司科学家将其称为一次「千禧年级别」的更新。这一次，开放人工智能公司一口气甩出 4 本文链接",
       "topics": [
-        "模型发布"
+        "研究论文"
       ],
       "heat": 86,
       "image": ""
@@ -1752,6 +1739,22 @@
       "image": ""
     },
     {
+      "id": "hacker-news-ai-负责任人工智能训练大语言模型在数据",
+      "title": "负责任人工智能训练大语言模型在数据",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "source": "技术社区人工智能热榜",
+      "sourceId": "hacker-news-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-23T00:28:03.000Z",
+      "summary": "来自技术社区人工智能热榜的人工智能相关动态，已转写为中文摘要。",
+      "topics": [
+        "人工智能动态"
+      ],
+      "heat": 73,
+      "image": ""
+    },
+    {
       "id": "arxiv-cs-ai-论文新进展-多模态-模型评测方向研究",
       "title": "论文新进展：多模态、模型评测方向研究",
       "url": "https://arxiv.org/abs/2612.37697v1",
@@ -1784,22 +1787,22 @@
         "研究论文",
         "投融资"
       ],
-      "heat": 82,
+      "heat": 81,
       "image": ""
     },
     {
-      "id": "techcrunch-ai-科技创投媒体人工智能发布人工智能相关动态",
-      "title": "科技创投媒体人工智能发布人工智能相关动态。",
-      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "id": "techcrunch-ai-带来人工智能编程智能体向苹果手机和苹果平板",
+      "title": "带来人工智能编程智能体向苹果手机和苹果平板",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-22T15:45:15.000Z",
-      "summary": "元宇宙平台公司视觉面向未来人工智能智能体借助和系列。",
+      "publishedAt": "2026-12-22T16:41:50.000Z",
+      "summary": "开发者编程任务，评测，和代码向在。",
       "topics": [
         "产品应用",
-        "多模态"
+        "端侧智能"
       ],
       "heat": 75,
       "image": ""
@@ -1818,23 +1821,41 @@
         "模型发布",
         "产品应用"
       ],
-      "heat": 78,
+      "heat": 77,
       "image": ""
     },
     {
-      "id": "openai-news-推出开放人工智能公司",
-      "title": "推出开放人工智能公司",
-      "url": "https://openai.com/index/voyager",
+      "id": "openai-news-开放人工智能公司在",
+      "title": "开放人工智能公司在",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
       "source": "开放人工智能公司",
       "sourceId": "openai-news",
       "sourceType": "official",
       "language": "zh",
-      "publishedAt": "2026-12-21T14:00:00.000Z",
-      "summary": "开放人工智能公司新公司和研究访问向重要在人工智能向解决问题和。",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "summary": "开放人工智能公司在和。查看公司使用人工智能向和评测。",
       "topics": [
-        "研究论文"
+        "人工智能动态"
       ],
-      "heat": 63,
+      "heat": 68,
+      "image": ""
+    },
+    {
+      "id": "mit-tech-review-ai-为什么人工智能",
+      "title": "为什么人工智能",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "source": "麻省理工科技评论人工智能",
+      "sourceId": "mit-tech-review-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-21T19:26:41.000Z",
+      "summary": "在，在人工智能。向在首个，这里，人工智能安全公司发布 250，在来自向疾病。信息技术生成由克劳德模型向可用数据和 …",
+      "topics": [
+        "模型发布",
+        "产品应用",
+        "监管安全"
+      ],
+      "heat": 69,
       "image": ""
     },
     {
@@ -1920,19 +1941,19 @@
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp"
     },
     {
-      "id": "ithome-智谱开源相关型号人工智能模型-总参数-754-十亿",
-      "title": "智谱开源相关型号人工智能模型，总参数 754 十亿",
-      "url": "https://www.ithome.com/1/046/592.htm",
+      "id": "ithome-小米雷军拟入局芯片测试设备公司",
+      "title": "小米雷军拟入局芯片测试设备公司",
+      "url": "https://www.ithome.com/1/046/593.htm",
       "source": "科技之家",
       "sourceId": "ithome",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-23T14:53:13.000Z",
-      "summary": "科技之家 12 月 23 日消息，智谱 5.4 权重现已在、开放，总参数 754 十亿。据科技之家此前报道，11 月 23 日，相关型号正式发布；12 月 2 日，相关型号接口正式上线。据介绍，相关型号是智谱第一代采用架构的旗舰模型，智能水平达到相关型号级模型。极致的提升智能上限：采用全新架构，以更高效的计算撬动深层推理。原生多模态，解锁“泛编程”创作：得益于代码和视觉能力的……",
+      "publishedAt": "2026-12-23T15:05:46.000Z",
+      "summary": "科技之家 12 月 23 日消息，精测电子今日晚间发布公告称，公司控股子公司武汉精鸿电子技术有限公司（以下简称武汉精鸿）为了加快半导体测试设备业务的拓展进度，拟以增资扩股方式引入投资者。具体来看，武汉精鸿拟引入的投资者为北京小米智造股权投资基金合伙企业（有限合伙）（以下简称北京小米智造基金）、中电科（苏州）人工智能产业股权基金（有限合伙）（以下简称电科）。科技之家注意到，北京……",
       "topics": [
-        "模型发布",
-        "多模态",
-        "开源生态"
+        "产品应用",
+        "算力芯片",
+        "投融资"
       ],
       "heat": 96,
       "image": ""
@@ -1992,21 +2013,19 @@
       "image": ""
     },
     {
-      "id": "cnblogs-news-人工智能安全公司遭连夜拉黑-英伟达马斯克带头抵制-禁止克劳德模型屠榜代码托管平台",
-      "title": "人工智能安全公司遭连夜拉黑！英伟达马斯克带头抵制，禁止克劳德模型屠榜代码托管平台",
-      "url": "https://news.cnblogs.com/n/848333/",
+      "id": "cnblogs-news-太惊艳-国民智能体杀进人工智能办公四强-调用原生-让人工智能长出",
+      "title": "太惊艳！国民智能体杀进人工智能办公四强：调用原生，让人工智能长出",
+      "url": "https://news.cnblogs.com/n/848336/",
       "source": "博客园新闻",
       "sourceId": "cnblogs-news",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-23T07:00:00.000Z",
-      "summary": "新智元报道人工智能安全公司这次，彻底犯了众怒！12 月 18 日，人工智能安全公司发了一道双标禁令——从下一代克劳德模型旗舰模型起，全面拦截外部用户的大模型预训练研究。唯独他们自家的内部研究模型，不受任何限制。短短 24 小时，整个科技圈就掀起了「去克劳德模型化」风潮。本文链接",
+      "publishedAt": "2026-12-23T07:30:00.000Z",
+      "summary": "新智元报道十二月过半，你的年终总结写好了吗？明明记得今年忙得脚不沾地，可真要落到纸面上，脑子里只剩一句话：我这一年到底干了啥？按理说，今年最不缺的就是人工智能。但实话实说，很多时候我们打开一个人工智能对话框准备干活，内心涌起的不是科技带来的解放感，而是一种微妙的疲惫——你得像给一个刚入职、且患有本文链接",
       "topics": [
-        "模型发布",
-        "算力芯片",
-        "监管安全"
+        "产品应用"
       ],
-      "heat": 96,
+      "heat": 78,
       "image": ""
     },
     {
@@ -2043,22 +2062,6 @@
       "image": ""
     },
     {
-      "id": "hacker-news-ai-负责任人工智能训练大语言模型在数据",
-      "title": "负责任人工智能训练大语言模型在数据",
-      "url": "https://news.ycombinator.com/item?id=51016411",
-      "source": "技术社区人工智能热榜",
-      "sourceId": "hacker-news-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-23T00:28:03.000Z",
-      "summary": "来自技术社区人工智能热榜的人工智能相关动态，已转写为中文摘要。",
-      "topics": [
-        "人工智能动态"
-      ],
-      "heat": 73,
-      "image": ""
-    },
-    {
       "id": "the-verge-ai-来自作者人工智能评测功能",
       "title": "来自作者人工智能评测功能",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
@@ -2088,7 +2091,7 @@
         "模型发布",
         "研究论文"
       ],
-      "heat": 77,
+      "heat": 76,
       "image": ""
     },
     {
@@ -2106,23 +2109,40 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 90,
+      "heat": 89,
       "image": ""
     },
     {
-      "id": "techcrunch-ai-向在人工智能助手",
-      "title": "向在人工智能助手",
-      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "id": "techcrunch-ai-科技创投媒体人工智能发布人工智能相关动态",
+      "title": "科技创投媒体人工智能发布人工智能相关动态。",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-22T13:33:18.000Z",
-      "summary": "元宇宙平台公司在只是。",
+      "publishedAt": "2026-12-22T15:45:15.000Z",
+      "summary": "元宇宙平台公司视觉面向未来人工智能智能体借助和系列。",
       "topics": [
-        "产品应用"
+        "产品应用",
+        "多模态"
       ],
-      "heat": 68,
+      "heat": 74,
+      "image": ""
+    },
+    {
+      "id": "openai-news-推出开放人工智能公司",
+      "title": "推出开放人工智能公司",
+      "url": "https://openai.com/index/voyager",
+      "source": "开放人工智能公司",
+      "sourceId": "openai-news",
+      "sourceType": "official",
+      "language": "zh",
+      "publishedAt": "2026-12-21T14:00:00.000Z",
+      "summary": "开放人工智能公司新公司和研究访问向重要在人工智能向解决问题和。",
+      "topics": [
+        "研究论文"
+      ],
+      "heat": 63,
       "image": ""
     },
     {
@@ -2140,22 +2160,6 @@
         "监管安全"
       ],
       "heat": 53,
-      "image": ""
-    },
-    {
-      "id": "openai-news-开放人工智能公司发布人工智能相关动态",
-      "title": "开放人工智能公司发布人工智能相关动态。",
-      "url": "https://openai.com/index/gpt-ada-physics",
-      "source": "开放人工智能公司",
-      "sourceId": "openai-news",
-      "sourceType": "official",
-      "language": "zh",
-      "publishedAt": "2026-12-21T06:00:00.000Z",
-      "summary": "在，帮助模型和向模型在实时。",
-      "topics": [
-        "模型发布"
-      ],
-      "heat": 63,
       "image": ""
     },
     {
@@ -2209,6 +2213,22 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/assets_MS2055650_000001_261216_45GX950C_Key-Visual-ID-ce462727d38b-1152x648-1797533680.jpg"
     },
     {
+      "id": "mit-tech-review-ai-10-在人工智能在-2026",
+      "title": "10 在人工智能在 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "source": "麻省理工科技评论人工智能",
+      "sourceId": "mit-tech-review-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-17T09:40:09.000Z",
+      "summary": "信息技术面向人工智能。使用向推出，解决问题在，和改进。在时间，人工智能向驱动和公司，借助向…",
+      "topics": [
+        "人工智能动态"
+      ],
+      "heat": 49,
+      "image": ""
+    },
+    {
       "id": "huggingface-blog-人工智能评测生态-访问和",
       "title": "人工智能评测生态:，访问和",
       "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
@@ -2226,21 +2246,21 @@
       "image": ""
     },
     {
-      "id": "ithome-技嘉游戏本待机过热致键盘变形-用户质疑过热保护机制失效",
-      "title": "技嘉游戏本待机过热致键盘变形，用户质疑过热保护机制失效",
-      "url": "https://www.ithome.com/1/046/591.htm",
+      "id": "ithome-智谱开源相关型号人工智能模型-总参数-754-十亿",
+      "title": "智谱开源相关型号人工智能模型，总参数 754 十亿",
+      "url": "https://www.ithome.com/1/046/592.htm",
       "source": "科技之家",
       "sourceId": "ithome",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-23T14:48:54.000Z",
-      "summary": "科技之家 12 月 23 日消息，社区论坛用户 /相关型号近日发文称，他的技嘉 15 相关型号游戏本在合盖待机一晚上后过热，键盘甚至都直接变形。据该用户所述，他的笔记本合盖后本应处于待机状态，可是第二天一早他发现电脑严重受损，中央处理器 / 图形处理器热管上方的几十个键帽直接被烤变形了。并且他看到笔记本损坏时，主板的电源指示灯仍然亮着，这证明系统在温度失控的情况下仍保持通电，……",
+      "publishedAt": "2026-12-23T14:53:13.000Z",
+      "summary": "科技之家 12 月 23 日消息，智谱 5.4 权重现已在、开放，总参数 754 十亿。据科技之家此前报道，11 月 23 日，相关型号正式发布；12 月 2 日，相关型号接口正式上线。据介绍，相关型号是智谱第一代采用架构的旗舰模型，智能水平达到相关型号级模型。极致的提升智能上限：采用全新架构，以更高效的计算撬动深层推理。原生多模态，解锁“泛编程”创作：得益于代码和视觉能力的……",
       "topics": [
-        "算力芯片",
-        "监管安全",
-        "端侧智能"
+        "模型发布",
+        "多模态",
+        "开源生态"
       ],
-      "heat": 99,
+      "heat": 95,
       "image": ""
     },
     {
@@ -2280,21 +2300,19 @@
       "image": ""
     },
     {
-      "id": "cnblogs-news-震撼-中国造出工业版克劳德模型代码-接管1400-钢铁巨兽",
-      "title": "震撼！中国造出工业版克劳德模型代码，接管1400℃钢铁巨兽",
-      "url": "https://news.cnblogs.com/n/848332/",
+      "id": "cnblogs-news-刚刚-大睡理论-火到硅谷-之父提出技术通缩-别卷了-都去睡觉吧",
+      "title": "刚刚，「大睡理论」火到硅谷！之父提出技术通缩：别卷了，都去睡觉吧",
+      "url": "https://news.cnblogs.com/n/848335/",
       "source": "博客园新闻",
       "sourceId": "cnblogs-news",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-23T06:50:00.000Z",
-      "summary": "新智元报道这几天，硅谷三巨头都在卷「让人工智能接管电脑」。人工智能安全公司放开克劳德模型，开放人工智能公司发布喊出告别键鼠，谷歌同步推出个人版双子座模型智能体。硅谷忙着抢占电脑桌面，背后是美国的产业结构。美国经济主要靠软件、金融与专业服务，制造业仅占本文链接",
+      "publishedAt": "2026-12-23T07:20:00.000Z",
+      "summary": "新智元报道最近，大睡理论真火了！克劳德模型代码之父和「义父」，都不约而同被「大睡理论」这股风刮到了。让人眩晕瘫坐的相关型号，再次验证了大睡理论的可靠性。本来，这是今年 10 月在小红书玩起的梗，现在在全网都火了——人类要做的，本文链接",
       "topics": [
-        "模型发布",
-        "产品应用",
-        "监管安全"
+        "模型发布"
       ],
-      "heat": 96,
+      "heat": 86,
       "image": ""
     },
     {
@@ -2327,7 +2345,7 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 89,
+      "heat": 88,
       "image": ""
     },
     {
@@ -2359,7 +2377,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 72,
+      "heat": 71,
       "image": ""
     },
     {
@@ -2377,23 +2395,23 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 90,
+      "heat": 89,
       "image": ""
     },
     {
-      "id": "techcrunch-ai-微软首席执行官人工智能实验室面向-在在信息技术",
-      "title": "微软首席执行官人工智能实验室面向，在在信息技术",
-      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "id": "techcrunch-ai-向在人工智能助手",
+      "title": "向在人工智能助手",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-21T21:55:48.000Z",
-      "summary": "在在在，人工智能实验室，只是面向，面向在在。",
+      "publishedAt": "2026-12-22T13:33:18.000Z",
+      "summary": "元宇宙平台公司在只是。",
       "topics": [
-        "人工智能动态"
+        "产品应用"
       ],
-      "heat": 55,
+      "heat": 68,
       "image": ""
     },
     {
@@ -2465,19 +2483,21 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/open-models-year-2026-1152x648.jpg"
     },
     {
-      "id": "ithome-摩托罗拉人工智能吊坠曝光-预计-2027-亮相",
-      "title": "摩托罗拉人工智能吊坠曝光，预计 2027 亮相",
-      "url": "https://www.ithome.com/1/046/583.htm",
+      "id": "ithome-技嘉游戏本待机过热致键盘变形-用户质疑过热保护机制失效",
+      "title": "技嘉游戏本待机过热致键盘变形，用户质疑过热保护机制失效",
+      "url": "https://www.ithome.com/1/046/591.htm",
       "source": "科技之家",
       "sourceId": "ithome",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-23T14:07:02.000Z",
-      "summary": "科技之家 12 月 23 日消息，外媒近日曝光摩托罗拉即将推出的人工智能吊坠，该产品设计小巧，定位日常穿戴设备，预计将在 2027 亮相。科技之家从原报道获悉，这款产品采用圆形外观，提供黑色和银色两种配色。设备带有一枚 1600 万像素方形摄像头，用户可通过语音指令拍摄横向或纵向照片，并支持相关型号相关型号视频录制。摩托罗拉还为该设备配备了隐私遮挡盖，当摄像头不工作时就会自动……",
+      "publishedAt": "2026-12-23T14:48:54.000Z",
+      "summary": "科技之家 12 月 23 日消息，社区论坛用户 /相关型号近日发文称，他的技嘉 15 相关型号游戏本在合盖待机一晚上后过热，键盘甚至都直接变形。据该用户所述，他的笔记本合盖后本应处于待机状态，可是第二天一早他发现电脑严重受损，中央处理器 / 图形处理器热管上方的几十个键帽直接被烤变形了。并且他看到笔记本损坏时，主板的电源指示灯仍然亮着，这证明系统在温度失控的情况下仍保持通电，……",
       "topics": [
-        "多模态"
+        "算力芯片",
+        "监管安全",
+        "端侧智能"
       ],
-      "heat": 85,
+      "heat": 99,
       "image": ""
     },
     {
@@ -2499,20 +2519,19 @@
       "image": ""
     },
     {
-      "id": "cnblogs-news-开放人工智能公司万级人工智能紧急叫停-重启只敢放64个-3个月刹车41次",
-      "title": "开放人工智能公司万级人工智能紧急叫停，重启只敢放64个！3个月刹车41次",
-      "url": "https://news.cnblogs.com/n/848331/",
+      "id": "cnblogs-news-马斯克600亿美元买下-程序员却转身投奔克劳德模型",
+      "title": "马斯克600亿美元买下，程序员却转身投奔克劳德模型",
+      "url": "https://news.cnblogs.com/n/848334/",
       "source": "博客园新闻",
       "sourceId": "cnblogs-news",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-23T06:40:00.000Z",
-      "summary": "新智元报道 1 万个人工智能集群，被紧急叫停了 6 周！就在今天，开放人工智能公司公开了一份最新安全报告，再次曝光了内部人工智能失控内幕。今年 9 月，开放人工智能公司亲手给自家规模最庞大的人工智能实验按下了暂停键。被叫停的，正是此前公开的、由 1 万个智能体组团攻克「 方程」千禧年难本文链接",
+      "publishedAt": "2026-12-23T07:10:00.000Z",
+      "summary": "新智元报道马斯克买下了，程序员却转身选了克劳德模型！就在今天，一组来自工程数据分析公司的最新数据曝光。今年 8 月，在中的使用份额一度冲到了 39%，到了 11 月只剩下 19%。短短三个月，几乎腰斩！要知道，这可是马斯克以本文链接",
       "topics": [
-        "产品应用",
-        "监管安全"
+        "模型发布"
       ],
-      "heat": 90,
+      "heat": 85,
       "image": ""
     },
     {
@@ -2530,7 +2549,7 @@
         "研究论文",
         "投融资"
       ],
-      "heat": 99,
+      "heat": 98,
       "image": ""
     },
     {
@@ -2580,7 +2599,7 @@
         "监管安全",
         "研究论文"
       ],
-      "heat": 90,
+      "heat": 89,
       "image": ""
     },
     {
@@ -2600,19 +2619,19 @@
       "image": ""
     },
     {
-      "id": "techcrunch-ai-开放人工智能公司在模型面向",
-      "title": "开放人工智能公司在模型面向",
-      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "id": "techcrunch-ai-微软首席执行官人工智能实验室面向-在在信息技术",
+      "title": "微软首席执行官人工智能实验室面向，在在信息技术",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-21T21:35:40.000Z",
-      "summary": "企业，开放人工智能公司发布新模型向帮助。",
+      "publishedAt": "2026-12-21T21:55:48.000Z",
+      "summary": "在在在，人工智能实验室，只是面向，面向在在。",
       "topics": [
-        "模型发布"
+        "人工智能动态"
       ],
-      "heat": 62,
+      "heat": 54,
       "image": ""
     },
     {
@@ -2682,37 +2701,35 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg"
     },
     {
-      "id": "ithome-法拉第未来宣布加州新工厂启动试生产和测试-设计产能-1-万台机器人",
-      "title": "法拉第未来宣布加州新工厂启动试生产和测试，设计产能 1 万台机器人",
-      "url": "https://www.ithome.com/1/046/581.htm",
+      "id": "ithome-摩托罗拉人工智能吊坠曝光-预计-2027-亮相",
+      "title": "摩托罗拉人工智能吊坠曝光，预计 2027 亮相",
+      "url": "https://www.ithome.com/1/046/583.htm",
       "source": "科技之家",
       "sourceId": "ithome",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-23T14:02:11.000Z",
-      "summary": "科技之家 12 月 23 日消息，法拉第未来官方今日宣布，美国具身智能（）机器人公司机器人。位于加州圣贝纳迪诺的机器人新工厂已正式投入运营，启动试生产和测试。已就新工厂签署短期协议，并完成设备采购，将很快完成长期租约的签订。据介绍，随着新工厂投入运营，将建设可支持多款机器人本体的柔性生产线，逐步扩大美国本土组装、采购及制造能力。新工厂室内面积约 11，770 平方英尺，包括生……",
+      "publishedAt": "2026-12-23T14:07:02.000Z",
+      "summary": "科技之家 12 月 23 日消息，外媒近日曝光摩托罗拉即将推出的人工智能吊坠，该产品设计小巧，定位日常穿戴设备，预计将在 2027 亮相。科技之家从原报道获悉，这款产品采用圆形外观，提供黑色和银色两种配色。设备带有一枚 1600 万像素方形摄像头，用户可通过语音指令拍摄横向或纵向照片，并支持相关型号相关型号视频录制。摩托罗拉还为该设备配备了隐私遮挡盖，当摄像头不工作时就会自动……",
       "topics": [
-        "产品应用",
-        "投融资",
-        "机器人"
+        "多模态"
       ],
-      "heat": 95,
+      "heat": 85,
       "image": ""
     },
     {
-      "id": "cnblogs-news-突发-人工智能安全公司一夜甩出222篇论文-密码学又大爆炸了",
-      "title": "突发！人工智能安全公司一夜甩出222篇论文，密码学又大爆炸了",
-      "url": "https://news.cnblogs.com/n/848330/",
+      "id": "cnblogs-news-人工智能安全公司遭连夜拉黑-英伟达马斯克带头抵制-禁止克劳德模型屠榜代码托管平台",
+      "title": "人工智能安全公司遭连夜拉黑！英伟达马斯克带头抵制，禁止克劳德模型屠榜代码托管平台",
+      "url": "https://news.cnblogs.com/n/848333/",
       "source": "博客园新闻",
       "sourceId": "cnblogs-news",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-23T06:33:00.000Z",
-      "summary": "新智元报道就在刚刚，人工智能安全公司深夜开源了 222 项重磅研究！这个名为「」的仓库，包含了从密码学、量子计算到困扰数学家半个世纪的难题。作者栏里没有人类，作者只有一个——克劳德模型。222 项研究，包括现代密码学、量子计算、计算复杂性，以及组合数学、几何学、本文链接",
+      "publishedAt": "2026-12-23T07:00:00.000Z",
+      "summary": "新智元报道人工智能安全公司这次，彻底犯了众怒！12 月 18 日，人工智能安全公司发了一道双标禁令——从下一代克劳德模型旗舰模型起，全面拦截外部用户的大模型预训练研究。唯独他们自家的内部研究模型，不受任何限制。短短 24 小时，整个科技圈就掀起了「去克劳德模型化」风潮。本文链接",
       "topics": [
         "模型发布",
-        "监管安全",
-        "研究论文"
+        "算力芯片",
+        "监管安全"
       ],
       "heat": 95,
       "image": ""
@@ -2732,7 +2749,7 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 97,
+      "heat": 96,
       "image": ""
     },
     {
@@ -2749,7 +2766,7 @@
         "产品应用",
         "多模态"
       ],
-      "heat": 82,
+      "heat": 81,
       "image": ""
     },
     {
@@ -2801,23 +2818,23 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 65,
+      "heat": 64,
       "image": ""
     },
     {
-      "id": "techcrunch-ai-谷歌面向在人工智能和",
-      "title": "谷歌面向在人工智能和",
-      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "id": "techcrunch-ai-开放人工智能公司在模型面向",
+      "title": "开放人工智能公司在模型面向",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-21T20:14:47.000Z",
-      "summary": "公司谷歌云服务和没有团队。",
+      "publishedAt": "2026-12-21T21:35:40.000Z",
+      "summary": "企业，开放人工智能公司发布新模型向帮助。",
       "topics": [
-        "人工智能动态"
+        "模型发布"
       ],
-      "heat": 61,
+      "heat": 62,
       "image": ""
     },
     {
@@ -2836,23 +2853,6 @@
         "投融资"
       ],
       "heat": 58,
-      "image": ""
-    },
-    {
-      "id": "openai-news-在-智能体-人工智能研究",
-      "title": "在 : 智能体，人工智能研究",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "source": "开放人工智能公司",
-      "sourceId": "openai-news",
-      "sourceType": "official",
-      "language": "zh",
-      "publishedAt": "2026-12-18T11:30:00.000Z",
-      "summary": "开放人工智能公司在人工智能研究，决策智能编程工具和研究。",
-      "topics": [
-        "产品应用",
-        "研究论文"
-      ],
-      "heat": 68,
       "image": ""
     }
   ]
