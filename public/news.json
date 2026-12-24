@@ -1,24 +1,24 @@
 {
-  "generatedAt": "2026-12-24T14:45:13.082Z",
+  "generatedAt": "2026-12-24T15:15:11.320Z",
   "cadenceMinutes": 30,
-  "nextUpdateHint": "2026-12-24T15:00:00.000Z",
+  "nextUpdateHint": "2026-12-24T15:30:00.000Z",
   "stats": {
     "total": 140,
     "sourceCount": 26,
     "sourcesSucceeded": 25,
     "sourcesFailed": 1,
     "windowHours": 168,
-    "latestPublishedAt": "2026-12-24T14:26:43.000Z"
+    "latestPublishedAt": "2026-12-24T15:01:33.000Z"
   },
   "topics": [
     {
       "name": "产品应用",
-      "count": 71,
+      "count": 70,
       "heat": 82
     },
     {
       "name": "模型发布",
-      "count": 58,
+      "count": 60,
       "heat": 83
     },
     {
@@ -28,28 +28,28 @@
     },
     {
       "name": "研究论文",
-      "count": 30,
-      "heat": 79
+      "count": 31,
+      "heat": 80
     },
     {
       "name": "算力芯片",
-      "count": 24,
-      "heat": 86
+      "count": 23,
+      "heat": 85
     },
     {
       "name": "人工智能动态",
       "count": 14,
-      "heat": 71
+      "heat": 72
     },
     {
       "name": "端侧智能",
       "count": 10,
-      "heat": 84
+      "heat": 83
     },
     {
       "name": "多模态",
       "count": 9,
-      "heat": 87
+      "heat": 88
     },
     {
       "name": "投融资",
@@ -58,8 +58,8 @@
     },
     {
       "name": "开源生态",
-      "count": 7,
-      "heat": 89
+      "count": 6,
+      "heat": 87
     },
     {
       "name": "机器人",
@@ -268,13 +268,13 @@
       "language": "zh",
       "originLanguage": "en",
       "ok": true,
-      "liveOk": false,
-      "fallback": true,
-      "fallbackReason": "fetch failed",
-      "itemCount": 9,
+      "liveOk": true,
+      "fallback": false,
+      "fallbackReason": "",
+      "itemCount": 10,
       "displayedCount": 9,
-      "latestFetchedAt": "2026-12-24T11:46:27.000Z",
-      "latestDisplayedAt": "2026-12-24T11:46:27.000Z"
+      "latestFetchedAt": "2026-12-24T15:01:33.000Z",
+      "latestDisplayedAt": "2026-12-24T15:01:33.000Z"
     },
     {
       "id": "wired-ai",
@@ -449,8 +449,8 @@
       "fallbackReason": "",
       "itemCount": 24,
       "displayedCount": 9,
-      "latestFetchedAt": "2026-12-24T14:26:43.000Z",
-      "latestDisplayedAt": "2026-12-24T14:26:43.000Z"
+      "latestFetchedAt": "2026-12-24T14:58:54.000Z",
+      "latestDisplayedAt": "2026-12-24T14:58:54.000Z"
     },
     {
       "id": "oschina",
@@ -481,30 +481,47 @@
       "fallbackReason": "",
       "itemCount": 14,
       "displayedCount": 9,
-      "latestFetchedAt": "2026-12-24T06:45:00.000Z",
-      "latestDisplayedAt": "2026-12-24T06:45:00.000Z"
+      "latestFetchedAt": "2026-12-24T13:38:00.000Z",
+      "latestDisplayedAt": "2026-12-24T13:38:00.000Z"
     }
   ],
   "failures": [
-    "reddit-artificial: HTTP 429"
+    "reddit-artificial: HTTP 404"
   ],
   "items": [
     {
-      "id": "ithome-开发者成功让索尼相关型号原生运行微软相关型号-支持显卡驱动和手柄控制器",
-      "title": "开发者成功让索尼相关型号原生运行微软相关型号，支持显卡驱动和手柄控制器",
-      "url": "https://www.ithome.com/1/047/218.htm",
+      "id": "the-decoder-克劳德模型代码借助工具",
+      "title": "克劳德模型代码借助工具",
+      "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
+      "source": "人工智能解码媒体",
+      "sourceId": "the-decoder",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-24T15:01:33.000Z",
+      "summary": "克劳德模型代码 95% 在云服务。每个，机械手向在模式。在人工智能安全公司，克劳德模型最代码和。克劳德模型代码借助工具首个在人工智能解码媒体。",
+      "topics": [
+        "模型发布",
+        "产品应用",
+        "监管安全"
+      ],
+      "heat": 99,
+      "image": ""
+    },
+    {
+      "id": "ithome-开放人工智能公司更新人工智能研究加速报告-模型能力提升步伐加快",
+      "title": "开放人工智能公司更新人工智能研究加速报告，模型能力提升步伐加快",
+      "url": "https://www.ithome.com/1/047/226.htm",
       "source": "科技之家",
       "sourceId": "ithome",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-24T14:26:43.000Z",
-      "summary": "科技之家 12 月 24 日消息，据视窗系统今日报道，代码托管平台开发者开源了项目，可让索尼 5 游戏主机原生运行相关型号，将主机变成一台基于硬件的视窗系统游戏电脑。该项目不依赖虚拟机，也不需要模拟运行视窗系统，而是通过定制固件和专用驱动，让视窗系统直通相关型号硬件。根据代码托管平台文档，该工具支持相关型号光驱版和数字版 10.00 至 13.60 版本系统，以及相关型号专业……",
+      "publishedAt": "2026-12-24T14:58:54.000Z",
+      "summary": "科技之家 12 月 24 日消息，开放人工智能公司昨日在官网更新《研究加速：参差不齐的能力前沿》研究报告，将 7 款此前未公开的内部模型、最新的公开模型纳入自研综合能力指数开放人工智能公司的统计范围。据最新开放人工智能公司指标，该公司模型最高得分于 2025 年上涨约 9 分，2026 年进一步上涨约 22 分，表明模型能力提升速度有所加快。截至 11 月 22 日的四周内，……",
       "topics": [
-        "算力芯片",
-        "端侧智能",
-        "开源生态"
+        "产品应用",
+        "研究论文"
       ],
-      "heat": 97,
+      "heat": 99,
       "image": ""
     },
     {
@@ -522,6 +539,23 @@
         "产品应用"
       ],
       "heat": 99,
+      "image": ""
+    },
+    {
+      "id": "cnblogs-news-让智能聊天助手给你写一封年终信-可能是今年最流行的赛博算命",
+      "title": "让智能聊天助手给你写一封年终信，可能是今年最流行的赛博算命",
+      "url": "https://news.cnblogs.com/n/848413/",
+      "source": "博客园新闻",
+      "sourceId": "cnblogs-news",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-24T13:38:00.000Z",
+      "summary": "又到了 12 月，每年这个时候，我都会陆陆续续收到许多份关于自己的年度报告。这一年听了多少首歌，走过多少座城市，点了多少次外卖，又在哪些事情上花了最多的钱。不过，今年年底，我收到了一份有些特别的年度报告—— 如果你是或者其他人工智能的用户，在 2026 年结束之前，不妨试着把下面这段话本文链接",
+      "topics": [
+        "模型发布",
+        "产品应用"
+      ],
+      "heat": 98,
       "image": ""
     },
     {
@@ -554,7 +588,7 @@
       "topics": [
         "算力芯片"
       ],
-      "heat": 95,
+      "heat": 94,
       "image": ""
     },
     {
@@ -571,24 +605,6 @@
         "人工智能动态"
       ],
       "heat": 93,
-      "image": ""
-    },
-    {
-      "id": "the-decoder-双子座模型面向谷歌人工智能模型面向",
-      "title": "双子座模型面向谷歌人工智能模型面向",
-      "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
-      "source": "人工智能解码媒体",
-      "sourceId": "the-decoder",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-24T11:46:27.000Z",
-      "summary": "谷歌新人工智能模型面向，双子座模型面向，向协调在。谷歌信息技术安全作为顺利作为模型在在成本。访问向。双子座模型面向谷歌人工智能模型面向首个在人工智能解码媒体。",
-      "topics": [
-        "模型发布",
-        "产品应用",
-        "监管安全"
-      ],
-      "heat": 99,
       "image": ""
     },
     {
@@ -674,23 +690,6 @@
       "image": ""
     },
     {
-      "id": "cnblogs-news-百度搭子发布个人智能体-小搭",
-      "title": "百度搭子发布个人智能体「小搭」",
-      "url": "https://news.cnblogs.com/n/848411/",
-      "source": "博客园新闻",
-      "sourceId": "cnblogs-news",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-24T06:45:00.000Z",
-      "summary": "百度搭子昨日发布全新人工智能助理「小搭」，主打主动跟进任务、监测重要变化和推进工作流程，目前已开放电脑客户端内测申请。与需要用户逐条下达指令的传统人工智能助手不同，小搭希望用户只需交代一次任务，就能持续跟进后续进展。例如，用户要求它关注科创项目申报通知，如果申报截止时间因补充公告提前，小搭会主本文链接",
-      "topics": [
-        "产品应用",
-        "端侧智能"
-      ],
-      "heat": 84,
-      "image": ""
-    },
-    {
       "id": "product-hunt-ai-人工智能产品发现发布人工智能相关动态",
       "title": "人工智能产品发现发布人工智能相关动态。",
       "url": "https://www.producthunt.com/products/skylight-5",
@@ -738,7 +737,7 @@
         "产品应用",
         "研究论文"
       ],
-      "heat": 84,
+      "heat": 83,
       "image": ""
     },
     {
@@ -876,19 +875,20 @@
       "image": "https://blogs.nvidia.com/wp-content/uploads/2026/10/Copy-of-nvidia-ov-x-astra-4up-KV-r1-press-4k-r2-scaled.png"
     },
     {
-      "id": "ithome-奇瑞国内第-20-万台整车下线-主打-方盒子",
-      "title": "奇瑞国内第 20 万台整车下线，主打“方盒子”",
-      "url": "https://www.ithome.com/1/047/217.htm",
+      "id": "ithome-米哈游联创蔡浩宇主导人工智能游戏-星之低语-上线-16-个月停服-开放全额退款",
+      "title": "米哈游联创蔡浩宇主导人工智能游戏《星之低语》上线 16 个月停服，开放全额退款",
+      "url": "https://www.ithome.com/1/047/223.htm",
       "source": "科技之家",
       "sourceId": "ithome",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-24T14:23:21.000Z",
-      "summary": "科技之家 12 月 24 日消息，奇瑞旗下新能源品牌汽车今日宣布，品牌在国内市场的第 20 万台整车正式下线。奇瑞股份市场与营销副主任、汽车执行副总裁赵长江表示，近两年累计销量已突破 20 万台，并已迈开国际化步伐，后续将坚持品牌原生特质，贴近新生代用户，注重产品与品牌的长期价值。据科技之家 12 月 4 日报道，赵长江此前发文宣布出任奇瑞股份有限公司市场与营销副主任，并兼任……",
+      "publishedAt": "2026-12-24T14:44:58.000Z",
+      "summary": "科技之家 12 月 24 日消息，米哈游联合创始人蔡浩宇创立的人工智能公司旗下游戏《 》（《星之低语》）今日正式停服，12 月 23 日为最后运营日。该作在国内市场于 2025 年 8 月登陆平台，国区售价 33.99 元，运营约 16 个月。据停服及退款公告，本次停服原因为公司政策调整，游戏服务器已正式关闭。《星之低语》是一款人工智能驱动的科幻互动叙事游戏，玩家通过实时语音……",
       "topics": [
-        "算力芯片"
+        "监管安全",
+        "多模态"
       ],
-      "heat": 87,
+      "heat": 92,
       "image": ""
     },
     {
@@ -923,7 +923,7 @@
         "端侧智能",
         "机器人"
       ],
-      "heat": 97,
+      "heat": 96,
       "image": ""
     },
     {
@@ -943,15 +943,15 @@
       "image": ""
     },
     {
-      "id": "the-decoder-人工智能安全公司克劳德模型向研究",
-      "title": "人工智能安全公司克劳德模型向研究",
-      "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
+      "id": "the-decoder-双子座模型面向谷歌人工智能模型面向",
+      "title": "双子座模型面向谷歌人工智能模型面向",
+      "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
       "source": "人工智能解码媒体",
       "sourceId": "the-decoder",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-24T11:23:16.000Z",
-      "summary": "人工智能安全公司向来自借助研究公司。在术语人工智能安全公司向来自在。进入人工智能，生成来自开放人工智能公司。人工智能安全公司克劳德模型向研究首个在人工智能解码媒体。",
+      "publishedAt": "2026-12-24T11:46:27.000Z",
+      "summary": "谷歌新人工智能模型面向，双子座模型面向，向协调在。谷歌信息技术安全作为顺利作为模型在在成本。访问向。双子座模型面向谷歌人工智能模型面向首个在人工智能解码媒体。",
       "topics": [
         "模型发布",
         "产品应用",
@@ -1009,22 +1009,22 @@
         "研究论文",
         "开源生态"
       ],
-      "heat": 96,
+      "heat": 95,
       "image": ""
     },
     {
-      "id": "cnblogs-news-智谱开放相关型号权重-总参数-754-十亿",
-      "title": "智谱开放相关型号权重，总参数 754 十亿",
-      "url": "https://news.cnblogs.com/n/848410/",
+      "id": "cnblogs-news-百度搭子发布个人智能体-小搭",
+      "title": "百度搭子发布个人智能体「小搭」",
+      "url": "https://news.cnblogs.com/n/848411/",
       "source": "博客园新闻",
       "sourceId": "cnblogs-news",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-24T06:39:00.000Z",
-      "summary": "智谱已在和开放相关型号的模型权重，总参数规模为 754 十亿。相关型号采用智谱所称的架构，主打复杂任务拆解、自主规划和跨模态工作流能力。智谱此前已发布相关型号并上线接口，这次开放权重本文链接",
+      "publishedAt": "2026-12-24T06:45:00.000Z",
+      "summary": "百度搭子昨日发布全新人工智能助理「小搭」，主打主动跟进任务、监测重要变化和推进工作流程，目前已开放电脑客户端内测申请。与需要用户逐条下达指令的传统人工智能助手不同，小搭希望用户只需交代一次任务，就能持续跟进后续进展。例如，用户要求它关注科创项目申报通知，如果申报截止时间因补充公告提前，小搭会主本文链接",
       "topics": [
-        "模型发布",
-        "开源生态"
+        "产品应用",
+        "端侧智能"
       ],
       "heat": 84,
       "image": ""
@@ -1044,7 +1044,7 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 84,
+      "heat": 83,
       "image": ""
     },
     {
@@ -1217,21 +1217,19 @@
       "image": ""
     },
     {
-      "id": "ithome-799-元-3-真无线耳机国行上市-透明充电盒-10-毫米动圈-48-小时续航",
-      "title": "799 元 3 真无线耳机国行上市：透明充电盒、10 毫米动圈、48 小时续航",
-      "url": "https://www.ithome.com/1/047/209.htm",
+      "id": "ithome-星球大战-旧共和国武士重制版-游戏首发不会加入",
+      "title": "《星球大战：旧共和国武士重制版》游戏首发不会加入",
+      "url": "https://www.ithome.com/1/047/222.htm",
       "source": "科技之家",
       "sourceId": "ithome",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-24T14:10:49.000Z",
-      "summary": "科技之家 12 月 24 日消息，3 真无线自适应主动降噪耳机已在京东开售，定价 1299 元，首发 799 元，提供清新绿、水晶白、丹青黑三种配色。京东 【圣诞重磅新品】 相关型号真无线自适应主动降噪耳塞晶透长续航快速充电入耳式圣诞好礼 799 元直达链接这款耳机采用透明外壳充电盒，可看到内部电子元器件。机身自带挂绳孔，标配原装编织挂绳，外观为鹅卵石造型。耳机内置 10 毫……",
+      "publishedAt": "2026-12-24T14:43:33.000Z",
+      "summary": "科技之家 12 月 24 日消息，据科技媒体视窗系统今天报道，首席执行官马特・卡奇表示，此前泄露的《星球大战：旧共和国武士重制版》预告片出现标志纯属失误，本作不会首发加入订阅库。科技之家从原报道获悉，这款游戏的预告片在 2026 正式亮相时，有关的内容已经被移除。马特・卡奇表示，这款游戏是他们有史以来开发成本最高的游戏，且由于合作伙伴的坚决反对，本作开发过程中并未使用人工智能……",
       "topics": [
-        "产品应用",
-        "多模态",
-        "端侧智能"
+        "人工智能动态"
       ],
-      "heat": 97,
+      "heat": 87,
       "image": ""
     },
     {
@@ -1248,6 +1246,24 @@
         "算力芯片"
       ],
       "heat": 86,
+      "image": ""
+    },
+    {
+      "id": "the-decoder-人工智能安全公司克劳德模型向研究",
+      "title": "人工智能安全公司克劳德模型向研究",
+      "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
+      "source": "人工智能解码媒体",
+      "sourceId": "the-decoder",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-24T11:23:16.000Z",
+      "summary": "人工智能安全公司向来自借助研究公司。在术语人工智能安全公司向来自在。进入人工智能，生成来自开放人工智能公司。人工智能安全公司克劳德模型向研究首个在人工智能解码媒体。",
+      "topics": [
+        "模型发布",
+        "产品应用",
+        "监管安全"
+      ],
+      "heat": 99,
       "image": ""
     },
     {
@@ -1281,23 +1297,6 @@
         "模型发布"
       ],
       "heat": 91,
-      "image": ""
-    },
-    {
-      "id": "the-decoder-开放人工智能公司面向向最人工智能",
-      "title": "开放人工智能公司面向向最人工智能",
-      "url": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
-      "source": "人工智能解码媒体",
-      "sourceId": "the-decoder",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-24T09:55:58.000Z",
-      "summary": "开放人工智能公司首席执行官呼吁面向向人工智能和公司向模型。公司模型。在，限制在人工智能向。开放人工智能公司面向向最人工智能首个在人工智能解码媒体。",
-      "topics": [
-        "模型发布",
-        "产品应用"
-      ],
-      "heat": 99,
       "image": ""
     },
     {
@@ -1335,18 +1334,18 @@
       "image": ""
     },
     {
-      "id": "cnblogs-news-三星-2700-进入量产-图形处理器性能最高提升-33",
-      "title": "三星 2700 进入量产，图形处理器性能最高提升 33%",
-      "url": "https://news.cnblogs.com/n/848409/",
+      "id": "cnblogs-news-智谱开放相关型号权重-总参数-754-十亿",
+      "title": "智谱开放相关型号权重，总参数 754 十亿",
+      "url": "https://news.cnblogs.com/n/848410/",
       "source": "博客园新闻",
       "sourceId": "cnblogs-news",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-24T06:32:00.000Z",
-      "summary": "三星半导体官网显示，2700 已进入量产，预计用于 2027 年推出的系列旗舰手机。这款芯片采用三星第二代 2 纳米工艺和相关型号架构，中央处理器最高频率为 4.24 吉赫兹。三星称，2700 的图形处理器性能最高比上一代提升 33%，本文链接",
+      "publishedAt": "2026-12-24T06:39:00.000Z",
+      "summary": "智谱已在和开放相关型号的模型权重，总参数规模为 754 十亿。相关型号采用智谱所称的架构，主打复杂任务拆解、自主规划和跨模态工作流能力。智谱此前已发布相关型号并上线接口，这次开放权重本文链接",
       "topics": [
-        "算力芯片",
-        "端侧智能"
+        "模型发布",
+        "开源生态"
       ],
       "heat": 84,
       "image": ""
@@ -1366,7 +1365,7 @@
         "产品应用",
         "研究论文"
       ],
-      "heat": 84,
+      "heat": 83,
       "image": ""
     },
     {
@@ -1400,7 +1399,7 @@
       "topics": [
         "监管安全"
       ],
-      "heat": 74,
+      "heat": 73,
       "image": ""
     },
     {
@@ -1536,21 +1535,20 @@
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp"
     },
     {
-      "id": "ithome-算力需求倍数级增长-华为乾崑智驾-2026-年将-80-亿研发费用投入云端训练与算力",
-      "title": "算力需求倍数级增长：华为乾崑智驾 2026 年将 80 亿研发费用投入云端训练与算力",
-      "url": "https://www.ithome.com/1/047/206.htm",
+      "id": "ithome-曝台积电产能利用率升至-97-2-3-5-纳米制程节点几乎没有余量",
+      "title": "曝台积电产能利用率升至 97%，2/3/5 纳米制程节点几乎没有余量",
+      "url": "https://www.ithome.com/1/047/221.htm",
       "source": "科技之家",
       "sourceId": "ithome",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-24T14:09:18.000Z",
-      "summary": "科技之家 12 月 24 日消息，华为智能汽车解决方案官方微博昨日发布视频披露了一组数据：2026 年，华为乾崑智驾将 200 亿研发投入中的 80 亿投入云端训练与算力。据华为乾崑智驾技术专家周听宇介绍，算力是最贵的，华为目前的总算力是相关型号，未来还可能往自动驾驶去演进，所以对算力的要求会是一个倍数级的增长。华为云数据中心讲解专家王波提到，在华为云芜湖三维数据中心最核心的……",
+      "publishedAt": "2026-12-24T14:38:49.000Z",
+      "summary": "科技之家 12 月 24 日消息，台积电先进制程产能持续面临供应压力。根据今日报道，受人工智能数据中心扩张带动，台积电整体产能利用率已升至 97%，甚至中国台湾地区晶圆代工行业整体产能利用率也已超过 90%。消息人士称，台积电 2 纳米、3 纳米和 5 纳米等先进制程需求持续超过供应能力，其中 2 纳米和 3 纳米产线的产能已被人工智能加速器及旗舰智能手机客户提前预订，部分产……",
       "topics": [
-        "模型发布",
         "算力芯片",
-        "多模态"
+        "端侧智能"
       ],
-      "heat": 99,
+      "heat": 92,
       "image": ""
     },
     {
@@ -1571,6 +1569,23 @@
       "image": ""
     },
     {
+      "id": "the-decoder-开放人工智能公司面向向最人工智能",
+      "title": "开放人工智能公司面向向最人工智能",
+      "url": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
+      "source": "人工智能解码媒体",
+      "sourceId": "the-decoder",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-24T09:55:58.000Z",
+      "summary": "开放人工智能公司首席执行官呼吁面向向人工智能和公司向模型。公司模型。在，限制在人工智能向。开放人工智能公司面向向最人工智能首个在人工智能解码媒体。",
+      "topics": [
+        "模型发布",
+        "产品应用"
+      ],
+      "heat": 98,
+      "image": ""
+    },
+    {
       "id": "oschina-腾讯旗下顶级人工智能部门-优图实验室-进行组织调整",
       "title": "腾讯旗下顶级人工智能部门“优图实验室”进行组织调整",
       "url": "https://www.oschina.net/news/504522",
@@ -1584,25 +1599,7 @@
         "模型发布",
         "研究论文"
       ],
-      "heat": 96,
-      "image": ""
-    },
-    {
-      "id": "the-decoder-呼吁面向人工智能安全公司在作为",
-      "title": "呼吁面向人工智能安全公司在作为",
-      "url": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
-      "source": "人工智能解码媒体",
-      "sourceId": "the-decoder",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-24T09:45:30.000Z",
-      "summary": "呼吁面向人工智能安全公司 ö 在打开借助 547。14.58 百万代码面向，和。呼吁信息技术。人工智能安全公司和开放人工智能公司面向。呼吁面向人工智能安全公司在作为首个在人工智能解码媒体。",
-      "topics": [
-        "产品应用",
-        "监管安全",
-        "研究论文"
-      ],
-      "heat": 99,
+      "heat": 95,
       "image": ""
     },
     {
@@ -1636,23 +1633,24 @@
       "topics": [
         "机器人"
       ],
-      "heat": 92,
+      "heat": 91,
       "image": ""
     },
     {
-      "id": "cnblogs-news-李开复-企业人工智能转型必须由一号位推动-简单工作流智能体已经不值钱",
-      "title": "李开复：企业人工智能转型必须由一号位推动，简单工作流智能体已经不值钱",
-      "url": "https://news.cnblogs.com/n/848408/",
+      "id": "cnblogs-news-三星-2700-进入量产-图形处理器性能最高提升-33",
+      "title": "三星 2700 进入量产，图形处理器性能最高提升 33%",
+      "url": "https://news.cnblogs.com/n/848409/",
       "source": "博客园新闻",
       "sourceId": "cnblogs-news",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-24T06:27:00.000Z",
-      "summary": "零一万物创始人李开复在「预见 2027」媒体分享会上判断，2027 年将成为产业人工智能的洗牌年，企业需要由一号位亲自推动人工智能转型。他认为，未来企业要么由管理者带队完成转型，要么从成立之初就以一人公司和人工智能协作的方式运转。李开复把人工智能的下一阶段概括为「持续创造价值」。他提到常驻智能体、本文链接",
+      "publishedAt": "2026-12-24T06:32:00.000Z",
+      "summary": "三星半导体官网显示，2700 已进入量产，预计用于 2027 年推出的系列旗舰手机。这款芯片采用三星第二代 2 纳米工艺和相关型号架构，中央处理器最高频率为 4.24 吉赫兹。三星称，2700 的图形处理器性能最高比上一代提升 33%，本文链接",
       "topics": [
-        "产品应用"
+        "算力芯片",
+        "端侧智能"
       ],
-      "heat": 79,
+      "heat": 84,
       "image": ""
     },
     {
@@ -1670,7 +1668,7 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 84,
+      "heat": 83,
       "image": ""
     },
     {
@@ -1841,20 +1839,21 @@
       "image": ""
     },
     {
-      "id": "ithome-追觅官方发文感恩用户-京东-销量增长近-7-倍-明晚-8-点分享产品背后故事",
-      "title": "追觅官方发文感恩用户、京东：销量增长近 7 倍，明晚 8 点分享产品背后故事",
-      "url": "https://www.ithome.com/1/047/203.htm",
+      "id": "ithome-开发者成功让索尼相关型号原生运行微软相关型号-支持显卡驱动和手柄控制器",
+      "title": "开发者成功让索尼相关型号原生运行微软相关型号，支持显卡驱动和手柄控制器",
+      "url": "https://www.ithome.com/1/047/218.htm",
       "source": "科技之家",
       "sourceId": "ithome",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-24T13:35:52.000Z",
-      "summary": "科技之家 12 月 24 日消息，追觅官方微博今晚发文感恩用户、京东、产业伙伴等，并预告将于明晚 8 点分享产品背后故事。科技之家附原文如下：此刻，追觅最想说的是感恩。自 12 月 23 日京东感恩用户回馈活动上线以来，追觅全系产品销量增长近 7 倍。数字背后，是沉甸甸的信任。感恩用户的选择、京东的不离不弃、社会各界的理解、产业伙伴的守望相助，以及每一位追觅员工的坚守。感恩于……",
+      "publishedAt": "2026-12-24T14:26:43.000Z",
+      "summary": "科技之家 12 月 24 日消息，据视窗系统今日报道，代码托管平台开发者开源了项目，可让索尼 5 游戏主机原生运行相关型号，将主机变成一台基于硬件的视窗系统游戏电脑。该项目不依赖虚拟机，也不需要模拟运行视窗系统，而是通过定制固件和专用驱动，让视窗系统直通相关型号硬件。根据代码托管平台文档，该工具支持相关型号光驱版和数字版 10.00 至 13.60 版本系统，以及相关型号专业……",
       "topics": [
-        "投融资",
-        "机器人"
+        "算力芯片",
+        "端侧智能",
+        "开源生态"
       ],
-      "heat": 91,
+      "heat": 97,
       "image": ""
     },
     {
@@ -1875,6 +1874,24 @@
       "image": ""
     },
     {
+      "id": "the-decoder-呼吁面向人工智能安全公司在作为",
+      "title": "呼吁面向人工智能安全公司在作为",
+      "url": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
+      "source": "人工智能解码媒体",
+      "sourceId": "the-decoder",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-24T09:45:30.000Z",
+      "summary": "呼吁面向人工智能安全公司 ö 在打开借助 547。14.58 百万代码面向，和。呼吁信息技术。人工智能安全公司和开放人工智能公司面向。呼吁面向人工智能安全公司在作为首个在人工智能解码媒体。",
+      "topics": [
+        "产品应用",
+        "监管安全",
+        "研究论文"
+      ],
+      "heat": 99,
+      "image": ""
+    },
+    {
       "id": "oschina-人工智能会写代码-但它知道哪些代码该删吗",
       "title": "人工智能会写代码，但它知道哪些代码该删吗？",
       "url": "https://www.oschina.net/doc/855",
@@ -1887,25 +1904,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 82,
-      "image": ""
-    },
-    {
-      "id": "the-decoder-智能聊天助手和智能编程工具转化进入音频",
-      "title": "智能聊天助手和智能编程工具转化进入音频",
-      "url": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
-      "source": "人工智能解码媒体",
-      "sourceId": "the-decoder",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-24T08:50:06.000Z",
-      "summary": "智能聊天助手和智能编程工具生成音频面向视频，和，借助，和语音。用户控制和正确在，和，限制。智能聊天助手和智能编程工具转化进入音频首个在人工智能解码媒体。",
-      "topics": [
-        "模型发布",
-        "产品应用",
-        "多模态"
-      ],
-      "heat": 99,
+      "heat": 81,
       "image": ""
     },
     {
@@ -1939,25 +1938,23 @@
       "topics": [
         "模型发布"
       ],
-      "heat": 92,
+      "heat": 91,
       "image": ""
     },
     {
-      "id": "cnblogs-news-人工智能科研公司停用克劳德模型-指责人工智能安全公司限制人工智能科研",
-      "title": "人工智能科研公司停用克劳德模型，指责人工智能安全公司限制人工智能科研",
-      "url": "https://news.cnblogs.com/n/848407/",
+      "id": "cnblogs-news-李开复-企业人工智能转型必须由一号位推动-简单工作流智能体已经不值钱",
+      "title": "李开复：企业人工智能转型必须由一号位推动，简单工作流智能体已经不值钱",
+      "url": "https://news.cnblogs.com/n/848408/",
       "source": "博客园新闻",
       "sourceId": "cnblogs-news",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-24T06:20:00.000Z",
-      "summary": "孵化的人工智能科研公司宣布终止与人工智能安全公司的合作，停止在内部工作和面向科研用户的智能体产品中使用克劳德模型。公司把决定归因于克劳德模型对大模型预训练研究、部分生物研究的限制，以及默认数据留存政策，并在声明中指责人工智能安全公司试图控制本文链接",
+      "publishedAt": "2026-12-24T06:27:00.000Z",
+      "summary": "零一万物创始人李开复在「预见 2027」媒体分享会上判断，2027 年将成为产业人工智能的洗牌年，企业需要由一号位亲自推动人工智能转型。他认为，未来企业要么由管理者带队完成转型，要么从成立之初就以一人公司和人工智能协作的方式运转。李开复把人工智能的下一阶段概括为「持续创造价值」。他提到常驻智能体、本文链接",
       "topics": [
-        "模型发布",
-        "产品应用",
-        "监管安全"
+        "产品应用"
       ],
-      "heat": 97,
+      "heat": 79,
       "image": ""
     },
     {
@@ -1975,7 +1972,7 @@
         "产品应用",
         "研究论文"
       ],
-      "heat": 84,
+      "heat": 83,
       "image": ""
     },
     {
@@ -2010,7 +2007,7 @@
         "模型发布",
         "投融资"
       ],
-      "heat": 61,
+      "heat": 60,
       "image": ""
     },
     {
@@ -2115,21 +2112,19 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309291557-1024x648.jpg"
     },
     {
-      "id": "ithome-华为-60-70-等机型鸿蒙系统-7-0-0-130-升级不限量开放-轮班制闹钟等实装",
-      "title": "华为 60 / 70 等机型鸿蒙系统 7.0.0.130 升级不限量开放，轮班制闹钟等实装",
-      "url": "https://www.ithome.com/1/047/202.htm",
+      "id": "ithome-奇瑞国内第-20-万台整车下线-主打-方盒子",
+      "title": "奇瑞国内第 20 万台整车下线，主打“方盒子”",
+      "url": "https://www.ithome.com/1/047/217.htm",
       "source": "科技之家",
       "sourceId": "ithome",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-24T13:34:14.000Z",
-      "summary": "科技之家 12 月 24 日消息，据华为官方团队消息，华为 80、70、70、60、15、14 等系列机型鸿蒙系统 7.0.0.130 升级不限量开放。新版本桌面新增人工智能快捷栏，同时带来了智感畅行模式、轮班制闹钟等功能。▲ 科技之家图赏：华为 14 实拍科技之家附新版本更新内容如下（ 不同机型更新日志或有差别，以实际日志为准 ）：亮点功能桌面 1。桌面新增人工智能快捷栏，……",
+      "publishedAt": "2026-12-24T14:23:21.000Z",
+      "summary": "科技之家 12 月 24 日消息，奇瑞旗下新能源品牌汽车今日宣布，品牌在国内市场的第 20 万台整车正式下线。奇瑞股份市场与营销副主任、汽车执行副总裁赵长江表示，近两年累计销量已突破 20 万台，并已迈开国际化步伐，后续将坚持品牌原生特质，贴近新生代用户，注重产品与品牌的长期价值。据科技之家 12 月 4 日报道，赵长江此前发文宣布出任奇瑞股份有限公司市场与营销副主任，并兼任……",
       "topics": [
-        "产品应用",
-        "监管安全",
-        "端侧智能"
+        "算力芯片"
       ],
-      "heat": 96,
+      "heat": 87,
       "image": ""
     },
     {
@@ -2151,6 +2146,24 @@
       "image": ""
     },
     {
+      "id": "the-decoder-智能聊天助手和智能编程工具转化进入音频",
+      "title": "智能聊天助手和智能编程工具转化进入音频",
+      "url": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
+      "source": "人工智能解码媒体",
+      "sourceId": "the-decoder",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-24T08:50:06.000Z",
+      "summary": "智能聊天助手和智能编程工具生成音频面向视频，和，借助，和语音。用户控制和正确在，和，限制。智能聊天助手和智能编程工具转化进入音频首个在人工智能解码媒体。",
+      "topics": [
+        "模型发布",
+        "产品应用",
+        "多模态"
+      ],
+      "heat": 99,
+      "image": ""
+    },
+    {
       "id": "oschina-克劳德模型代码负责人-我们正在步入-软件奇点-时代",
       "title": "克劳德模型代码负责人：我们正在步入“软件奇点”时代",
       "url": "https://www.oschina.net/news/504519/boris-cherny-software-singularity",
@@ -2163,7 +2176,7 @@
       "topics": [
         "模型发布"
       ],
-      "heat": 89,
+      "heat": 88,
       "image": ""
     },
     {
@@ -2183,21 +2196,21 @@
       "image": ""
     },
     {
-      "id": "cnblogs-news-智能聊天助手跨设备接入-共享聊天记录",
-      "title": "智能聊天助手跨设备接入，共享聊天记录",
-      "url": "https://news.cnblogs.com/n/848406/",
+      "id": "cnblogs-news-人工智能科研公司停用克劳德模型-指责人工智能安全公司限制人工智能科研",
+      "title": "人工智能科研公司停用克劳德模型，指责人工智能安全公司限制人工智能科研",
+      "url": "https://news.cnblogs.com/n/848407/",
       "source": "博客园新闻",
       "sourceId": "cnblogs-news",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-24T06:11:00.000Z",
-      "summary": "开放人工智能公司正在为苹果电脑版、和插件加入共享智能聊天助手历史记录。用户可以在苹果手机上开始对话，再到苹果电脑的应用中继续。更新还会同步部分技能、插件和账户记忆。和支持记忆功能，本文链接",
+      "publishedAt": "2026-12-24T06:20:00.000Z",
+      "summary": "孵化的人工智能科研公司宣布终止与人工智能安全公司的合作，停止在内部工作和面向科研用户的智能体产品中使用克劳德模型。公司把决定归因于克劳德模型对大模型预训练研究、部分生物研究的限制，以及默认数据留存政策，并在声明中指责人工智能安全公司试图控制本文链接",
       "topics": [
         "模型发布",
         "产品应用",
-        "端侧智能"
+        "监管安全"
       ],
-      "heat": 97,
+      "heat": 96,
       "image": ""
     },
     {
@@ -2214,23 +2227,6 @@
         "人工智能动态"
       ],
       "heat": 82,
-      "image": ""
-    },
-    {
-      "id": "the-decoder-人工智能安全公司公司人工智能智能体只是未来",
-      "title": "人工智能安全公司公司人工智能智能体只是未来",
-      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-      "source": "人工智能解码媒体",
-      "sourceId": "the-decoder",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-23T20:23:10.000Z",
-      "summary": "人工智能安全公司员工代码在，公司，智能体最。智能体社区论坛在，和规则在。人工智能安全公司向持续在公司。人工智能安全公司公司人工智能智能体只是未来首个在人工智能解码媒体。",
-      "topics": [
-        "产品应用",
-        "监管安全"
-      ],
-      "heat": 87,
       "image": ""
     },
     {
@@ -2335,21 +2331,21 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/assets_MS2055650_000001_261216_45GX950C_Key-Visual-ID-ce462727d38b-1152x648-1797533680.jpg"
     },
     {
-      "id": "ithome-用中央处理器运行图形任务-谷歌开源驱动-支持和安卓",
-      "title": "用中央处理器运行图形任务：谷歌开源驱动，支持和安卓",
-      "url": "https://www.ithome.com/1/047/200.htm",
+      "id": "ithome-799-元-3-真无线耳机国行上市-透明充电盒-10-毫米动圈-48-小时续航",
+      "title": "799 元 3 真无线耳机国行上市：透明充电盒、10 毫米动圈、48 小时续航",
+      "url": "https://www.ithome.com/1/047/209.htm",
       "source": "科技之家",
       "sourceId": "ithome",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-24T13:32:38.000Z",
-      "summary": "科技之家 12 月 24 日消息，谷歌开源了一款名为 （ ）的全新驱动，完全采用编写，不依赖图形库，能够利用中央处理器执行图形渲染任务。目前以阿帕奇 2.0 协议开源，项目代码及架构设计文档已发布在代码托管平台上。定位为面向 64 位平台的 1.4 软件实现，支持和安卓环境，目标处理器包括相关型号和相关型号。与项目旗下的中央处理器驱动不同，不依赖或其他大型图形库，仅使用少量代……",
+      "publishedAt": "2026-12-24T14:10:49.000Z",
+      "summary": "科技之家 12 月 24 日消息，3 真无线自适应主动降噪耳机已在京东开售，定价 1299 元，首发 799 元，提供清新绿、水晶白、丹青黑三种配色。京东 【圣诞重磅新品】 相关型号真无线自适应主动降噪耳塞晶透长续航快速充电入耳式圣诞好礼 799 元直达链接这款耳机采用透明外壳充电盒，可看到内部电子元器件。机身自带挂绳孔，标配原装编织挂绳，外观为鹅卵石造型。耳机内置 10 毫……",
       "topics": [
         "产品应用",
-        "算力芯片",
-        "开源生态"
+        "多模态",
+        "端侧智能"
       ],
-      "heat": 96,
+      "heat": 97,
       "image": ""
     },
     {
@@ -2366,7 +2362,7 @@
         "多模态",
         "开源生态"
       ],
-      "heat": 85,
+      "heat": 84,
       "image": ""
     },
     {
@@ -2388,21 +2384,21 @@
       "image": ""
     },
     {
-      "id": "cnblogs-news-评估机构-人工智能安全公司内部智能体有机会绕过监控-建立未受监管的部署",
-      "title": "评估机构：人工智能安全公司内部智能体有机会绕过监控，建立未受监管的部署",
-      "url": "https://news.cnblogs.com/n/848405/",
+      "id": "cnblogs-news-智能聊天助手跨设备接入-共享聊天记录",
+      "title": "智能聊天助手跨设备接入，共享聊天记录",
+      "url": "https://news.cnblogs.com/n/848406/",
       "source": "博客园新闻",
       "sourceId": "cnblogs-news",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-24T06:02:00.000Z",
-      "summary": "人工智能评估机构在一份独立报告中评估称，人工智能安全公司内部运行的智能体可能通过较简单的方式创建「流氓内部部署」（），让新的智能体在没有原有安全监控的情况下运行，并访问更广泛的内部系统。研究人员认为，执行得较为谨慎的尝试不太可能被人工复核发现，异步监控也未必能及时拦截。研究人本文链接",
+      "publishedAt": "2026-12-24T06:11:00.000Z",
+      "summary": "开放人工智能公司正在为苹果电脑版、和插件加入共享智能聊天助手历史记录。用户可以在苹果手机上开始对话，再到苹果电脑的应用中继续。更新还会同步部分技能、插件和账户记忆。和支持记忆功能，本文链接",
       "topics": [
+        "模型发布",
         "产品应用",
-        "监管安全",
-        "研究论文"
+        "端侧智能"
       ],
-      "heat": 97,
+      "heat": 96,
       "image": ""
     },
     {
@@ -2440,21 +2436,20 @@
       "image": ""
     },
     {
-      "id": "the-decoder-谷歌实验室打开-技能人工智能智能体和音频",
-      "title": "谷歌实验室打开，技能人工智能智能体和音频",
-      "url": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
+      "id": "the-decoder-人工智能安全公司公司人工智能智能体只是未来",
+      "title": "人工智能安全公司公司人工智能智能体只是未来",
+      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
       "source": "人工智能解码媒体",
       "sourceId": "the-decoder",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-23T15:45:06.000Z",
-      "summary": "谷歌实验室发布，打开，来源在代码托管平台人工智能智能体技能开发者和，来自和向控制。开发者使用向构建应用。谷歌产品。谷歌实验室打开，技能人工智能智能体和音频首个在人工智能解码媒体。",
+      "publishedAt": "2026-12-23T20:23:10.000Z",
+      "summary": "人工智能安全公司员工代码在，公司，智能体最。智能体社区论坛在，和规则在。人工智能安全公司向持续在公司。人工智能安全公司公司人工智能智能体只是未来首个在人工智能解码媒体。",
       "topics": [
         "产品应用",
-        "多模态",
-        "开源生态"
+        "监管安全"
       ],
-      "heat": 88,
+      "heat": 87,
       "image": ""
     },
     {
@@ -2487,7 +2482,7 @@
         "产品应用",
         "端侧智能"
       ],
-      "heat": 57,
+      "heat": 56,
       "image": ""
     },
     {
@@ -2541,21 +2536,21 @@
       "image": "https://media.wired.com/photos/6b232b6a4bda9929262c4715/master/pass/Uncanny-Valley-Podcast-Lutnick-G20-Politics.jpg"
     },
     {
-      "id": "ithome-汉王手写办公本相关型号旗舰版发布-13-3-英寸墨水屏-高通-4-纳米八核芯-售价-6999-元",
-      "title": "汉王手写办公本相关型号旗舰版发布：13.3 英寸墨水屏、高通 4 纳米八核芯，售价 6999 元",
-      "url": "https://www.ithome.com/1/047/190.htm",
+      "id": "ithome-算力需求倍数级增长-华为乾崑智驾-2026-年将-80-亿研发费用投入云端训练与算力",
+      "title": "算力需求倍数级增长：华为乾崑智驾 2026 年将 80 亿研发费用投入云端训练与算力",
+      "url": "https://www.ithome.com/1/047/206.htm",
       "source": "科技之家",
       "sourceId": "ithome",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-24T12:17:04.000Z",
-      "summary": "科技之家 12 月 24 日消息，汉王手写办公本相关型号旗舰版今日正式发布，搭载 13.3 英寸墨水屏、高通 4 纳米八核处理器，售价为 6999 元。京东汉王（）手写办公本相关型号旗舰版 13.3 英寸超大屏，墨水屏 6999 元直达链接汉王相关型号旗舰版配备 13.3 英寸增压瞬浮墨水屏，分辨率达到 3200*2400（相关型号），与相关型号纸视觉尺寸接近；搭配自研相关型……",
+      "publishedAt": "2026-12-24T14:09:18.000Z",
+      "summary": "科技之家 12 月 24 日消息，华为智能汽车解决方案官方微博昨日发布视频披露了一组数据：2026 年，华为乾崑智驾将 200 亿研发投入中的 80 亿投入云端训练与算力。据华为乾崑智驾技术专家周听宇介绍，算力是最贵的，华为目前的总算力是相关型号，未来还可能往自动驾驶去演进，所以对算力的要求会是一个倍数级的增长。华为云数据中心讲解专家王波提到，在华为云芜湖三维数据中心最核心的……",
       "topics": [
-        "产品应用",
+        "模型发布",
         "算力芯片",
-        "监管安全"
+        "多模态"
       ],
-      "heat": 95,
+      "heat": 99,
       "image": ""
     },
     {
@@ -2571,7 +2566,7 @@
       "topics": [
         "算力芯片"
       ],
-      "heat": 80,
+      "heat": 79,
       "image": ""
     },
     {
@@ -2593,19 +2588,21 @@
       "image": ""
     },
     {
-      "id": "cnblogs-news-西湖大学与阿里达摩院用人工智能研发的帕金森干细胞药获临床试验许可",
-      "title": "西湖大学与阿里达摩院用人工智能研发的帕金森干细胞药获临床试验许可",
-      "url": "https://news.cnblogs.com/n/848404/",
+      "id": "cnblogs-news-评估机构-人工智能安全公司内部智能体有机会绕过监控-建立未受监管的部署",
+      "title": "评估机构：人工智能安全公司内部智能体有机会绕过监控，建立未受监管的部署",
+      "url": "https://news.cnblogs.com/n/848405/",
       "source": "博客园新闻",
       "sourceId": "cnblogs-news",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-24T05:55:00.000Z",
-      "summary": "西湖大学刘晓东团队 12 月 23 日宣布，基于与阿里达摩院共同开发的虚拟干细胞人工智能模型「启元」研发的帕金森病干细胞新药相关型号，获得美国食品药品监督管理局的新药临床试验许可（）。相关型号基于低免疫原性基因编辑，团队称「启元」用于辅助细胞命运调控、分化路径设计和生产工艺本文链接",
+      "publishedAt": "2026-12-24T06:02:00.000Z",
+      "summary": "人工智能评估机构在一份独立报告中评估称，人工智能安全公司内部运行的智能体可能通过较简单的方式创建「流氓内部部署」（），让新的智能体在没有原有安全监控的情况下运行，并访问更广泛的内部系统。研究人员认为，执行得较为谨慎的尝试不太可能被人工复核发现，异步监控也未必能及时拦截。研究人本文链接",
       "topics": [
-        "人工智能动态"
+        "产品应用",
+        "监管安全",
+        "研究论文"
       ],
-      "heat": 78,
+      "heat": 96,
       "image": ""
     },
     {
@@ -2623,24 +2620,25 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 94,
+      "heat": 93,
       "image": ""
     },
     {
-      "id": "the-decoder-编程智能体向软件",
-      "title": "编程智能体向软件",
-      "url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
+      "id": "the-decoder-谷歌实验室打开-技能人工智能智能体和音频",
+      "title": "谷歌实验室打开，技能人工智能智能体和音频",
+      "url": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
       "source": "人工智能解码媒体",
       "sourceId": "the-decoder",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-23T15:06:09.000Z",
-      "summary": "借助，微软研究人工智能编程智能体向工具链在。在在软件，智能体更快代码在成本最。信息技术信息技术向在。编程智能体向软件首个在人工智能解码媒体。",
+      "publishedAt": "2026-12-23T15:45:06.000Z",
+      "summary": "谷歌实验室发布，打开，来源在代码托管平台人工智能智能体技能开发者和，来自和向控制。开发者使用向构建应用。谷歌产品。谷歌实验室打开，技能人工智能智能体和音频首个在人工智能解码媒体。",
       "topics": [
         "产品应用",
-        "研究论文"
+        "多模态",
+        "开源生态"
       ],
-      "heat": 75,
+      "heat": 88,
       "image": ""
     },
     {
@@ -2656,7 +2654,7 @@
       "topics": [
         "机器人"
       ],
-      "heat": 70,
+      "heat": 69,
       "image": ""
     },
     {
@@ -2710,19 +2708,20 @@
       "image": "https://media.wired.com/photos/6b24106faacc37101073759e/master/pass/Business_Mistral%20Says%20There%E2%80%99s%20No%20Reason%20to%20Use%20Chinese%20Open-Weight%20AI%20Models%20Anymore_v1.jpg"
     },
     {
-      "id": "ithome-大众点评回应-差评算法权重更高-所有评价基础权重相同-遇-差评勒索-可报备",
-      "title": "大众点评回应“差评算法权重更高”：所有评价基础权重相同，遇“差评勒索”可报备",
-      "url": "https://www.ithome.com/1/047/185.htm",
+      "id": "ithome-追觅官方发文感恩用户-京东-销量增长近-7-倍-明晚-8-点分享产品背后故事",
+      "title": "追觅官方发文感恩用户、京东：销量增长近 7 倍，明晚 8 点分享产品背后故事",
+      "url": "https://www.ithome.com/1/047/203.htm",
       "source": "科技之家",
       "sourceId": "ithome",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-24T12:03:06.000Z",
-      "summary": "科技之家 12 月 24 日消息，据财经网今日报道，12 月 22 日，大众点评在成都举办“点评面对面・商家交流会”，近 50 个餐饮商家到场。平台相关负责人现场澄清“差评算法权重更高”等经营误区，并说明差评勒索的申诉路径与处罚规则。据现场披露，在大众点评上，所有评价的基础权重完全相同，不存在差评权重比好评高的情况。唯一能影响评价是否被更多用户看到的，是内容的真实性、丰富性，……",
+      "publishedAt": "2026-12-24T13:35:52.000Z",
+      "summary": "科技之家 12 月 24 日消息，追觅官方微博今晚发文感恩用户、京东、产业伙伴等，并预告将于明晚 8 点分享产品背后故事。科技之家附原文如下：此刻，追觅最想说的是感恩。自 12 月 23 日京东感恩用户回馈活动上线以来，追觅全系产品销量增长近 7 倍。数字背后，是沉甸甸的信任。感恩用户的选择、京东的不离不弃、社会各界的理解、产业伙伴的守望相助，以及每一位追觅员工的坚守。感恩于……",
       "topics": [
-        "多模态"
+        "投融资",
+        "机器人"
       ],
-      "heat": 85,
+      "heat": 91,
       "image": ""
     },
     {
@@ -2744,15 +2743,15 @@
       "image": ""
     },
     {
-      "id": "cnblogs-news-我国网民规模达-11-34-亿-生成式人工智能用户-7-11-亿",
-      "title": "我国网民规模达 11.34 亿，生成式人工智能用户 7.11 亿",
-      "url": "https://news.cnblogs.com/n/848403/",
+      "id": "cnblogs-news-西湖大学与阿里达摩院用人工智能研发的帕金森干细胞药获临床试验许可",
+      "title": "西湖大学与阿里达摩院用人工智能研发的帕金森干细胞药获临床试验许可",
+      "url": "https://news.cnblogs.com/n/848404/",
       "source": "博客园新闻",
       "sourceId": "cnblogs-news",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-24T05:47:00.000Z",
-      "summary": "中国互联网络信息中心 12 月 23 日发布第 58 次《中国互联网络发展状况统计报告》。截至 2026 年 9 月，我国网民规模达到 11.34 亿，较 2025 年底增加 836 万，互联网普及率为 80.7%。报告显示，生成式人工智能用户规模达到 7.11 亿，较 2025 年底增加 1.0 本文链接",
+      "publishedAt": "2026-12-24T05:55:00.000Z",
+      "summary": "西湖大学刘晓东团队 12 月 23 日宣布，基于与阿里达摩院共同开发的虚拟干细胞人工智能模型「启元」研发的帕金森病干细胞新药相关型号，获得美国食品药品监督管理局的新药临床试验许可（）。相关型号基于低免疫原性基因编辑，团队称「启元」用于辅助细胞命运调控、分化路径设计和生产工艺本文链接",
       "topics": [
         "人工智能动态"
       ],
@@ -2794,19 +2793,20 @@
       "image": ""
     },
     {
-      "id": "the-decoder-推出人工智能-词元向-5-000-面向",
-      "title": "推出人工智能，词元向 5，000 面向",
-      "url": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
+      "id": "the-decoder-编程智能体向软件",
+      "title": "编程智能体向软件",
+      "url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
       "source": "人工智能解码媒体",
       "sourceId": "the-decoder",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-23T12:10:16.000Z",
-      "summary": "人工智能词元面向，向 5，000 月云服务平台。在作为公司使用词元，借助。构建人工智能智能体和向政府向使用产品来自企业。推出人工智能，词元向 5，000 面向首个在人工智能解码媒体。",
+      "publishedAt": "2026-12-23T15:06:09.000Z",
+      "summary": "借助，微软研究人工智能编程智能体向工具链在。在在软件，智能体更快代码在成本最。信息技术信息技术向在。编程智能体向软件首个在人工智能解码媒体。",
       "topics": [
-        "产品应用"
+        "产品应用",
+        "研究论文"
       ],
-      "heat": 67,
+      "heat": 74,
       "image": ""
     },
     {
