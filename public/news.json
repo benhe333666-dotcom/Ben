@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-26T15:22:02.157Z",
+  "generatedAt": "2026-12-26T15:50:20.637Z",
   "cadenceMinutes": 30,
-  "nextUpdateHint": "2026-12-26T15:30:00.000Z",
+  "nextUpdateHint": "2026-12-26T16:00:00.000Z",
   "stats": {
     "total": 140,
     "sourceCount": 26,
     "sourcesSucceeded": 25,
     "sourcesFailed": 1,
     "windowHours": 168,
-    "latestPublishedAt": "2026-12-26T15:04:11.000Z"
+    "latestPublishedAt": "2026-12-26T15:33:02.000Z"
   },
   "topics": [
     {
@@ -33,8 +33,8 @@
     },
     {
       "name": "算力芯片",
-      "count": 22,
-      "heat": 85
+      "count": 21,
+      "heat": 87
     },
     {
       "name": "多模态",
@@ -43,13 +43,13 @@
     },
     {
       "name": "人工智能动态",
-      "count": 15,
-      "heat": 60
+      "count": 17,
+      "heat": 63
     },
     {
       "name": "端侧智能",
-      "count": 11,
-      "heat": 72
+      "count": 10,
+      "heat": 70
     },
     {
       "name": "投融资",
@@ -59,7 +59,7 @@
     {
       "name": "开源生态",
       "count": 6,
-      "heat": 78
+      "heat": 77
     },
     {
       "name": "机器人",
@@ -319,10 +319,10 @@
       "liveOk": true,
       "fallback": false,
       "fallbackReason": "",
-      "itemCount": 2,
-      "displayedCount": 1,
-      "latestFetchedAt": "2026-12-26T14:04:54.000Z",
-      "latestDisplayedAt": "2026-12-26T14:04:54.000Z"
+      "itemCount": 4,
+      "displayedCount": 2,
+      "latestFetchedAt": "2026-12-26T15:33:02.000Z",
+      "latestDisplayedAt": "2026-12-26T15:33:02.000Z"
     },
     {
       "id": "reddit-artificial",
@@ -464,7 +464,7 @@
       "fallback": false,
       "fallbackReason": "",
       "itemCount": 20,
-      "displayedCount": 14,
+      "displayedCount": 13,
       "latestFetchedAt": "2026-12-25T08:43:53.000Z",
       "latestDisplayedAt": "2026-12-25T08:43:53.000Z"
     },
@@ -486,9 +486,25 @@
     }
   ],
   "failures": [
-    "reddit-artificial: HTTP 404"
+    "reddit-artificial: HTTP 429"
   ],
   "items": [
+    {
+      "id": "hacker-news-ai-旗舰模型-5-6-技能借助",
+      "title": "旗舰模型 5.6，技能借助",
+      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+      "source": "技术社区人工智能热榜",
+      "sourceId": "hacker-news-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-26T15:33:02.000Z",
+      "summary": "来自技术社区人工智能热榜的人工智能相关动态，已转写为中文摘要。",
+      "topics": [
+        "人工智能动态"
+      ],
+      "heat": 87,
+      "image": ""
+    },
     {
       "id": "ithome-卡普空社长辻本春弘谈人工智能-角色设计-操作手感等创意性环节应由人类完成",
       "title": "卡普空社长辻本春弘谈人工智能：角色设计、操作手感等创意性环节应由人类完成",
@@ -503,22 +519,6 @@
         "人工智能动态"
       ],
       "heat": 87,
-      "image": ""
-    },
-    {
-      "id": "hacker-news-ai-技术社区人工智能热榜发布人工智能相关动态",
-      "title": "技术社区人工智能热榜发布人工智能相关动态。",
-      "url": "https://news.ycombinator.com/item?id=51061126",
-      "source": "技术社区人工智能热榜",
-      "sourceId": "hacker-news-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-26T14:04:54.000Z",
-      "summary": "来自技术社区人工智能热榜的人工智能相关动态，已转写为中文摘要。",
-      "topics": [
-        "端侧智能"
-      ],
-      "heat": 86,
       "image": ""
     },
     {
@@ -585,7 +585,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 86,
+      "heat": 85,
       "image": "https://media.wired.com/photos/6b1c0177482bc7fa53c74707/master/pass/120826-ETW-Smoking%20Raccon.jpg"
     },
     {
@@ -602,7 +602,7 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 88,
+      "heat": 87,
       "image": ""
     },
     {
@@ -635,7 +635,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 77,
+      "heat": 76,
       "image": ""
     },
     {
@@ -684,7 +684,7 @@
         "研究论文",
         "开源生态"
       ],
-      "heat": 74,
+      "heat": 73,
       "image": ""
     },
     {
@@ -720,7 +720,7 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 63,
+      "heat": 62,
       "image": ""
     },
     {
@@ -857,6 +857,22 @@
       "image": ""
     },
     {
+      "id": "hacker-news-ai-技术社区人工智能热榜发布人工智能相关动态",
+      "title": "技术社区人工智能热榜发布人工智能相关动态。",
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "source": "技术社区人工智能热榜",
+      "sourceId": "hacker-news-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-26T15:10:46.000Z",
+      "summary": "来自技术社区人工智能热榜的人工智能相关动态，已转写为中文摘要。",
+      "topics": [
+        "人工智能动态"
+      ],
+      "heat": 87,
+      "image": ""
+    },
+    {
       "id": "ithome-索尼相关型号最新-14-42-固件发布约一周后遭破解-越狱工具新增支持",
       "title": "索尼相关型号最新 14.42 固件发布约一周后遭破解，越狱工具新增支持",
       "url": "https://www.ithome.com/1/047/983.htm",
@@ -920,7 +936,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 91,
+      "heat": 90,
       "image": ""
     },
     {
@@ -954,7 +970,7 @@
         "产品应用",
         "多模态"
       ],
-      "heat": 76,
+      "heat": 75,
       "image": ""
     },
     {
@@ -972,7 +988,7 @@
         "产品应用",
         "开源生态"
       ],
-      "heat": 84,
+      "heat": 83,
       "image": ""
     },
     {
@@ -1230,7 +1246,7 @@
         "算力芯片",
         "监管安全"
       ],
-      "heat": 94,
+      "heat": 93,
       "image": ""
     },
     {
@@ -1297,7 +1313,7 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 75,
+      "heat": 74,
       "image": ""
     },
     {
@@ -1348,7 +1364,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 51,
+      "heat": 50,
       "image": ""
     },
     {
@@ -1483,7 +1499,7 @@
         "模型发布",
         "产品应用"
       ],
-      "heat": 98,
+      "heat": 97,
       "image": ""
     },
     {
@@ -1550,7 +1566,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 53,
+      "heat": 52,
       "image": ""
     },
     {
@@ -1586,7 +1602,7 @@
         "产品应用",
         "研究论文"
       ],
-      "heat": 62,
+      "heat": 61,
       "image": ""
     },
     {
@@ -1722,7 +1738,7 @@
       "topics": [
         "端侧智能"
       ],
-      "heat": 86,
+      "heat": 85,
       "image": ""
     },
     {
@@ -1772,7 +1788,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 79,
+      "heat": 78,
       "image": ""
     },
     {
@@ -1807,7 +1823,7 @@
         "研究论文",
         "端侧智能"
       ],
-      "heat": 71,
+      "heat": 70,
       "image": ""
     },
     {
@@ -1975,7 +1991,7 @@
         "模型发布",
         "产品应用"
       ],
-      "heat": 98,
+      "heat": 97,
       "image": ""
     },
     {
@@ -1991,7 +2007,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 80,
+      "heat": 79,
       "image": ""
     },
     {
@@ -2179,7 +2195,7 @@
         "多模态",
         "开源生态"
       ],
-      "heat": 89,
+      "heat": 88,
       "image": ""
     },
     {
@@ -2366,7 +2382,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 59,
+      "heat": 58,
       "image": ""
     },
     {
@@ -2469,7 +2485,7 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 91,
+      "heat": 90,
       "image": ""
     },
     {
@@ -2487,7 +2503,7 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 81,
+      "heat": 80,
       "image": ""
     },
     {
@@ -2503,7 +2519,7 @@
       "topics": [
         "多模态"
       ],
-      "heat": 59,
+      "heat": 58,
       "image": ""
     },
     {
@@ -2552,7 +2568,7 @@
       "topics": [
         "算力芯片"
       ],
-      "heat": 84,
+      "heat": 83,
       "image": ""
     },
     {
@@ -2738,7 +2754,7 @@
         "产品应用",
         "端侧智能"
       ],
-      "heat": 62,
+      "heat": 61,
       "image": ""
     },
     {
@@ -2790,7 +2806,7 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 73,
+      "heat": 72,
       "image": ""
     },
     {
@@ -2843,22 +2859,6 @@
         "投融资"
       ],
       "heat": 52,
-      "image": ""
-    },
-    {
-      "id": "oschina-算力和存储-为什么不一定要一起长大",
-      "title": "算力和存储，为什么不一定要一起长大？",
-      "url": "https://www.oschina.net/news/504512",
-      "source": "开源中国",
-      "sourceId": "oschina",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-24T06:18:46.000Z",
-      "summary": "数据 × 私有云基础设施规划思路一、一次扩容，买来的资源却不全是需要的假设一家企业的私有云需要增加计算资源，但现有架构的扩容方式要求同时增加存储；另一个阶段，数据持续增长，业务团队却暂时不需要更多计算节点。信息技术团队开始思考：计算与存储，能不能按照各自的节奏发展？这是用于说明的假设场景，并。",
-      "topics": [
-        "算力芯片"
-      ],
-      "heat": 46,
       "image": ""
     }
   ]
