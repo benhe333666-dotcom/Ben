@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-28T19:28:40.741Z",
+  "generatedAt": "2026-12-28T19:56:11.302Z",
   "cadenceMinutes": 30,
-  "nextUpdateHint": "2026-12-28T19:30:00.000Z",
+  "nextUpdateHint": "2026-12-28T20:00:00.000Z",
   "stats": {
     "total": 140,
     "sourceCount": 26,
     "sourcesSucceeded": 25,
     "sourcesFailed": 1,
     "windowHours": 168,
-    "latestPublishedAt": "2026-12-28T18:41:12.000Z"
+    "latestPublishedAt": "2026-12-28T19:28:44.000Z"
   },
   "topics": [
     {
@@ -34,7 +34,7 @@
     {
       "name": "监管安全",
       "count": 30,
-      "heat": 82
+      "heat": 81
     },
     {
       "name": "人工智能动态",
@@ -319,10 +319,10 @@
       "liveOk": true,
       "fallback": false,
       "fallbackReason": "",
-      "itemCount": 1,
+      "itemCount": 2,
       "displayedCount": 1,
-      "latestFetchedAt": "2026-12-28T01:14:56.000Z",
-      "latestDisplayedAt": "2026-12-28T01:14:56.000Z"
+      "latestFetchedAt": "2026-12-28T19:28:44.000Z",
+      "latestDisplayedAt": "2026-12-28T19:28:44.000Z"
     },
     {
       "id": "reddit-artificial",
@@ -486,9 +486,25 @@
     }
   ],
   "failures": [
-    "reddit-artificial: HTTP 429"
+    "reddit-artificial: HTTP 404"
   ],
   "items": [
+    {
+      "id": "hacker-news-ai-技术社区人工智能热榜发布人工智能相关动态",
+      "title": "技术社区人工智能热榜发布人工智能相关动态。",
+      "url": "https://news.ycombinator.com/item?id=51092820",
+      "source": "技术社区人工智能热榜",
+      "sourceId": "hacker-news-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-28T19:28:44.000Z",
+      "summary": "来自技术社区人工智能热榜的人工智能相关动态，已转写为中文摘要。",
+      "topics": [
+        "人工智能动态"
+      ],
+      "heat": 87,
+      "image": ""
+    },
     {
       "id": "the-decoder-人工智能编程智能体-新基准测试",
       "title": "人工智能编程智能体，新基准测试",
@@ -538,7 +554,7 @@
         "多模态",
         "机器人"
       ],
-      "heat": 94,
+      "heat": 93,
       "image": ""
     },
     {
@@ -555,7 +571,7 @@
         "算力芯片",
         "监管安全"
       ],
-      "heat": 92,
+      "heat": 91,
       "image": ""
     },
     {
@@ -620,7 +636,7 @@
       "topics": [
         "模型发布"
       ],
-      "heat": 88,
+      "heat": 87,
       "image": ""
     },
     {
@@ -685,23 +701,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 75,
-      "image": ""
-    },
-    {
-      "id": "hacker-news-ai-技术社区人工智能热榜发布人工智能相关动态",
-      "title": "技术社区人工智能热榜发布人工智能相关动态。",
-      "url": "https://news.ycombinator.com/item?id=51080177",
-      "source": "技术社区人工智能热榜",
-      "sourceId": "hacker-news-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-28T01:14:56.000Z",
-      "summary": "来自技术社区人工智能热榜的人工智能相关动态，已转写为中文摘要。",
-      "topics": [
-        "人工智能动态"
-      ],
-      "heat": 72,
+      "heat": 74,
       "image": ""
     },
     {
@@ -873,7 +873,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 85,
+      "heat": 84,
       "image": ""
     },
     {
@@ -889,7 +889,7 @@
       "topics": [
         "算力芯片"
       ],
-      "heat": 91,
+      "heat": 90,
       "image": ""
     },
     {
@@ -906,7 +906,7 @@
         "模型发布",
         "产品应用"
       ],
-      "heat": 96,
+      "heat": 95,
       "image": ""
     },
     {
@@ -924,7 +924,7 @@
         "产品应用",
         "多模态"
       ],
-      "heat": 98,
+      "heat": 97,
       "image": ""
     },
     {
@@ -990,7 +990,7 @@
         "模型发布",
         "监管安全"
       ],
-      "heat": 84,
+      "heat": 83,
       "image": ""
     },
     {
@@ -1179,7 +1179,7 @@
         "算力芯片",
         "监管安全"
       ],
-      "heat": 93,
+      "heat": 92,
       "image": ""
     },
     {
@@ -1229,7 +1229,7 @@
         "模型发布",
         "研究论文"
       ],
-      "heat": 90,
+      "heat": 89,
       "image": ""
     },
     {
@@ -1277,7 +1277,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 69,
+      "heat": 68,
       "image": ""
     },
     {
@@ -1295,7 +1295,7 @@
         "产品应用",
         "端侧智能"
       ],
-      "heat": 73,
+      "heat": 72,
       "image": ""
     },
     {
@@ -1497,7 +1497,7 @@
       "topics": [
         "监管安全"
       ],
-      "heat": 79,
+      "heat": 78,
       "image": ""
     },
     {
@@ -1514,7 +1514,7 @@
         "算力芯片",
         "监管安全"
       ],
-      "heat": 90,
+      "heat": 89,
       "image": ""
     },
     {
@@ -1735,7 +1735,7 @@
       "topics": [
         "研究论文"
       ],
-      "heat": 79,
+      "heat": 78,
       "image": ""
     },
     {
@@ -1868,7 +1868,7 @@
       "topics": [
         "算力芯片"
       ],
-      "heat": 83,
+      "heat": 82,
       "image": ""
     },
     {
@@ -2039,7 +2039,7 @@
         "算力芯片",
         "研究论文"
       ],
-      "heat": 96,
+      "heat": 95,
       "image": ""
     },
     {
@@ -2074,7 +2074,7 @@
         "算力芯片",
         "监管安全"
       ],
-      "heat": 91,
+      "heat": 90,
       "image": ""
     },
     {
@@ -2092,7 +2092,7 @@
         "产品应用",
         "投融资"
       ],
-      "heat": 97,
+      "heat": 96,
       "image": ""
     },
     {
@@ -2196,7 +2196,7 @@
       "topics": [
         "算力芯片"
       ],
-      "heat": 83,
+      "heat": 82,
       "image": ""
     },
     {
@@ -2214,7 +2214,7 @@
         "算力芯片",
         "研究论文"
       ],
-      "heat": 96,
+      "heat": 95,
       "image": ""
     },
     {
@@ -2232,7 +2232,7 @@
         "监管安全",
         "投融资"
       ],
-      "heat": 89,
+      "heat": 88,
       "image": ""
     },
     {
@@ -2355,7 +2355,7 @@
         "算力芯片",
         "多模态"
       ],
-      "heat": 88,
+      "heat": 87,
       "image": ""
     },
     {
@@ -2371,7 +2371,7 @@
       "topics": [
         "多模态"
       ],
-      "heat": 76,
+      "heat": 75,
       "image": ""
     },
     {
@@ -2424,7 +2424,7 @@
         "产品应用",
         "端侧智能"
       ],
-      "heat": 84,
+      "heat": 83,
       "image": ""
     },
     {
@@ -2493,7 +2493,7 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 94,
+      "heat": 93,
       "image": ""
     },
     {
@@ -2509,7 +2509,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 73,
+      "heat": 72,
       "image": ""
     },
     {
@@ -2545,7 +2545,7 @@
         "产品应用",
         "研究论文"
       ],
-      "heat": 75,
+      "heat": 74,
       "image": ""
     },
     {
@@ -2578,7 +2578,7 @@
       "topics": [
         "模型发布"
       ],
-      "heat": 84,
+      "heat": 83,
       "image": ""
     },
     {
@@ -2596,7 +2596,7 @@
         "投融资",
         "端侧智能"
       ],
-      "heat": 84,
+      "heat": 83,
       "image": ""
     },
     {
@@ -2665,7 +2665,7 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 92,
+      "heat": 91,
       "image": ""
     },
     {
@@ -2697,7 +2697,7 @@
       "topics": [
         "投融资"
       ],
-      "heat": 81,
+      "heat": 80,
       "image": ""
     },
     {
@@ -2733,7 +2733,7 @@
         "研究论文",
         "多模态"
       ],
-      "heat": 92,
+      "heat": 91,
       "image": ""
     },
     {
@@ -2767,7 +2767,7 @@
         "算力芯片",
         "研究论文"
       ],
-      "heat": 91,
+      "heat": 90,
       "image": ""
     },
     {
