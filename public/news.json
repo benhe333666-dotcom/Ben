@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-28T16:26:01.022Z",
+  "generatedAt": "2026-12-28T16:55:52.380Z",
   "cadenceMinutes": 30,
-  "nextUpdateHint": "2026-12-28T16:30:00.000Z",
+  "nextUpdateHint": "2026-12-28T17:00:00.000Z",
   "stats": {
     "total": 140,
     "sourceCount": 26,
@@ -13,43 +13,43 @@
   "topics": [
     {
       "name": "产品应用",
-      "count": 67,
+      "count": 69,
       "heat": 82
     },
     {
       "name": "模型发布",
-      "count": 59,
-      "heat": 84
+      "count": 61,
+      "heat": 83
     },
     {
-      "name": "监管安全",
-      "count": 31,
-      "heat": 83
+      "name": "算力芯片",
+      "count": 28,
+      "heat": 91
     },
     {
       "name": "研究论文",
       "count": 32,
-      "heat": 80
+      "heat": 79
     },
     {
-      "name": "算力芯片",
-      "count": 27,
-      "heat": 92
-    },
-    {
-      "name": "人工智能动态",
-      "count": 17,
-      "heat": 68
-    },
-    {
-      "name": "多模态",
-      "count": 12,
-      "heat": 82
+      "name": "监管安全",
+      "count": 30,
+      "heat": 83
     },
     {
       "name": "端侧智能",
+      "count": 15,
+      "heat": 77
+    },
+    {
+      "name": "多模态",
+      "count": 14,
+      "heat": 80
+    },
+    {
+      "name": "人工智能动态",
       "count": 12,
-      "heat": 76
+      "heat": 66
     },
     {
       "name": "投融资",
@@ -59,12 +59,12 @@
     {
       "name": "机器人",
       "count": 8,
-      "heat": 81
+      "heat": 80
     },
     {
       "name": "开源生态",
-      "count": 6,
-      "heat": 85
+      "count": 8,
+      "heat": 80
     }
   ],
   "sources": [
@@ -208,7 +208,7 @@
       "fallback": false,
       "fallbackReason": "",
       "itemCount": 10,
-      "displayedCount": 9,
+      "displayedCount": 8,
       "latestFetchedAt": "2026-12-27T22:15:00.000Z",
       "latestDisplayedAt": "2026-12-27T22:15:00.000Z"
     },
@@ -319,10 +319,10 @@
       "liveOk": true,
       "fallback": false,
       "fallbackReason": "",
-      "itemCount": 2,
-      "displayedCount": 1,
-      "latestFetchedAt": "2026-12-28T07:38:47.000Z",
-      "latestDisplayedAt": "2026-12-28T07:38:47.000Z"
+      "itemCount": 3,
+      "displayedCount": 0,
+      "latestFetchedAt": "2026-12-28T16:29:37.000Z",
+      "latestDisplayedAt": ""
     },
     {
       "id": "reddit-artificial",
@@ -352,7 +352,7 @@
       "fallback": false,
       "fallbackReason": "",
       "itemCount": 8,
-      "displayedCount": 3,
+      "displayedCount": 2,
       "latestFetchedAt": "2026-12-28T06:49:33.000Z",
       "latestDisplayedAt": "2026-12-28T06:49:33.000Z"
     },
@@ -400,7 +400,7 @@
       "fallback": false,
       "fallbackReason": "",
       "itemCount": 9,
-      "displayedCount": 6,
+      "displayedCount": 2,
       "latestFetchedAt": "2026-12-28T07:32:44.000Z",
       "latestDisplayedAt": "2026-12-28T07:32:44.000Z"
     },
@@ -448,7 +448,7 @@
       "fallback": false,
       "fallbackReason": "",
       "itemCount": 24,
-      "displayedCount": 15,
+      "displayedCount": 17,
       "latestFetchedAt": "2026-12-28T15:15:48.000Z",
       "latestDisplayedAt": "2026-12-28T15:15:48.000Z"
     },
@@ -464,7 +464,7 @@
       "fallback": false,
       "fallbackReason": "",
       "itemCount": 20,
-      "displayedCount": 14,
+      "displayedCount": 17,
       "latestFetchedAt": "2026-12-28T11:25:59.000Z",
       "latestDisplayedAt": "2026-12-28T11:25:59.000Z"
     },
@@ -480,13 +480,13 @@
       "fallback": false,
       "fallbackReason": "",
       "itemCount": 16,
-      "displayedCount": 14,
+      "displayedCount": 16,
       "latestFetchedAt": "2026-12-28T09:00:00.000Z",
       "latestDisplayedAt": "2026-12-28T09:00:00.000Z"
     }
   ],
   "failures": [
-    "reddit-artificial: HTTP 404"
+    "reddit-artificial: HTTP 429"
   ],
   "items": [
     {
@@ -588,7 +588,7 @@
       "topics": [
         "机器人"
       ],
-      "heat": 86,
+      "heat": 85,
       "image": ""
     },
     {
@@ -604,7 +604,7 @@
       "topics": [
         "监管安全"
       ],
-      "heat": 88,
+      "heat": 87,
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg"
     },
     {
@@ -636,7 +636,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 85,
+      "heat": 84,
       "image": "https://media.wired.com/photos/6b230a3af4cec4f5c1498e0e/master/pass/Spicy%20math%20final.jpg"
     },
     {
@@ -653,23 +653,7 @@
         "模型发布",
         "产品应用"
       ],
-      "heat": 93,
-      "image": ""
-    },
-    {
-      "id": "hacker-news-ai-技术社区人工智能热榜发布人工智能相关动态",
-      "title": "技术社区人工智能热榜发布人工智能相关动态。",
-      "url": "https://news.ycombinator.com/item?id=51083345",
-      "source": "技术社区人工智能热榜",
-      "sourceId": "hacker-news-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-28T07:38:47.000Z",
-      "summary": "来自技术社区人工智能热榜的人工智能相关动态，已转写为中文摘要。",
-      "topics": [
-        "人工智能动态"
-      ],
-      "heat": 80,
+      "heat": 92,
       "image": ""
     },
     {
@@ -717,7 +701,7 @@
       "topics": [
         "算力芯片"
       ],
-      "heat": 76,
+      "heat": 75,
       "image": ""
     },
     {
@@ -854,7 +838,7 @@
         "产品应用",
         "研究论文"
       ],
-      "heat": 94,
+      "heat": 93,
       "image": ""
     },
     {
@@ -956,39 +940,23 @@
         "产品应用",
         "多模态"
       ],
-      "heat": 85,
+      "heat": 84,
       "image": ""
     },
     {
-      "id": "product-hunt-ai-人工智能产品发现发布人工智能相关动态",
-      "title": "人工智能产品发现发布人工智能相关动态。",
-      "url": "https://www.producthunt.com/products/zigzag-28f0d01e-cc3f-4e24-86c9-e98fb61b37df",
-      "source": "人工智能产品发现",
-      "sourceId": "product-hunt-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-28T06:19:57.000Z",
-      "summary": "工具面向讨论",
-      "topics": [
-        "人工智能动态"
-      ],
-      "heat": 77,
-      "image": ""
-    },
-    {
-      "id": "qbitai-360首次起底-打金-攻击-发布金融行业专项人工智能安全防护方案",
-      "title": "360首次起底“打金”攻击，发布金融行业专项人工智能安全防护方案",
-      "url": "https://www.qbitai.com/2026/12/519893.html",
+      "id": "qbitai-20-任务吃掉80-词元预算-大模型算账指南来了",
+      "title": "20%任务吃掉80%词元预算！大模型算账指南来了",
+      "url": "https://www.qbitai.com/2026/12/519889.html",
       "source": "量子位",
       "sourceId": "qbitai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-28T03:59:39.000Z",
-      "summary": "企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。",
+      "publishedAt": "2026-12-28T02:58:09.000Z",
+      "summary": "词元用量暴涨不等于业务增长。腾讯云《企业级词元治理实践指南》拆解企业人工智能消耗来源，探讨如何按任务算账、兼顾成本与业务效果。",
       "topics": [
-        "监管安全"
+        "模型发布"
       ],
-      "heat": 80,
+      "heat": 87,
       "image": ""
     },
     {
@@ -1006,6 +974,22 @@
         "监管安全"
       ],
       "heat": 86,
+      "image": ""
+    },
+    {
+      "id": "product-hunt-ai-克劳德模型",
+      "title": "克劳德模型",
+      "url": "https://www.producthunt.com/products/claude",
+      "source": "人工智能产品发现",
+      "sourceId": "product-hunt-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-27T18:41:48.000Z",
+      "summary": "克劳德模型向讨论",
+      "topics": [
+        "模型发布"
+      ],
+      "heat": 74,
       "image": ""
     },
     {
@@ -1175,7 +1159,7 @@
         "产品应用",
         "端侧智能"
       ],
-      "heat": 91,
+      "heat": 90,
       "image": ""
     },
     {
@@ -1226,7 +1210,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 94,
+      "heat": 93,
       "image": ""
     },
     {
@@ -1242,7 +1226,7 @@
       "topics": [
         "开源生态"
       ],
-      "heat": 82,
+      "heat": 81,
       "image": ""
     },
     {
@@ -1263,54 +1247,6 @@
       "image": ""
     },
     {
-      "id": "qbitai-20-任务吃掉80-词元预算-大模型算账指南来了",
-      "title": "20%任务吃掉80%词元预算！大模型算账指南来了",
-      "url": "https://www.qbitai.com/2026/12/519889.html",
-      "source": "量子位",
-      "sourceId": "qbitai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-28T02:58:09.000Z",
-      "summary": "词元用量暴涨不等于业务增长。腾讯云《企业级词元治理实践指南》拆解企业人工智能消耗来源，探讨如何按任务算账、兼顾成本与业务效果。",
-      "topics": [
-        "模型发布"
-      ],
-      "heat": 87,
-      "image": ""
-    },
-    {
-      "id": "product-hunt-ai-克劳德模型",
-      "title": "克劳德模型",
-      "url": "https://www.producthunt.com/products/claude",
-      "source": "人工智能产品发现",
-      "sourceId": "product-hunt-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-27T18:41:48.000Z",
-      "summary": "克劳德模型向讨论",
-      "topics": [
-        "模型发布"
-      ],
-      "heat": 75,
-      "image": ""
-    },
-    {
-      "id": "techcrunch-ai-科技创投媒体人工智能发布人工智能相关动态",
-      "title": "科技创投媒体人工智能发布人工智能相关动态。",
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-      "source": "科技创投媒体人工智能",
-      "sourceId": "techcrunch-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-27T17:00:00.000Z",
-      "summary": "2026 在作为人工智能，和数据在风险。",
-      "topics": [
-        "人工智能动态"
-      ],
-      "heat": 71,
-      "image": ""
-    },
-    {
       "id": "towards-data-science-注入在-模型在支持",
       "title": "注入在 : 模型在支持",
       "url": "https://towardsdatascience.com/prompt-injection-detectors-in-practice-testing-three-models-on-a-support-inbox/",
@@ -1326,6 +1262,22 @@
         "端侧智能"
       ],
       "heat": 75,
+      "image": ""
+    },
+    {
+      "id": "techcrunch-ai-据报道驱动由人工智能和",
+      "title": "据报道驱动由人工智能和",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "source": "科技创投媒体人工智能",
+      "sourceId": "techcrunch-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-26T21:30:32.000Z",
+      "summary": "$6.3 十亿向面向，据报道在五个在。",
+      "topics": [
+        "人工智能动态"
+      ],
+      "heat": 54,
       "image": ""
     },
     {
@@ -1495,7 +1447,7 @@
       "topics": [
         "监管安全"
       ],
-      "heat": 87,
+      "heat": 86,
       "image": ""
     },
     {
@@ -1550,35 +1502,19 @@
       "image": ""
     },
     {
-      "id": "qbitai-开放人工智能公司连发8篇论文-又一千禧年难题被拿下-宣称完整证明猜想-解题范围超原版要求",
-      "title": "开放人工智能公司连发8篇论文，又一千禧年难题被拿下！宣称完整证明猜想，解题范围超原版要求",
-      "url": "https://www.qbitai.com/2026/12/519877.html",
-      "source": "量子位",
-      "sourceId": "qbitai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-28T00:37:34.000Z",
-      "summary": "6天时间，从弱干到强",
-      "topics": [
-        "研究论文"
-      ],
-      "heat": 85,
-      "image": ""
-    },
-    {
-      "id": "techcrunch-ai-据报道驱动由人工智能和",
-      "title": "据报道驱动由人工智能和",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "id": "techcrunch-ai-人工智能用户",
+      "title": "人工智能用户",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-26T21:30:32.000Z",
-      "summary": "$6.3 十亿向面向，据报道在五个在。",
+      "publishedAt": "2026-12-26T18:25:12.000Z",
+      "summary": "人工智能首个询问，在用户，向新。",
       "topics": [
         "人工智能动态"
       ],
-      "heat": 55,
+      "heat": 52,
       "image": ""
     },
     {
@@ -1733,7 +1669,7 @@
         "产品应用",
         "机器人"
       ],
-      "heat": 90,
+      "heat": 89,
       "image": ""
     },
     {
@@ -1787,35 +1723,20 @@
       "image": ""
     },
     {
-      "id": "qbitai-给汽车电池筛电解液-给哈勃老照片提清晰度-国产人工智能搞科研这么全能了",
-      "title": "给汽车电池筛电解液，给哈勃老照片提清晰度，国产人工智能搞科研这么全能了！",
-      "url": "https://www.qbitai.com/2026/12/519851.html",
-      "source": "量子位",
-      "sourceId": "qbitai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-27T11:16:52.000Z",
-      "summary": "来自权威公开来源的人工智能相关动态，点击原文查看完整报道。",
-      "topics": [
-        "人工智能动态"
-      ],
-      "heat": 66,
-      "image": ""
-    },
-    {
-      "id": "techcrunch-ai-人工智能用户",
-      "title": "人工智能用户",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "id": "techcrunch-ai-2026-人工智能变成",
+      "title": "2026 人工智能变成",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-26T18:25:12.000Z",
-      "summary": "人工智能首个询问，在用户，向新。",
+      "publishedAt": "2026-12-25T23:25:29.000Z",
+      "summary": "人工智能研究安全，面向监管重塑在 2027 和。",
       "topics": [
-        "人工智能动态"
+        "监管安全",
+        "研究论文"
       ],
-      "heat": 52,
+      "heat": 63,
       "image": ""
     },
     {
@@ -1952,7 +1873,7 @@
         "监管安全",
         "开源生态"
       ],
-      "heat": 94,
+      "heat": 93,
       "image": ""
     },
     {
@@ -1986,38 +1907,22 @@
       "topics": [
         "机器人"
       ],
-      "heat": 79,
+      "heat": 78,
       "image": ""
     },
     {
-      "id": "qbitai-谷歌70条人工智能使用技巧火了-有人靠一招年省2800元",
-      "title": "谷歌70条人工智能使用技巧火了！有人靠一招年省2800元",
-      "url": "https://www.qbitai.com/2026/12/519825.html",
-      "source": "量子位",
-      "sourceId": "qbitai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-27T11:06:33.000Z",
-      "summary": "来自权威公开来源的人工智能相关动态，点击原文查看完整报道。",
-      "topics": [
-        "人工智能动态"
-      ],
-      "heat": 66,
-      "image": ""
-    },
-    {
-      "id": "techcrunch-ai-2026-人工智能变成",
-      "title": "2026 人工智能变成",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "id": "techcrunch-ai-在开放人工智能公司人工智能智能体",
+      "title": "在开放人工智能公司人工智能智能体",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-25T23:25:29.000Z",
-      "summary": "人工智能研究安全，面向监管重塑在 2027 和。",
+      "publishedAt": "2026-12-24T22:32:42.000Z",
+      "summary": "人工智能智能体任务借助视频，帮助在和和。",
       "topics": [
-        "监管安全",
-        "研究论文"
+        "产品应用",
+        "多模态"
       ],
       "heat": 63,
       "image": ""
@@ -2106,7 +2011,7 @@
         "产品应用",
         "研究论文"
       ],
-      "heat": 86,
+      "heat": 85,
       "image": ""
     },
     {
@@ -2142,7 +2047,7 @@
         "算力芯片",
         "监管安全"
       ],
-      "heat": 97,
+      "heat": 96,
       "image": ""
     },
     {
@@ -2164,18 +2069,18 @@
       "image": ""
     },
     {
-      "id": "techcrunch-ai-在开放人工智能公司人工智能智能体",
-      "title": "在开放人工智能公司人工智能智能体",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "id": "techcrunch-ai-向-应用借助智能聊天助手和克劳德模型",
+      "title": "向，应用借助智能聊天助手和克劳德模型",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-24T22:32:42.000Z",
-      "summary": "人工智能智能体任务借助视频，帮助在和和。",
+      "publishedAt": "2026-12-24T15:00:00.000Z",
+      "summary": "用户人工智能助手向创建向，和在。",
       "topics": [
-        "产品应用",
-        "多模态"
+        "模型发布",
+        "产品应用"
       ],
       "heat": 63,
       "image": ""
@@ -2299,7 +2204,7 @@
         "监管安全",
         "开源生态"
       ],
-      "heat": 92,
+      "heat": 91,
       "image": ""
     },
     {
@@ -2321,23 +2226,6 @@
       "image": ""
     },
     {
-      "id": "techcrunch-ai-向-应用借助智能聊天助手和克劳德模型",
-      "title": "向，应用借助智能聊天助手和克劳德模型",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "source": "科技创投媒体人工智能",
-      "sourceId": "techcrunch-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-24T15:00:00.000Z",
-      "summary": "用户人工智能助手向创建向，和在。",
-      "topics": [
-        "模型发布",
-        "产品应用"
-      ],
-      "heat": 63,
-      "image": ""
-    },
-    {
       "id": "leiphone-南京大学易子立-从编辑像素到推演世界-给陪伴几十年的人工智能装上记忆-2026",
       "title": "南京大学易子立：从编辑像素到推演世界，给陪伴几十年的人工智能装上记忆，2026",
       "url": "https://www.leiphone.com/category/ai/ZlG7YmumP5KYO0zx.html",
@@ -2353,6 +2241,23 @@
         "研究论文"
       ],
       "heat": 99,
+      "image": ""
+    },
+    {
+      "id": "techcrunch-ai-新-人工智能安全政府",
+      "title": "新，人工智能安全政府",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "source": "科技创投媒体人工智能",
+      "sourceId": "techcrunch-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-23T22:19:38.000Z",
+      "summary": "模型更智能在重要，在在。",
+      "topics": [
+        "模型发布",
+        "监管安全"
+      ],
+      "heat": 55,
       "image": ""
     },
     {
@@ -2438,7 +2343,7 @@
         "产品应用",
         "端侧智能"
       ],
-      "heat": 84,
+      "heat": 83,
       "image": ""
     },
     {
@@ -2456,7 +2361,7 @@
         "多模态",
         "机器人"
       ],
-      "heat": 96,
+      "heat": 95,
       "image": ""
     },
     {
@@ -2475,23 +2380,6 @@
         "研究论文"
       ],
       "heat": 77,
-      "image": ""
-    },
-    {
-      "id": "techcrunch-ai-新-人工智能安全政府",
-      "title": "新，人工智能安全政府",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "source": "科技创投媒体人工智能",
-      "sourceId": "techcrunch-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-23T22:19:38.000Z",
-      "summary": "模型更智能在重要，在在。",
-      "topics": [
-        "模型发布",
-        "监管安全"
-      ],
-      "heat": 55,
       "image": ""
     },
     {
@@ -2577,7 +2465,7 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 95,
+      "heat": 94,
       "image": ""
     },
     {
@@ -2611,7 +2499,7 @@
         "监管安全",
         "端侧智能"
       ],
-      "heat": 90,
+      "heat": 89,
       "image": ""
     },
     {
@@ -2730,7 +2618,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 73,
+      "heat": 72,
       "image": ""
     },
     {
@@ -2764,7 +2652,7 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 96,
+      "heat": 95,
       "image": ""
     },
     {
@@ -2798,7 +2686,7 @@
       "topics": [
         "端侧智能"
       ],
-      "heat": 67,
+      "heat": 66,
       "image": ""
     },
     {
@@ -2832,7 +2720,7 @@
       "topics": [
         "投融资"
       ],
-      "heat": 78,
+      "heat": 77,
       "image": ""
     },
     {
@@ -2850,7 +2738,7 @@
         "端侧智能",
         "开源生态"
       ],
-      "heat": 77,
+      "heat": 76,
       "image": ""
     },
     {
@@ -2868,6 +2756,124 @@
         "机器人"
       ],
       "heat": 88,
+      "image": ""
+    },
+    {
+      "id": "cnblogs-news-万物皆可克劳德模型造-看完这些案例我惊呆了",
+      "title": "万物皆可克劳德模型造？看完这些案例我惊呆了",
+      "url": "https://news.cnblogs.com/n/848605/",
+      "source": "博客园新闻",
+      "sourceId": "cnblogs-news",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-28T06:28:00.000Z",
+      "summary": "还能把经典小说翻拍成 49 分钟电影。作者，程茜编辑，李水青智东西 12 月 22 日报道，今日，随着克劳德模型旗舰模型 5.6、克劳德模型 5.6 正式推出，一批由代码直接生成的视频效果在社交平台走红并引发热议。今日凌晨，这两款模型上新，在本文链接",
+      "topics": [
+        "模型发布",
+        "多模态"
+      ],
+      "heat": 90,
+      "image": ""
+    },
+    {
+      "id": "oschina-第0代-3-0-发布-13-兆字节开源多智能体工作台-免命令行一键运行-统一纳管-30-款与真实-内置圆明园三维建模实战",
+      "title": "第0代.3.0 发布：13 兆字节开源多智能体工作台，免命令行一键运行、统一纳管 30 款与真实，内置圆明园三维建模实战",
+      "url": "https://www.oschina.net/news/504562/mateone-0-3-0-released",
+      "source": "开源中国",
+      "sourceId": "oschina",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-26T09:33:03.000Z",
+      "summary": "第0代.3.0 现已正式发布！项目采用阿帕奇-2.0 开源协议，前后端（ 执行面 + 21 企业控制面）同仓开源，个人单机零直接可用，零遥测、不强制登录，并已同步提供代码托管平台 + 双源发布与相关型号签名自动更新。随着克劳德模型代码、智能编程工具、双子座模型、月之暗面代码、通义千问代码、等本地编程。",
+      "topics": [
+        "模型发布",
+        "产品应用",
+        "端侧智能"
+      ],
+      "heat": 64,
+      "image": ""
+    },
+    {
+      "id": "ithome-绿联相关型号私有云开售-酷睿-5-相关型号-32-64-吉字节内存-12999-元起",
+      "title": "绿联相关型号私有云开售：酷睿 5 相关型号、32/64 吉字节内存，12999 元起",
+      "url": "https://www.ithome.com/1/048/715.htm",
+      "source": "科技之家",
+      "sourceId": "ithome",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-28T11:02:49.000Z",
+      "summary": "科技之家 12 月 28 日消息，绿联相关型号私有云今日上市，32 吉字节版本到手价 12999 元，64 吉字节版本到手价 14999 元。绿联相关型号尺寸为 294×258×189 毫米，搭载英特尔酷睿 5 相关型号处理器，整机综合异构人工智能算力 33 万亿次运算；搭配相关型号/ 相关型号内存，提供 32 吉字节、64 吉字节两种版本。绿联相关型号配备 6 个硬盘盘位，……",
+      "topics": [
+        "算力芯片",
+        "端侧智能"
+      ],
+      "heat": 87,
+      "image": ""
+    },
+    {
+      "id": "cnblogs-news-智谱相关型号开源-海外开发者-让封闭模式公司更难推销",
+      "title": "智谱相关型号开源！海外开发者：让封闭模式公司更难推销！",
+      "url": "https://news.cnblogs.com/n/848604/",
+      "source": "博客园新闻",
+      "sourceId": "cnblogs-news",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-28T06:21:00.000Z",
+      "summary": "智东西作者李水青编辑心缘 12 月 24 日报道，昨晚，智谱正式开放旗舰模型相关型号的模型权重，提供相关型号和相关型号两个开源版本。作为智谱首款采用架构的旗舰模型，相关型号拥有 750 十亿级别参数规模，智能水平可媲美相关型号参本文链接",
+      "topics": [
+        "开源生态"
+      ],
+      "heat": 77,
+      "image": ""
+    },
+    {
+      "id": "oschina-通用代码生成器光船-特默尔尝鲜版四-上传生成哑数据模式",
+      "title": "通用代码生成器光船，特默尔尝鲜版四，上传生成哑数据模式",
+      "url": "https://www.oschina.net/news/504561",
+      "source": "开源中国",
+      "sourceId": "oschina",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-26T08:05:21.000Z",
+      "summary": "通用代码生成器光船，特默尔尝鲜版四，上传生成哑数据模式通用代码生成器光船，已发布特默尔尝鲜版四。此版本支持在人工智能和伪人工智能脚本中上传一个自定义的模板文件并自动继续完成所有操作。详细视频请见：:////相关型号/ 通用代码生成器光船特默尔版本是支持大语言模型的通用代码生。",
+      "topics": [
+        "多模态"
+      ],
+      "heat": 46,
+      "image": ""
+    },
+    {
+      "id": "ithome-曾承诺-买断无订阅-相关型号取消所有免费人工智能功能-年费超硬件原价",
+      "title": "曾承诺“买断无订阅”：相关型号取消所有免费人工智能功能，年费超硬件原价",
+      "url": "https://www.ithome.com/1/048/713.htm",
+      "source": "科技之家",
+      "sourceId": "ithome",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-28T10:48:33.000Z",
+      "summary": "科技之家 12 月 28 日消息，据安卓报道，当地时间 12 月 24 日，宣布推出名为“相关型号 ”的软件更新，将其便携人工智能设备相关型号全面迁移至公司旗下的相关型号平台。与此同时，在配套的支持文档中明确表示，相关型号的所有人工智能功能均不再免费，这一调整在服务端生效，用户即使跳过软件更新也无法规避。根据的说明，新引入的功能与此前免费提供的基础人工智能功能均被纳入相关型号……",
+      "topics": [
+        "产品应用",
+        "端侧智能"
+      ],
+      "heat": 95,
+      "image": ""
+    },
+    {
+      "id": "oschina-攻击者针对报错细节定制-修复方案-诱导开发者执行恶意命令",
+      "title": "攻击者针对报错细节定制「修复方案」，诱导开发者执行恶意命令",
+      "url": "https://www.oschina.net/news/504555",
+      "source": "开源中国",
+      "sourceId": "oschina",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-25T08:43:53.000Z",
+      "summary": "报道了一种新型攻击手段，套路大致是这样：攻击者集中回复代码托管平台上活跃的报告，给出一套看似对症的「修复方案」，要求开发者粘贴一行命令并运行，实际是从攻击者控制的域名拉取并执行恶意载荷。研究者统计到 36 个账号在 45 个仓库里发了 50 条这样的评论，涉及开放人工智能公司的智能编程工具。",
+      "topics": [
+        "研究论文",
+        "开源生态"
+      ],
+      "heat": 59,
       "image": ""
     }
   ]
