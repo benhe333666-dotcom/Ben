@@ -1,24 +1,24 @@
 {
-  "generatedAt": "2026-12-29T17:58:46.287Z",
+  "generatedAt": "2026-12-29T18:07:52.977Z",
   "cadenceMinutes": 30,
-  "nextUpdateHint": "2026-12-29T18:00:00.000Z",
+  "nextUpdateHint": "2026-12-29T18:30:00.000Z",
   "stats": {
     "total": 140,
     "sourceCount": 26,
     "sourcesSucceeded": 25,
     "sourcesFailed": 1,
     "windowHours": 168,
-    "latestPublishedAt": "2026-12-29T17:35:23.000Z"
+    "latestPublishedAt": "2026-12-29T18:00:00.000Z"
   },
   "topics": [
     {
       "name": "产品应用",
       "count": 66,
-      "heat": 86
+      "heat": 87
     },
     {
       "name": "模型发布",
-      "count": 60,
+      "count": 61,
       "heat": 88
     },
     {
@@ -34,7 +34,7 @@
     {
       "name": "研究论文",
       "count": 23,
-      "heat": 83
+      "heat": 82
     },
     {
       "name": "人工智能动态",
@@ -268,9 +268,9 @@
       "language": "zh",
       "originLanguage": "en",
       "ok": true,
-      "liveOk": true,
-      "fallback": false,
-      "fallbackReason": "",
+      "liveOk": false,
+      "fallback": true,
+      "fallbackReason": "fetch failed",
       "itemCount": 10,
       "displayedCount": 10,
       "latestFetchedAt": "2026-12-29T17:35:23.000Z",
@@ -305,8 +305,8 @@
       "fallbackReason": "",
       "itemCount": 10,
       "displayedCount": 10,
-      "latestFetchedAt": "2026-12-29T16:42:16.000Z",
-      "latestDisplayedAt": "2026-12-29T16:42:16.000Z"
+      "latestFetchedAt": "2026-12-29T18:00:00.000Z",
+      "latestDisplayedAt": "2026-12-29T18:00:00.000Z"
     },
     {
       "id": "hacker-news-ai",
@@ -490,6 +490,23 @@
   ],
   "items": [
     {
+      "id": "towards-data-science-双子座模型相关型号",
+      "title": "双子座模型相关型号",
+      "url": "https://towardsdatascience.com/a-grid-prompt-made-gemini-storyboard-shots-157x-more-distinct/",
+      "source": "数据科学实战社区",
+      "sourceId": "towards-data-science",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-29T18:00:00.000Z",
+      "summary": "产品在，模型，任务，和智能体，57% 首个，失败。双子座模型相关型号首个在数据科学实战社区。",
+      "topics": [
+        "模型发布",
+        "产品应用"
+      ],
+      "heat": 99,
+      "image": ""
+    },
+    {
       "id": "the-decoder-代码来自谷歌双子座模型人工智能模型",
       "title": "代码来自谷歌双子座模型人工智能模型",
       "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
@@ -504,22 +521,6 @@
         "产品应用"
       ],
       "heat": 99,
-      "image": ""
-    },
-    {
-      "id": "towards-data-science-质量人工智能借助大语言模型",
-      "title": "质量人工智能借助大语言模型",
-      "url": "https://towardsdatascience.com/estimating-the-true-quality-of-your-ai-application-with-an-imperfect-llm-judge/",
-      "source": "数据科学实战社区",
-      "sourceId": "towards-data-science",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-29T16:42:16.000Z",
-      "summary": "向面向大语言模型和产品质量质量人工智能借助大语言模型首个在数据科学实战社区。",
-      "topics": [
-        "产品应用"
-      ],
-      "heat": 88,
       "image": ""
     },
     {
@@ -827,6 +828,22 @@
       "image": ""
     },
     {
+      "id": "towards-data-science-质量人工智能借助大语言模型",
+      "title": "质量人工智能借助大语言模型",
+      "url": "https://towardsdatascience.com/estimating-the-true-quality-of-your-ai-application-with-an-imperfect-llm-judge/",
+      "source": "数据科学实战社区",
+      "sourceId": "towards-data-science",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-29T16:42:16.000Z",
+      "summary": "向面向大语言模型和产品质量质量人工智能借助大语言模型首个在数据科学实战社区。",
+      "topics": [
+        "产品应用"
+      ],
+      "heat": 88,
+      "image": ""
+    },
+    {
       "id": "techcrunch-ai-人工智能向使用-和向构建-在-2027",
       "title": "人工智能向使用，和向构建，在 2027",
       "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
@@ -1044,23 +1061,6 @@
         "研究论文"
       ],
       "heat": 81,
-      "image": ""
-    },
-    {
-      "id": "towards-data-science-模型-大语言模型-面向",
-      "title": "模型。大语言模型: 面向",
-      "url": "https://towardsdatascience.com/extraction-models-vs-cheap-llms-what-you-get-for-the-lower-price/",
-      "source": "数据科学实战社区",
-      "sourceId": "towards-data-science",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-28T14:36:00.000Z",
-      "summary": "克劳德模型 5.5，欧洲大模型 5 和模型在数据来自。模型。大语言模型: 面向首个在数据科学实战社区。",
-      "topics": [
-        "模型发布",
-        "产品应用"
-      ],
-      "heat": 79,
       "image": ""
     },
     {
@@ -1318,20 +1318,20 @@
       "image": ""
     },
     {
-      "id": "towards-data-science-克劳德模型智能聊天助手-来自-26-向-117",
-      "title": "克劳德模型智能聊天助手，来自，26 向 +117",
-      "url": "https://towardsdatascience.com/did-a-chatgpt-filename-hurt-the-pass-rate-it-depends-on-one-equals-sign/",
+      "id": "towards-data-science-模型-大语言模型-面向",
+      "title": "模型。大语言模型: 面向",
+      "url": "https://towardsdatascience.com/extraction-models-vs-cheap-llms-what-you-get-for-the-lower-price/",
       "source": "数据科学实战社区",
       "sourceId": "towards-data-science",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-28T12:00:00.000Z",
-      "summary": "143 得分向，5.0 由 23.5 智能聊天助手，在 25%。克劳德模型智能聊天助手，来自，26 向 +117 首个在数据科学实战社区。",
+      "publishedAt": "2026-12-28T14:36:00.000Z",
+      "summary": "克劳德模型 5.5，欧洲大模型 5 和模型在数据来自。模型。大语言模型: 面向首个在数据科学实战社区。",
       "topics": [
         "模型发布",
         "产品应用"
       ],
-      "heat": 77,
+      "heat": 79,
       "image": ""
     },
     {
@@ -1518,7 +1518,7 @@
       "topics": [
         "模型发布"
       ],
-      "heat": 74,
+      "heat": 73,
       "image": ""
     },
     {
@@ -1539,21 +1539,20 @@
       "image": ""
     },
     {
-      "id": "towards-data-science-注入在-模型在支持",
-      "title": "注入在 : 模型在支持",
-      "url": "https://towardsdatascience.com/prompt-injection-detectors-in-practice-testing-three-models-on-a-support-inbox/",
+      "id": "towards-data-science-克劳德模型智能聊天助手-来自-26-向-117",
+      "title": "克劳德模型智能聊天助手，来自，26 向 +117",
+      "url": "https://towardsdatascience.com/did-a-chatgpt-filename-hurt-the-pass-rate-it-depends-on-one-equals-sign/",
       "source": "数据科学实战社区",
       "sourceId": "towards-data-science",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-27T12:24:00.000Z",
-      "summary": "打开，来源和本地大语言模型，在 79 向客户支持。和为什么。注入在 : 模型在支持首个在数据科学实战社区。",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "summary": "143 得分向，5.0 由 23.5 智能聊天助手，在 25%。克劳德模型智能聊天助手，来自，26 向 +117 首个在数据科学实战社区。",
       "topics": [
         "模型发布",
-        "产品应用",
-        "端侧智能"
+        "产品应用"
       ],
-      "heat": 58,
+      "heat": 76,
       "image": ""
     },
     {
@@ -1693,7 +1692,7 @@
         "产品应用",
         "研究论文"
       ],
-      "heat": 89,
+      "heat": 88,
       "image": ""
     },
     {
@@ -1710,7 +1709,7 @@
         "算力芯片",
         "监管安全"
       ],
-      "heat": 73,
+      "heat": 72,
       "image": ""
     },
     {
@@ -1730,20 +1729,21 @@
       "image": ""
     },
     {
-      "id": "towards-data-science-克劳德模型借助技能",
-      "title": "克劳德模型借助技能",
-      "url": "https://towardsdatascience.com/teaching-claude-my-dashboard-style-with-one-reusable-skill/",
+      "id": "towards-data-science-注入在-模型在支持",
+      "title": "注入在 : 模型在支持",
+      "url": "https://towardsdatascience.com/prompt-injection-detectors-in-practice-testing-three-models-on-a-support-inbox/",
       "source": "数据科学实战社区",
       "sourceId": "towards-data-science",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-26T11:09:00.000Z",
-      "summary": "构建技能在克劳德模型向面向克劳德模型借助技能首个在数据科学实战社区。",
+      "publishedAt": "2026-12-27T12:24:00.000Z",
+      "summary": "打开，来源和本地大语言模型，在 79 向客户支持。和为什么。注入在 : 模型在支持首个在数据科学实战社区。",
       "topics": [
         "模型发布",
-        "产品应用"
+        "产品应用",
+        "端侧智能"
       ],
-      "heat": 61,
+      "heat": 58,
       "image": ""
     },
     {
@@ -1862,7 +1862,7 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 81,
+      "heat": 80,
       "image": ""
     },
     {
@@ -1914,21 +1914,20 @@
       "image": ""
     },
     {
-      "id": "towards-data-science-4-克劳德模型代码智能体",
-      "title": "4 克劳德模型代码智能体",
-      "url": "https://towardsdatascience.com/4-design-choices-behind-our-claude-code-agent-that-edits-youtube-shorts/",
+      "id": "towards-data-science-克劳德模型借助技能",
+      "title": "克劳德模型借助技能",
+      "url": "https://towardsdatascience.com/teaching-claude-my-dashboard-style-with-one-reusable-skill/",
       "source": "数据科学实战社区",
       "sourceId": "towards-data-science",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-25T12:00:00.000Z",
-      "summary": "技能作为，作为记忆，面向问题，和评测，来自 634 和分享在代码托管平台。4 克劳德模型代码智能体首个在数据科学实战社区。",
+      "publishedAt": "2026-12-26T11:09:00.000Z",
+      "summary": "构建技能在克劳德模型向面向克劳德模型借助技能首个在数据科学实战社区。",
       "topics": [
         "模型发布",
-        "产品应用",
-        "开源生态"
+        "产品应用"
       ],
-      "heat": 66,
+      "heat": 61,
       "image": ""
     },
     {
@@ -1975,7 +1974,7 @@
       "sourceType": "media",
       "language": "zh",
       "publishedAt": "2026-12-29T10:30:57.000Z",
-      "summary": "文｜王欣逸编辑｜张雨忻 “。”这是萨顿18年前给姚恒帅发来的一封邮件的开头，彼时姚恒帅刚刚在上发表了《 （预条件��序差分学习）》，正着手申请北美的（，强化学习）实验室。当时还是个冷门方向，可选择的学校不多。在安德鲁·巴尔托（，强化学习奠基人之一、后在2024年获得图灵奖）的引荐下，他收到了巴尔托的学生、同为2024年图灵奖得主的理查德·萨顿（ ）的来信。随后，姚恒帅通过了萨……",
+      "summary": "文｜王欣逸编辑｜张雨忻 “。”这是萨顿18年前给姚恒帅发来的一封邮件的开头，彼时姚恒帅刚刚在上发表了《 （预条件时序差分学习）》，正着手申请北美的（，强化学习）实验室。当时还是个冷门方向，可选择的学校不多。在安德鲁·巴尔托（，强化学习奠基人之一、后在2024年获得图灵奖）的引荐下，他收到了巴尔托的学生、同为2024年图灵奖得主的理查德·萨顿（ ）的来信。随后，姚恒帅通过了萨顿……",
       "topics": [
         "模型发布",
         "产品应用",
@@ -2081,23 +2080,23 @@
         "模型发布",
         "监管安全"
       ],
-      "heat": 65,
+      "heat": 64,
       "image": ""
     },
     {
-      "id": "towards-data-science-数据科学实战社区发布人工智能相关动态",
-      "title": "数据科学实战社区发布人工智能相关动态。",
-      "url": "https://towardsdatascience.com/i-spent-2026-evaluating-39-ocr-engines-on-6-tasks/",
+      "id": "towards-data-science-4-克劳德模型代码智能体",
+      "title": "4 克劳德模型代码智能体",
+      "url": "https://towardsdatascience.com/4-design-choices-behind-our-claude-code-agent-that-edits-youtube-shorts/",
       "source": "数据科学实战社区",
       "sourceId": "towards-data-science",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-24T14:18:00.000Z",
-      "summary": "克劳德模型，欧洲大模型，通义千问，和在 93 2026 39 面向 6 任务首个在数据科学实战社区。",
+      "publishedAt": "2026-12-25T12:00:00.000Z",
+      "summary": "技能作为，作为记忆，面向问题，和评测，来自 634 和分享在代码托管平台。4 克劳德模型代码智能体首个在数据科学实战社区。",
       "topics": [
         "模型发布",
         "产品应用",
-        "研究论文"
+        "开源生态"
       ],
       "heat": 66,
       "image": ""
@@ -2224,21 +2223,21 @@
       "image": ""
     },
     {
-      "id": "towards-data-science-训练机器人-五个由-30",
-      "title": "训练机器人。五个由 30%。",
-      "url": "https://towardsdatascience.com/i-trained-my-mujoco-robot-once-five-seeds-showed-mixed-floors-won-by-30/",
+      "id": "towards-data-science-数据科学实战社区发布人工智能相关动态",
+      "title": "数据科学实战社区发布人工智能相关动态。",
+      "url": "https://towardsdatascience.com/i-spent-2026-evaluating-39-ocr-engines-on-6-tasks/",
       "source": "数据科学实战社区",
       "sourceId": "towards-data-science",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-24T12:00:00.000Z",
-      "summary": "规则，和 4，500 在为什么实际。训练机器人。五个由 30%。首个在数据科学实战社区。",
+      "publishedAt": "2026-12-24T14:18:00.000Z",
+      "summary": "克劳德模型，欧洲大模型，通义千问，和在 93 2026 39 面向 6 任务首个在数据科学实战社区。",
       "topics": [
+        "模型发布",
         "产品应用",
-        "端侧智能",
-        "机器人"
+        "研究论文"
       ],
-      "heat": 58,
+      "heat": 66,
       "image": ""
     },
     {
@@ -2307,7 +2306,7 @@
       "topics": [
         "研究论文"
       ],
-      "heat": 76,
+      "heat": 75,
       "image": ""
     },
     {
@@ -2360,21 +2359,21 @@
       "image": ""
     },
     {
-      "id": "towards-data-science-向分享克劳德模型借助安全在谷歌云服务",
-      "title": "向分享克劳德模型借助安全在谷歌云服务",
-      "url": "https://towardsdatascience.com/how-to-share-claude-dashboards-with-row-level-security-on-google-cloud/",
+      "id": "towards-data-science-训练机器人-五个由-30",
+      "title": "训练机器人。五个由 30%。",
+      "url": "https://towardsdatascience.com/i-trained-my-mujoco-robot-once-five-seeds-showed-mixed-floors-won-by-30/",
       "source": "数据科学实战社区",
       "sourceId": "towards-data-science",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-23T14:00:00.000Z",
-      "summary": "借助克劳德模型技能，和。向分享克劳德模型借助安全在谷歌云服务首个在数据科学实战社区。",
+      "publishedAt": "2026-12-24T12:00:00.000Z",
+      "summary": "规则，和 4，500 在为什么实际。训练机器人。五个由 30%。首个在数据科学实战社区。",
       "topics": [
-        "模型发布",
         "产品应用",
-        "监管安全"
+        "端侧智能",
+        "机器人"
       ],
-      "heat": 66,
+      "heat": 58,
       "image": ""
     },
     {
@@ -2425,7 +2424,7 @@
         "多模态",
         "开源生态"
       ],
-      "heat": 81,
+      "heat": 80,
       "image": ""
     },
     {
@@ -2478,19 +2477,21 @@
       "image": ""
     },
     {
-      "id": "towards-data-science-7-向人工智能-来自数据向",
-      "title": "7 向人工智能，来自数据向",
-      "url": "https://towardsdatascience.com/7-steps-to-ai-ready-production-tables-from-data-catalog-to-evals/",
+      "id": "towards-data-science-向分享克劳德模型借助安全在谷歌云服务",
+      "title": "向分享克劳德模型借助安全在谷歌云服务",
+      "url": "https://towardsdatascience.com/how-to-share-claude-dashboards-with-row-level-security-on-google-cloud/",
       "source": "数据科学实战社区",
       "sourceId": "towards-data-science",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-23T12:00:00.000Z",
-      "summary": "8.4% 呼吁数据面向人工智能。这里数据团队新增上下文和向面向人工智能智能体。7 向人工智能，来自数据向首个在数据科学实战社区。",
+      "publishedAt": "2026-12-23T14:00:00.000Z",
+      "summary": "借助克劳德模型技能，和。向分享克劳德模型借助安全在谷歌云服务首个在数据科学实战社区。",
       "topics": [
-        "产品应用"
+        "模型发布",
+        "产品应用",
+        "监管安全"
       ],
-      "heat": 48,
+      "heat": 66,
       "image": ""
     },
     {
@@ -2714,7 +2715,7 @@
         "模型发布",
         "算力芯片"
       ],
-      "heat": 97,
+      "heat": 96,
       "image": ""
     },
     {
@@ -2764,7 +2765,7 @@
       "topics": [
         "监管安全"
       ],
-      "heat": 60,
+      "heat": 59,
       "image": ""
     },
     {
