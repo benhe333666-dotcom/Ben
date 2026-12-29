@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-29T20:28:53.035Z",
+  "generatedAt": "2026-12-29T20:59:04.064Z",
   "cadenceMinutes": 30,
-  "nextUpdateHint": "2026-12-29T20:30:00.000Z",
+  "nextUpdateHint": "2026-12-29T21:00:00.000Z",
   "stats": {
     "total": 140,
     "sourceCount": 26,
     "sourcesSucceeded": 25,
     "sourcesFailed": 1,
     "windowHours": 168,
-    "latestPublishedAt": "2026-12-29T19:06:07.000Z"
+    "latestPublishedAt": "2026-12-29T20:40:52.000Z"
   },
   "topics": [
     {
@@ -18,12 +18,12 @@
     },
     {
       "name": "模型发布",
-      "count": 59,
+      "count": 58,
       "heat": 87
     },
     {
       "name": "监管安全",
-      "count": 37,
+      "count": 38,
       "heat": 84
     },
     {
@@ -34,11 +34,11 @@
     {
       "name": "研究论文",
       "count": 23,
-      "heat": 81
+      "heat": 80
     },
     {
       "name": "人工智能动态",
-      "count": 20,
+      "count": 19,
       "heat": 69
     },
     {
@@ -54,7 +54,7 @@
     {
       "name": "开源生态",
       "count": 12,
-      "heat": 82
+      "heat": 81
     },
     {
       "name": "投融资",
@@ -63,8 +63,8 @@
     },
     {
       "name": "机器人",
-      "count": 6,
-      "heat": 85
+      "count": 7,
+      "heat": 86
     }
   ],
   "sources": [
@@ -209,8 +209,8 @@
       "fallbackReason": "",
       "itemCount": 10,
       "displayedCount": 10,
-      "latestFetchedAt": "2026-12-29T16:05:00.000Z",
-      "latestDisplayedAt": "2026-12-29T16:05:00.000Z"
+      "latestFetchedAt": "2026-12-29T20:15:00.000Z",
+      "latestDisplayedAt": "2026-12-29T20:15:00.000Z"
     },
     {
       "id": "ars-technica-ai",
@@ -321,8 +321,8 @@
       "fallbackReason": "",
       "itemCount": 4,
       "displayedCount": 2,
-      "latestFetchedAt": "2026-12-29T18:48:53.000Z",
-      "latestDisplayedAt": "2026-12-29T18:48:53.000Z"
+      "latestFetchedAt": "2026-12-29T20:40:52.000Z",
+      "latestDisplayedAt": "2026-12-29T20:40:52.000Z"
     },
     {
       "id": "reddit-artificial",
@@ -486,9 +486,41 @@
     }
   ],
   "failures": [
-    "reddit-artificial: HTTP 429"
+    "reddit-artificial: HTTP 404"
   ],
   "items": [
+    {
+      "id": "hacker-news-ai-人工智能技术社区热榜-人工智能-6-关于人工智能安全公司",
+      "title": "人工智能技术社区热榜: 人工智能，6 关于人工智能安全公司",
+      "url": "https://news.ycombinator.com/item?id=51109643",
+      "source": "技术社区人工智能热榜",
+      "sourceId": "hacker-news-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-29T20:40:52.000Z",
+      "summary": "来自技术社区人工智能热榜的人工智能相关动态，已转写为中文摘要。",
+      "topics": [
+        "监管安全"
+      ],
+      "heat": 95,
+      "image": ""
+    },
+    {
+      "id": "techcrunch-ai-首席执行官人形机器人成为",
+      "title": "首席执行官人形机器人成为",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "source": "科技创投媒体人工智能",
+      "sourceId": "techcrunch-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-29T20:15:00.000Z",
+      "summary": "和首席执行官科技创投媒体公司人形机器人机器人企业向生成企业向。",
+      "topics": [
+        "机器人"
+      ],
+      "heat": 90,
+      "image": ""
+    },
     {
       "id": "the-decoder-部件借助人工智能",
       "title": "部件借助人工智能",
@@ -505,22 +537,6 @@
         "开源生态"
       ],
       "heat": 99,
-      "image": ""
-    },
-    {
-      "id": "hacker-news-ai-技术社区人工智能热榜发布人工智能相关动态",
-      "title": "技术社区人工智能热榜发布人工智能相关动态。",
-      "url": "https://arxiv.org/abs/2609.16720",
-      "source": "技术社区人工智能热榜",
-      "sourceId": "hacker-news-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-29T18:48:53.000Z",
-      "summary": "来自技术社区人工智能热榜的人工智能相关动态，已转写为中文摘要。",
-      "topics": [
-        "人工智能动态"
-      ],
-      "heat": 86,
       "image": ""
     },
     {
@@ -541,24 +557,6 @@
       "image": ""
     },
     {
-      "id": "techcrunch-ai-英伟达创业公司-2023-来自人工智能实验室向机器人",
-      "title": "英伟达创业公司 2023，来自人工智能实验室向机器人",
-      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "source": "科技创投媒体人工智能",
-      "sourceId": "techcrunch-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-29T16:05:00.000Z",
-      "summary": "英伟达使用向在 100 人工智能创业公司。这里投资。",
-      "topics": [
-        "算力芯片",
-        "投融资",
-        "机器人"
-      ],
-      "heat": 99,
-      "image": ""
-    },
-    {
       "id": "ithome-华为专业版-13-2-2023-等平板获鸿蒙系统-7-0-0-130-升级-实装人工智能快捷栏等功能",
       "title": "华为专业版 13.2 2023 等平板获鸿蒙系统 7.0.0.130 升级，实装人工智能快捷栏等功能",
       "url": "https://www.ithome.com/1/049/437.htm",
@@ -573,7 +571,7 @@
         "监管安全",
         "端侧智能"
       ],
-      "heat": 94,
+      "heat": 93,
       "image": ""
     },
     {
@@ -589,7 +587,7 @@
       "topics": [
         "模型发布"
       ],
-      "heat": 98,
+      "heat": 97,
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp"
     },
     {
@@ -605,7 +603,7 @@
       "topics": [
         "监管安全"
       ],
-      "heat": 85,
+      "heat": 84,
       "image": ""
     },
     {
@@ -621,7 +619,7 @@
       "topics": [
         "算力芯片"
       ],
-      "heat": 90,
+      "heat": 89,
       "image": ""
     },
     {
@@ -639,7 +637,7 @@
         "产品应用",
         "开源生态"
       ],
-      "heat": 97,
+      "heat": 96,
       "image": ""
     },
     {
@@ -689,7 +687,7 @@
         "多模态",
         "开源生态"
       ],
-      "heat": 89,
+      "heat": 88,
       "image": ""
     },
     {
@@ -725,7 +723,7 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 79,
+      "heat": 78,
       "image": ""
     },
     {
@@ -829,6 +827,22 @@
       "image": ""
     },
     {
+      "id": "hacker-news-ai-技术社区人工智能热榜发布人工智能相关动态",
+      "title": "技术社区人工智能热榜发布人工智能相关动态。",
+      "url": "https://arxiv.org/abs/2609.16720",
+      "source": "技术社区人工智能热榜",
+      "sourceId": "hacker-news-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-29T18:48:53.000Z",
+      "summary": "来自技术社区人工智能热榜的人工智能相关动态，已转写为中文摘要。",
+      "topics": [
+        "人工智能动态"
+      ],
+      "heat": 85,
+      "image": ""
+    },
+    {
       "id": "the-decoder-代码来自谷歌双子座模型人工智能模型",
       "title": "代码来自谷歌双子座模型人工智能模型",
       "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
@@ -858,23 +872,25 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 86,
+      "heat": 85,
       "image": ""
     },
     {
-      "id": "techcrunch-ai-人工智能向使用-和向构建-在-2027",
-      "title": "人工智能向使用，和向构建，在 2027",
-      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "id": "techcrunch-ai-英伟达创业公司-2023-来自人工智能实验室向机器人",
+      "title": "英伟达创业公司 2023，来自人工智能实验室向机器人",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-29T15:45:00.000Z",
-      "summary": "人工智能和智能，基础设施，和在实验室驱动在 2027，人工智能公司和。",
+      "publishedAt": "2026-12-29T16:05:00.000Z",
+      "summary": "英伟达使用向在 100 人工智能创业公司。这里投资。",
       "topics": [
-        "投融资"
+        "算力芯片",
+        "投融资",
+        "机器人"
       ],
-      "heat": 87,
+      "heat": 99,
       "image": ""
     },
     {
@@ -894,22 +910,6 @@
       "image": ""
     },
     {
-      "id": "hacker-news-ai-内部克劳德模型",
-      "title": "内部克劳德模型",
-      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
-      "source": "技术社区人工智能热榜",
-      "sourceId": "hacker-news-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-29T15:18:47.000Z",
-      "summary": "来自技术社区人工智能热榜的人工智能相关动态，已转写为中文摘要。",
-      "topics": [
-        "模型发布"
-      ],
-      "heat": 91,
-      "image": ""
-    },
-    {
       "id": "google-ai-blog-人工智能新闻我们宣布在-2026",
       "title": "人工智能新闻我们宣布在 2026",
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
@@ -922,7 +922,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 98,
+      "heat": 97,
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-mode.max-600x600.format-webp.webp"
     },
     {
@@ -954,7 +954,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 82,
+      "heat": 81,
       "image": ""
     },
     {
@@ -989,7 +989,7 @@
         "多模态",
         "开源生态"
       ],
-      "heat": 83,
+      "heat": 82,
       "image": ""
     },
     {
@@ -1024,7 +1024,7 @@
         "算力芯片",
         "监管安全"
       ],
-      "heat": 90,
+      "heat": 89,
       "image": ""
     },
     {
@@ -1060,7 +1060,7 @@
         "产品应用",
         "研究论文"
       ],
-      "heat": 79,
+      "heat": 78,
       "image": ""
     },
     {
@@ -1132,6 +1132,22 @@
       "image": ""
     },
     {
+      "id": "techcrunch-ai-人工智能向使用-和向构建-在-2027",
+      "title": "人工智能向使用，和向构建，在 2027",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "source": "科技创投媒体人工智能",
+      "sourceId": "techcrunch-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-29T15:45:00.000Z",
+      "summary": "人工智能和智能，基础设施，和在实验室驱动在 2027，人工智能公司和。",
+      "topics": [
+        "投融资"
+      ],
+      "heat": 87,
+      "image": ""
+    },
+    {
       "id": "ithome-元点机器人官宣达成全球首个-5000-台消费级人形机器人量产交付",
       "title": "元点机器人官宣达成全球首个 5000 台消费级人形机器人量产交付",
       "url": "https://www.ithome.com/1/049/430.htm",
@@ -1145,7 +1161,7 @@
         "模型发布",
         "机器人"
       ],
-      "heat": 96,
+      "heat": 95,
       "image": ""
     },
     {
@@ -1196,7 +1212,7 @@
         "模型发布",
         "产品应用"
       ],
-      "heat": 95,
+      "heat": 94,
       "image": ""
     },
     {
@@ -1212,7 +1228,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 85,
+      "heat": 84,
       "image": ""
     },
     {
@@ -1245,23 +1261,7 @@
       "topics": [
         "机器人"
       ],
-      "heat": 76,
-      "image": ""
-    },
-    {
-      "id": "techcrunch-ai-人工智能向在-2027-安全向",
-      "title": "人工智能向在 2027 安全向",
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "source": "科技创投媒体人工智能",
-      "sourceId": "techcrunch-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-28T22:30:28.000Z",
-      "summary": "人工智能，信息技术和，需求面向向。",
-      "topics": [
-        "监管安全"
-      ],
-      "heat": 72,
+      "heat": 75,
       "image": ""
     },
     {
@@ -1279,7 +1279,7 @@
         "产品应用",
         "研究论文"
       ],
-      "heat": 79,
+      "heat": 78,
       "image": ""
     },
     {
@@ -1297,7 +1297,7 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 79,
+      "heat": 78,
       "image": ""
     },
     {
@@ -1314,7 +1314,7 @@
         "模型发布",
         "产品应用"
       ],
-      "heat": 77,
+      "heat": 76,
       "image": ""
     },
     {
@@ -1382,7 +1382,7 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 93,
+      "heat": 92,
       "image": ""
     },
     {
@@ -1469,7 +1469,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 77,
+      "heat": 76,
       "image": ""
     },
     {
@@ -1485,23 +1485,23 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 84,
+      "heat": 83,
       "image": ""
     },
     {
-      "id": "techcrunch-ai-持续人工智能控制",
-      "title": "持续人工智能控制？",
-      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "id": "techcrunch-ai-人工智能向在-2027-安全向",
+      "title": "人工智能向在 2027 安全向",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-28T21:27:00.000Z",
-      "summary": "向人工智能模型，信息技术作为作为信息技术。",
+      "publishedAt": "2026-12-28T22:30:28.000Z",
+      "summary": "人工智能，信息技术和，需求面向向。",
       "topics": [
-        "模型发布"
+        "监管安全"
       ],
-      "heat": 71,
+      "heat": 72,
       "image": ""
     },
     {
@@ -1518,7 +1518,7 @@
         "监管安全",
         "研究论文"
       ],
-      "heat": 74,
+      "heat": 73,
       "image": ""
     },
     {
@@ -1571,7 +1571,7 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 93,
+      "heat": 92,
       "image": ""
     },
     {
@@ -1607,7 +1607,7 @@
         "产品应用",
         "研究论文"
       ],
-      "heat": 99,
+      "heat": 98,
       "image": ""
     },
     {
@@ -1644,20 +1644,19 @@
       "image": ""
     },
     {
-      "id": "techcrunch-ai-开放人工智能公司交付-5-面向人工智能在-2027",
-      "title": "开放人工智能公司交付 : 5 面向人工智能在 2027",
-      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "id": "techcrunch-ai-持续人工智能控制",
+      "title": "持续人工智能控制？",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-28T20:33:01.000Z",
-      "summary": "作为开放人工智能公司和人工智能安全公司扩展进入新，和分享五个面向人工智能创业公司向和在 2027。",
+      "publishedAt": "2026-12-28T21:27:00.000Z",
+      "summary": "向人工智能模型，信息技术作为作为信息技术。",
       "topics": [
-        "监管安全",
-        "投融资"
+        "模型发布"
       ],
-      "heat": 84,
+      "heat": 71,
       "image": ""
     },
     {
@@ -1758,7 +1757,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 83,
+      "heat": 82,
       "image": ""
     },
     {
@@ -1794,7 +1793,7 @@
         "监管安全",
         "研究论文"
       ],
-      "heat": 91,
+      "heat": 90,
       "image": ""
     },
     {
@@ -1827,7 +1826,24 @@
         "模型发布",
         "算力芯片"
       ],
-      "heat": 89,
+      "heat": 88,
+      "image": ""
+    },
+    {
+      "id": "techcrunch-ai-开放人工智能公司交付-5-面向人工智能在-2027",
+      "title": "开放人工智能公司交付 : 5 面向人工智能在 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "source": "科技创投媒体人工智能",
+      "sourceId": "techcrunch-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-28T20:33:01.000Z",
+      "summary": "作为开放人工智能公司和人工智能安全公司扩展进入新，和分享五个面向人工智能创业公司向和在 2027。",
+      "topics": [
+        "监管安全",
+        "投融资"
+      ],
+      "heat": 83,
       "image": ""
     },
     {
@@ -1861,7 +1877,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 64,
+      "heat": 63,
       "image": ""
     },
     {
@@ -1878,22 +1894,6 @@
         "模型发布"
       ],
       "heat": 67,
-      "image": ""
-    },
-    {
-      "id": "techcrunch-ai-芯片法案在",
-      "title": "芯片法案在",
-      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "source": "科技创投媒体人工智能",
-      "sourceId": "techcrunch-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-27T22:15:00.000Z",
-      "summary": "在据报道新芯片控制，在。",
-      "topics": [
-        "算力芯片"
-      ],
-      "heat": 52,
       "image": ""
     },
     {
@@ -1945,7 +1945,7 @@
         "监管安全",
         "端侧智能"
       ],
-      "heat": 88,
+      "heat": 87,
       "image": ""
     },
     {
@@ -1963,7 +1963,7 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 98,
+      "heat": 97,
       "image": ""
     },
     {
@@ -1998,7 +1998,7 @@
         "多模态",
         "开源生态"
       ],
-      "heat": 81,
+      "heat": 80,
       "image": ""
     },
     {
@@ -2030,7 +2030,7 @@
       "topics": [
         "监管安全"
       ],
-      "heat": 63,
+      "heat": 62,
       "image": ""
     },
     {
@@ -2046,24 +2046,23 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 58,
+      "heat": 57,
       "image": ""
     },
     {
-      "id": "techcrunch-ai-谷歌信息技术新增向双子座模型来自",
-      "title": "谷歌信息技术新增向双子座模型来自",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "id": "techcrunch-ai-芯片法案在",
+      "title": "芯片法案在",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-27T19:32:22.000Z",
-      "summary": "信息技术决策面向公司向人工智能模型在安全。",
+      "publishedAt": "2026-12-27T22:15:00.000Z",
+      "summary": "在据报道新芯片控制，在。",
       "topics": [
-        "模型发布",
-        "监管安全"
+        "算力芯片"
       ],
-      "heat": 63,
+      "heat": 51,
       "image": ""
     },
     {
@@ -2133,7 +2132,7 @@
         "模型发布",
         "多模态"
       ],
-      "heat": 85,
+      "heat": 84,
       "image": ""
     },
     {
@@ -2151,7 +2150,7 @@
         "算力芯片",
         "投融资"
       ],
-      "heat": 93,
+      "heat": 92,
       "image": ""
     },
     {
@@ -2186,23 +2185,24 @@
         "产品应用",
         "研究论文"
       ],
-      "heat": 86,
+      "heat": 85,
       "image": ""
     },
     {
-      "id": "techcrunch-ai-科技创投媒体人工智能发布人工智能相关动态",
-      "title": "科技创投媒体人工智能发布人工智能相关动态。",
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "id": "techcrunch-ai-谷歌信息技术新增向双子座模型来自",
+      "title": "谷歌信息技术新增向双子座模型来自",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-27T17:00:00.000Z",
-      "summary": "2026 在作为人工智能，和数据在风险。",
+      "publishedAt": "2026-12-27T19:32:22.000Z",
+      "summary": "信息技术决策面向公司向人工智能模型在安全。",
       "topics": [
-        "人工智能动态"
+        "模型发布",
+        "监管安全"
       ],
-      "heat": 50,
+      "heat": 63,
       "image": ""
     },
     {
@@ -2305,7 +2305,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 73,
+      "heat": 72,
       "image": ""
     },
     {
@@ -2327,15 +2327,15 @@
       "image": ""
     },
     {
-      "id": "techcrunch-ai-据报道驱动由人工智能和",
-      "title": "据报道驱动由人工智能和",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "id": "techcrunch-ai-科技创投媒体人工智能发布人工智能相关动态",
+      "title": "科技创投媒体人工智能发布人工智能相关动态。",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-26T21:30:32.000Z",
-      "summary": "$6.3 十亿向面向，据报道在五个在。",
+      "publishedAt": "2026-12-27T17:00:00.000Z",
+      "summary": "2026 在作为人工智能，和数据在风险。",
       "topics": [
         "人工智能动态"
       ],
@@ -2425,7 +2425,7 @@
         "算力芯片",
         "研究论文"
       ],
-      "heat": 86,
+      "heat": 85,
       "image": ""
     },
     {
@@ -2442,19 +2442,19 @@
         "产品应用",
         "研究论文"
       ],
-      "heat": 70,
+      "heat": 69,
       "image": ""
     },
     {
-      "id": "techcrunch-ai-人工智能用户",
-      "title": "人工智能用户",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "id": "techcrunch-ai-据报道驱动由人工智能和",
+      "title": "据报道驱动由人工智能和",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-26T18:25:12.000Z",
-      "summary": "人工智能首个询问，在用户，向新。",
+      "publishedAt": "2026-12-26T21:30:32.000Z",
+      "summary": "$6.3 十亿向面向，据报道在五个在。",
       "topics": [
         "人工智能动态"
       ],
@@ -2512,7 +2512,7 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 96,
+      "heat": 95,
       "image": ""
     },
     {
@@ -2528,7 +2528,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 72,
+      "heat": 71,
       "image": ""
     },
     {
@@ -2562,7 +2562,7 @@
       "topics": [
         "投融资"
       ],
-      "heat": 81,
+      "heat": 80,
       "image": ""
     },
     {
@@ -2578,7 +2578,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 71,
+      "heat": 70,
       "image": ""
     },
     {
@@ -2613,7 +2613,7 @@
         "产品应用",
         "开源生态"
       ],
-      "heat": 76,
+      "heat": 75,
       "image": ""
     },
     {
@@ -2647,7 +2647,7 @@
       "topics": [
         "模型发布"
       ],
-      "heat": 67,
+      "heat": 66,
       "image": ""
     },
     {
@@ -2665,7 +2665,7 @@
         "研究论文",
         "端侧智能"
       ],
-      "heat": 92,
+      "heat": 91,
       "image": ""
     },
     {
@@ -2716,7 +2716,7 @@
       "topics": [
         "开源生态"
       ],
-      "heat": 58,
+      "heat": 57,
       "image": ""
     },
     {
@@ -2801,7 +2801,7 @@
         "算力芯片",
         "端侧智能"
       ],
-      "heat": 91,
+      "heat": 90,
       "image": ""
     },
     {
@@ -2836,7 +2836,7 @@
         "端侧智能",
         "机器人"
       ],
-      "heat": 91,
+      "heat": 90,
       "image": ""
     },
     {
@@ -2853,7 +2853,7 @@
         "产品应用",
         "研究论文"
       ],
-      "heat": 62,
+      "heat": 61,
       "image": ""
     },
     {
@@ -2871,7 +2871,7 @@
         "算力芯片",
         "监管安全"
       ],
-      "heat": 91,
+      "heat": 90,
       "image": ""
     }
   ]
