@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2027-01-01T00:34:16.187Z",
+  "generatedAt": "2027-01-01T01:04:20.710Z",
   "cadenceMinutes": 30,
-  "nextUpdateHint": "2027-01-01T01:00:00.000Z",
+  "nextUpdateHint": "2027-01-01T01:30:00.000Z",
   "stats": {
-    "total": 139,
+    "total": 138,
     "sourceCount": 26,
     "sourcesSucceeded": 24,
     "sourcesFailed": 2,
     "windowHours": 168,
-    "latestPublishedAt": "2027-01-01T00:30:34.000Z"
+    "latestPublishedAt": "2027-01-01T01:00:00.000Z"
   },
   "topics": [
     {
       "name": "模型发布",
-      "count": 58,
+      "count": 60,
       "heat": 79
     },
     {
@@ -22,39 +22,39 @@
       "heat": 77
     },
     {
-      "name": "监管安全",
-      "count": 31,
-      "heat": 77
-    },
-    {
       "name": "算力芯片",
       "count": 27,
-      "heat": 84
+      "heat": 86
+    },
+    {
+      "name": "监管安全",
+      "count": 30,
+      "heat": 77
     },
     {
       "name": "研究论文",
       "count": 25,
-      "heat": 80
+      "heat": 79
     },
     {
       "name": "端侧智能",
       "count": 19,
-      "heat": 81
+      "heat": 82
     },
     {
       "name": "多模态",
-      "count": 13,
-      "heat": 74
-    },
-    {
-      "name": "投融资",
-      "count": 10,
-      "heat": 74
+      "count": 12,
+      "heat": 75
     },
     {
       "name": "人工智能动态",
+      "count": 13,
+      "heat": 68
+    },
+    {
+      "name": "投融资",
       "count": 11,
-      "heat": 65
+      "heat": 74
     },
     {
       "name": "开源生态",
@@ -63,8 +63,8 @@
     },
     {
       "name": "机器人",
-      "count": 7,
-      "heat": 64
+      "count": 6,
+      "heat": 74
     }
   ],
   "sources": [
@@ -319,10 +319,10 @@
       "liveOk": true,
       "fallback": false,
       "fallbackReason": "",
-      "itemCount": 4,
-      "displayedCount": 4,
-      "latestFetchedAt": "2026-12-31T23:58:38.000Z",
-      "latestDisplayedAt": "2026-12-31T23:58:38.000Z"
+      "itemCount": 3,
+      "displayedCount": 3,
+      "latestFetchedAt": "2026-12-31T22:33:02.000Z",
+      "latestDisplayedAt": "2026-12-31T22:33:02.000Z"
     },
     {
       "id": "reddit-artificial",
@@ -401,8 +401,8 @@
       "fallbackReason": "",
       "itemCount": 9,
       "displayedCount": 9,
-      "latestFetchedAt": "2026-12-31T03:41:23.000Z",
-      "latestDisplayedAt": "2026-12-31T03:41:23.000Z"
+      "latestFetchedAt": "2026-12-31T08:16:03.000Z",
+      "latestDisplayedAt": "2026-12-31T08:16:03.000Z"
     },
     {
       "id": "leiphone",
@@ -433,8 +433,8 @@
       "fallbackReason": "",
       "itemCount": 13,
       "displayedCount": 13,
-      "latestFetchedAt": "2026-12-31T12:52:31.000Z",
-      "latestDisplayedAt": "2026-12-31T12:52:31.000Z"
+      "latestFetchedAt": "2027-01-01T01:00:00.000Z",
+      "latestDisplayedAt": "2027-01-01T01:00:00.000Z"
     },
     {
       "id": "ithome",
@@ -449,8 +449,8 @@
       "fallbackReason": "",
       "itemCount": 24,
       "displayedCount": 24,
-      "latestFetchedAt": "2027-01-01T00:30:34.000Z",
-      "latestDisplayedAt": "2027-01-01T00:30:34.000Z"
+      "latestFetchedAt": "2027-01-01T00:42:48.000Z",
+      "latestDisplayedAt": "2027-01-01T00:42:48.000Z"
     },
     {
       "id": "oschina",
@@ -486,41 +486,58 @@
     }
   ],
   "failures": [
-    "reddit-artificial: HTTP 404",
+    "reddit-artificial: HTTP 429",
     "leiphone: HTTP 403"
   ],
   "items": [
     {
-      "id": "ithome-安全人员跨年也得加班-美国国家安全局点名四类受人工智能威胁的密码技术",
-      "title": "安全人员跨年也得加班？美国国家安全局点名四类受人工智能威胁的密码技术",
-      "url": "https://www.ithome.com/1/050/685.htm",
+      "id": "thirty-six-kr-美股三大指数集体收跌-人工智能安全公司跌超5",
+      "title": "美股三大指数集体收跌，人工智能安全公司跌超5%",
+      "url": "https://36kr.com/newsflashes/4136827565614848?f=rss",
+      "source": "三十六氪",
+      "sourceId": "thirty-six-kr",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2027-01-01T01:00:00.000Z",
+      "summary": "36氪获悉，12月31日收盘，美股三大指数集体下跌，道指跌0.88%，纳指跌0.96%，标普500指数跌0.9%；今年标普500指数累涨6.14%，纳指累涨5.38%，道指累涨3.03%。大型科技股多数下跌，人工智能安全公司跌超5%，英特尔、英伟达、微软跌超1%，苹果、亚马逊、元宇宙平台公司、谷歌小幅下跌；特斯拉、奈飞小幅上涨。热门中概股涨多跌少，微博涨超3%，哔哩哔哩、理想……",
+      "topics": [
+        "算力芯片",
+        "监管安全"
+      ],
+      "heat": 99,
+      "image": ""
+    },
+    {
+      "id": "ithome-惨烈-英伟达-2026-股价大跌近-28-市值蒸发-43-75-三个月跌去近半个自己",
+      "title": "惨烈！英伟达 2026 股价大跌近 28%、市值蒸发 43.75%，三个月跌去近半个自己",
+      "url": "https://www.ithome.com/1/050/686.htm",
       "source": "科技之家",
       "sourceId": "ithome",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2027-01-01T00:30:34.000Z",
-      "summary": "科技之家 1 月 1 日消息，大洋彼岸准备欢度跨年夜之际，美国国家安全局（）点名了多种受到人工智能技术进步威胁的密码算法。据《 》报道，当地时间 12 月 30 日，美国国家安全局、网络安全和基础设施安全局（）、国家标准与技术研究院（）、国家情报总监办公室和国家网络安全总监办公室联合发布公告，要求加快用后量子密码技术替换四类现有密码技术的步伐，以应对日益迫近的人工智能威胁。早……",
+      "publishedAt": "2027-01-01T00:42:48.000Z",
+      "summary": "科技之家 1 月 1 日消息，截至 2026 年最后一个交易日，英伟达公司 2026 年股价下跌 27.69%，市值蒸发 2.52 万亿美元 （科技之家注：现汇率约合 16.82 万亿元人民币），创 2022 年以来最差年度表现。科技之家发稿前查询英伟达股价，当地时间 2026 年 12 月 31 日美股收盘（北京时间 2027 年 1 月 1 日凌晨 5 点）报收 134.……",
       "topics": [
-        "监管安全",
-        "研究论文"
+        "算力芯片",
+        "端侧智能"
       ],
-      "heat": 92,
+      "heat": 99,
       "image": ""
     },
     {
-      "id": "hacker-news-ai-解释人工智能安全公司决策",
-      "title": ": 解释人工智能安全公司决策？",
-      "url": "https://news.ycombinator.com/item?id=51140488",
+      "id": "hacker-news-ai-旗舰模型-5-5-许可",
+      "title": ": 旗舰模型 5.5 许可",
+      "url": "https://news.ycombinator.com/item?id=51139671",
       "source": "技术社区人工智能热榜",
       "sourceId": "hacker-news-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-31T23:58:38.000Z",
+      "publishedAt": "2026-12-31T22:33:02.000Z",
       "summary": "来自技术社区人工智能热榜的人工智能相关动态，已转写为中文摘要。",
       "topics": [
-        "监管安全"
+        "人工智能动态"
       ],
-      "heat": 95,
+      "heat": 85,
       "image": ""
     },
     {
@@ -536,7 +553,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 87,
+      "heat": 86,
       "image": ""
     },
     {
@@ -554,23 +571,7 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 99,
-      "image": ""
-    },
-    {
-      "id": "thirty-six-kr-美股大型科技股盘前普跌-谷歌跌超1",
-      "title": "美股大型科技股盘前普跌，谷歌跌超1%",
-      "url": "https://36kr.com/newsflashes/4136133454866185?f=rss",
-      "source": "三十六氪",
-      "sourceId": "thirty-six-kr",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-31T12:52:31.000Z",
-      "summary": "36氪获悉，美股大型科技股盘前普跌，截至发稿，英特尔、谷歌跌超1%，英伟达跌0.91%，元宇宙平台公司跌0.81%，特斯拉跌0.71%，微软跌0.55%，苹果跌0.34%，奈飞跌0.3%。",
-      "topics": [
-        "算力芯片"
-      ],
-      "heat": 86,
+      "heat": 98,
       "image": ""
     },
     {
@@ -604,7 +605,7 @@
       "topics": [
         "端侧智能"
       ],
-      "heat": 80,
+      "heat": 79,
       "image": ""
     },
     {
@@ -620,7 +621,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 78,
+      "heat": 77,
       "image": "https://media.wired.com/photos/6b1c881877c105c5dfd4dc3a/master/pass/New-Way-To-Lose-Money-Stocks.jpg"
     },
     {
@@ -636,7 +637,24 @@
       "topics": [
         "研究论文"
       ],
-      "heat": 74,
+      "heat": 73,
+      "image": ""
+    },
+    {
+      "id": "qbitai-这年头具身大模型的就业面-属实有点广了啊",
+      "title": "这年头具身大模型的就业面，属实有点广了啊…",
+      "url": "https://www.qbitai.com/2026/12/520408.html",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-31T08:16:03.000Z",
+      "summary": "模型能力用于新的行业作业任务",
+      "topics": [
+        "模型发布",
+        "机器人"
+      ],
+      "heat": 89,
       "image": ""
     },
     {
@@ -653,24 +671,7 @@
         "多模态",
         "端侧智能"
       ],
-      "heat": 73,
-      "image": ""
-    },
-    {
-      "id": "qbitai-200-任务零样本泛化-89倍效率硬刚-具身模型-支楞-起来了",
-      "title": "200+任务零样本泛化、89倍效率硬刚！具身模型“支楞”起来了",
-      "url": "https://www.qbitai.com/2026/12/520277.html",
-      "source": "量子位",
-      "sourceId": "qbitai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-31T03:41:23.000Z",
-      "summary": "来自权威公开来源的人工智能相关动态，点击原文查看完整报道。",
-      "topics": [
-        "模型发布",
-        "机器人"
-      ],
-      "heat": 86,
+      "heat": 72,
       "image": ""
     },
     {
@@ -706,7 +707,7 @@
         "研究论文",
         "多模态"
       ],
-      "heat": 76,
+      "heat": 75,
       "image": ""
     },
     {
@@ -794,19 +795,19 @@
       "image": ""
     },
     {
-      "id": "hacker-news-ai-旗舰模型-5-5-许可",
-      "title": ": 旗舰模型 5.5 许可",
-      "url": "https://news.ycombinator.com/item?id=51139671",
+      "id": "hacker-news-ai-向克劳德模型",
+      "title": ": 向克劳德模型？",
+      "url": "https://news.ycombinator.com/item?id=51139409",
       "source": "技术社区人工智能热榜",
       "sourceId": "hacker-news-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-31T22:33:02.000Z",
+      "publishedAt": "2026-12-31T22:05:00.000Z",
       "summary": "来自技术社区人工智能热榜的人工智能相关动态，已转写为中文摘要。",
       "topics": [
-        "人工智能动态"
+        "模型发布"
       ],
-      "heat": 85,
+      "heat": 93,
       "image": ""
     },
     {
@@ -823,7 +824,7 @@
         "产品应用",
         "投融资"
       ],
-      "heat": 99,
+      "heat": 98,
       "image": ""
     },
     {
@@ -845,19 +846,19 @@
       "image": ""
     },
     {
-      "id": "thirty-six-kr-超图软件-2026年新签涉人工智能技术-产品订单1-7亿元",
-      "title": "超图软件：2026年新签涉人工智能技术/产品订单1.7亿元",
-      "url": "https://36kr.com/newsflashes/4136113803404803?f=rss",
+      "id": "thirty-six-kr-美股大型科技股盘前普跌-谷歌跌超1",
+      "title": "美股大型科技股盘前普跌，谷歌跌超1%",
+      "url": "https://36kr.com/newsflashes/4136133454866185?f=rss",
       "source": "三十六氪",
       "sourceId": "thirty-six-kr",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-31T12:32:32.000Z",
-      "summary": "36氪获悉，超图软件公告，截至披露日，公司2026年新签涉人工智能技术/产品订单1.7亿元，同比增长47.5%，相关订单涉及公司自然资源、住建、水利、能源、机场等业务领域，涉及国内以及海外市场。",
+      "publishedAt": "2026-12-31T12:52:31.000Z",
+      "summary": "36氪获悉，美股大型科技股盘前普跌，截至发稿，英特尔、谷歌跌超1%，英伟达跌0.91%，元宇宙平台公司跌0.81%，特斯拉跌0.71%，微软跌0.55%，苹果跌0.34%，奈飞跌0.3%。",
       "topics": [
-        "人工智能动态"
+        "算力芯片"
       ],
-      "heat": 78,
+      "heat": 86,
       "image": ""
     },
     {
@@ -875,6 +876,22 @@
         "多模态"
       ],
       "heat": 78,
+      "image": ""
+    },
+    {
+      "id": "qbitai-亚历山大王因-反人类-热搜了-痛批人类太弱智-人工智能创业都会被巨头创飞",
+      "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，人工智能创业都会被巨头创飞",
+      "url": "https://www.qbitai.com/2026/12/520409.html",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-31T08:08:17.000Z",
+      "summary": "「我们真是一群弱智。」",
+      "topics": [
+        "人工智能动态"
+      ],
+      "heat": 76,
       "image": ""
     },
     {
@@ -896,23 +913,6 @@
       "image": ""
     },
     {
-      "id": "qbitai-威云创达-0支持-人工智能新一代模型相关型号本地部署-加速人工智能视频创作技术落地",
-      "title": "威云创达 0支持。人工智能新一代模型相关型号本地部署，加速人工智能视频创作技术落地",
-      "url": "https://www.qbitai.com/2026/12/520260.html",
-      "source": "量子位",
-      "sourceId": "qbitai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-31T03:16:53.000Z",
-      "summary": "让前沿模型真正服务于生产",
-      "topics": [
-        "多模态",
-        "端侧智能"
-      ],
-      "heat": 77,
-      "image": ""
-    },
-    {
       "id": "arxiv-cs-ai-论文新进展-模型安全-自然语言处理方向研究",
       "title": "论文新进展：模型安全、自然语言处理方向研究",
       "url": "https://arxiv.org/abs/2612.49152v1",
@@ -927,7 +927,7 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 76,
+      "heat": 75,
       "image": ""
     },
     {
@@ -979,7 +979,7 @@
         "产品应用",
         "端侧智能"
       ],
-      "heat": 78,
+      "heat": 77,
       "image": ""
     },
     {
@@ -1029,23 +1029,7 @@
         "算力芯片",
         "研究论文"
       ],
-      "heat": 97,
-      "image": ""
-    },
-    {
-      "id": "hacker-news-ai-向克劳德模型",
-      "title": ": 向克劳德模型？",
-      "url": "https://news.ycombinator.com/item?id=51139409",
-      "source": "技术社区人工智能热榜",
-      "sourceId": "hacker-news-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-31T22:05:00.000Z",
-      "summary": "来自技术社区人工智能热榜的人工智能相关动态，已转写为中文摘要。",
-      "topics": [
-        "模型发布"
-      ],
-      "heat": 93,
+      "heat": 96,
       "image": ""
     },
     {
@@ -1066,20 +1050,51 @@
       "image": ""
     },
     {
-      "id": "thirty-six-kr-信贷利差从逾1200个基点回落至928个基点-融资压力有所缓解",
-      "title": "信贷利差从逾1200个基点回落至928个基点，融资压力有所缓解",
-      "url": "https://36kr.com/newsflashes/4136086714115843?f=rss",
+      "id": "thirty-six-kr-超图软件-2026年新签涉人工智能技术-产品订单1-7亿元",
+      "title": "超图软件：2026年新签涉人工智能技术/产品订单1.7亿元",
+      "url": "https://36kr.com/newsflashes/4136113803404803?f=rss",
       "source": "三十六氪",
       "sourceId": "thirty-six-kr",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-31T12:04:58.000Z",
-      "summary": "人工智能云服务商信贷利差出现回落。研究数据显示，截至12月29日，五日中位数债券利差已降至928个基点，较2026年末高点的逾1200个基点明显收窄。近期，通过股票及认股权证发行筹集约30亿美元，并获得元宇宙平台公司支持的43.5亿美元项目贷款，流动性有所改善。不过，其信贷利差仍显著高于大型科技公司，融资成本及巨额资本开支压力仍值得关注。（财联社）",
+      "publishedAt": "2026-12-31T12:32:32.000Z",
+      "summary": "36氪获悉，超图软件公告，截至披露日，公司2026年新签涉人工智能技术/产品订单1.7亿元，同比增长47.5%，相关订单涉及公司自然资源、住建、水利、能源、机场等业务领域，涉及国内以及海外市场。",
       "topics": [
-        "研究论文",
-        "投融资"
+        "人工智能动态"
       ],
-      "heat": 83,
+      "heat": 78,
+      "image": ""
+    },
+    {
+      "id": "hacker-news-ai-技术社区人工智能热榜发布人工智能相关动态",
+      "title": "技术社区人工智能热榜发布人工智能相关动态。",
+      "url": "https://news.ycombinator.com/item?id=51130763",
+      "source": "技术社区人工智能热榜",
+      "sourceId": "hacker-news-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-31T10:11:24.000Z",
+      "summary": "来自技术社区人工智能热榜的人工智能相关动态，已转写为中文摘要。",
+      "topics": [
+        "产品应用"
+      ],
+      "heat": 74,
+      "image": ""
+    },
+    {
+      "id": "qbitai-马未都谈人工智能短剧-中国人的审美-三千年来一直在由雅到俗",
+      "title": "马未都谈人工智能短剧：中国人的审美，三千年来一直在由雅到俗",
+      "url": "https://www.qbitai.com/2026/12/520392.html",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-31T07:51:19.000Z",
+      "summary": "唐诗、宋词、元曲、明清小说、人工智能短剧。",
+      "topics": [
+        "人工智能动态"
+      ],
+      "heat": 76,
       "image": ""
     },
     {
@@ -1111,7 +1126,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 68,
+      "heat": 67,
       "image": ""
     },
     {
@@ -1147,7 +1162,7 @@
         "产品应用",
         "研究论文"
       ],
-      "heat": 76,
+      "heat": 75,
       "image": ""
     },
     {
@@ -1163,7 +1178,7 @@
       "topics": [
         "模型发布"
       ],
-      "heat": 71,
+      "heat": 70,
       "image": ""
     },
     {
@@ -1185,22 +1200,6 @@
       "image": ""
     },
     {
-      "id": "qbitai-国产图形处理器高光时刻-这片晶圆-纯国产的",
-      "title": "国产图形处理器高光时刻：这片晶圆，纯国产的！",
-      "url": "https://www.qbitai.com/2026/12/520127.html",
-      "source": "量子位",
-      "sourceId": "qbitai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-30T11:51:56.000Z",
-      "summary": "10余款新品齐发，开发者突破100万",
-      "topics": [
-        "算力芯片"
-      ],
-      "heat": 59,
-      "image": ""
-    },
-    {
       "id": "towards-data-science-数据科学实战社区发布人工智能相关动态",
       "title": "数据科学实战社区发布人工智能相关动态。",
       "url": "https://towardsdatascience.com/affine-transformations-and-homography-explained/",
@@ -1213,7 +1212,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 58,
+      "heat": 57,
       "image": ""
     },
     {
@@ -1230,7 +1229,7 @@
         "产品应用",
         "端侧智能"
       ],
-      "heat": 54,
+      "heat": 53,
       "image": ""
     },
     {
@@ -1246,24 +1245,24 @@
       "topics": [
         "监管安全"
       ],
-      "heat": 87,
+      "heat": 86,
       "image": ""
     },
     {
-      "id": "thirty-six-kr-国家主席习近平发表二〇二七年新年贺词",
-      "title": "国家主席习近平发表二〇二七年新年贺词",
-      "url": "https://36kr.com/newsflashes/4136043961312769?f=rss",
+      "id": "thirty-six-kr-信贷利差从逾1200个基点回落至928个基点-融资压力有所缓解",
+      "title": "信贷利差从逾1200个基点回落至928个基点，融资压力有所缓解",
+      "url": "https://36kr.com/newsflashes/4136086714115843?f=rss",
       "source": "三十六氪",
       "sourceId": "thirty-six-kr",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-31T11:21:29.000Z",
-      "summary": "新年前夕，国家主席习近平通过中央广播电视总台和互联网，发表了二〇二七年新年贺词。习近平表示，我国经济在风浪中顶压前行，彰显出强大活力和韧性，国内生产总值预计约148万亿元。科技创新和产业创新深度融合，关键核心技术接连突破。运载火箭海陆双双回收成功，“新新三样”擦亮中国名片。平陆运河通江达海，“六张网”建设如火如荼。我们持续推进绿色低碳转型，积极应对全球能源冲击，油价物价保持基……",
+      "publishedAt": "2026-12-31T12:04:58.000Z",
+      "summary": "人工智能云服务商信贷利差出现回落。研究数据显示，截至12月29日，五日中位数债券利差已降至928个基点，较2026年末高点的逾1200个基点明显收窄。近期，通过股票及认股权证发行筹集约30亿美元，并获得元宇宙平台公司支持的43.5亿美元项目贷款，流动性有所改善。不过，其信贷利差仍显著高于大型科技公司，融资成本及巨额资本开支压力仍值得关注。（财联社）",
       "topics": [
-        "模型发布",
-        "算力芯片"
+        "研究论文",
+        "投融资"
       ],
-      "heat": 90,
+      "heat": 82,
       "image": ""
     },
     {
@@ -1285,19 +1284,19 @@
       "image": ""
     },
     {
-      "id": "hacker-news-ai-技术社区人工智能热榜发布人工智能相关动态",
-      "title": "技术社区人工智能热榜发布人工智能相关动态。",
-      "url": "https://news.ycombinator.com/item?id=51130763",
-      "source": "技术社区人工智能热榜",
-      "sourceId": "hacker-news-ai",
+      "id": "qbitai-清华三兄弟-还需要更本质的创新",
+      "title": "清华三兄弟：还需要更本质的创新",
+      "url": "https://www.qbitai.com/2026/12/520348.html",
+      "source": "量子位",
+      "sourceId": "qbitai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-31T10:11:24.000Z",
-      "summary": "来自技术社区人工智能热榜的人工智能相关动态，已转写为中文摘要。",
+      "publishedAt": "2026-12-31T07:40:32.000Z",
+      "summary": "时空稀疏视觉大模型，面世了",
       "topics": [
-        "产品应用"
+        "模型发布"
       ],
-      "heat": 75,
+      "heat": 84,
       "image": ""
     },
     {
@@ -1332,7 +1331,7 @@
         "研究论文",
         "多模态"
       ],
-      "heat": 73,
+      "heat": 72,
       "image": ""
     },
     {
@@ -1388,22 +1387,6 @@
       "image": ""
     },
     {
-      "id": "qbitai-元点机器人达成全球首个5000台消费级人形机器人量产交付-全球首度开放消费级人形机器人量产工厂",
-      "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
-      "url": "https://www.qbitai.com/2026/12/520116.html",
-      "source": "量子位",
-      "sourceId": "qbitai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-30T10:13:28.000Z",
-      "summary": "12 月 29 日，乐享科技旗下元点机器人在苏州举行相关型号人形机器人5000台量产下线交付仪式",
-      "topics": [
-        "机器人"
-      ],
-      "heat": 58,
-      "image": ""
-    },
-    {
       "id": "techcrunch-ai-元宇宙平台公司关于人工智能-在-人工智能",
       "title": "元宇宙平台公司关于人工智能，在，人工智能",
       "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
@@ -1455,19 +1438,36 @@
       "image": ""
     },
     {
-      "id": "thirty-six-kr-美团-穆荣均辞任公司执行董事",
-      "title": "美团：穆荣均辞任公司执行董事",
-      "url": "https://36kr.com/newsflashes/4136036208535297?f=rss",
+      "id": "thirty-six-kr-国家主席习近平发表二〇二七年新年贺词",
+      "title": "国家主席习近平发表二〇二七年新年贺词",
+      "url": "https://36kr.com/newsflashes/4136043961312769?f=rss",
       "source": "三十六氪",
       "sourceId": "thirty-six-kr",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-31T11:13:36.000Z",
-      "summary": "36氪获悉，12月31日，美团发布公告，为投入更多时间专注美团的业务发展和经营事务，公司联合创始人穆荣均辞任公司执行董事，将继续担任美团高级副总裁。穆荣均其他职务保持不变，辞任执行董事后，将聚焦于公司组织人才和文化建设、安全合规和社会责任、人工智能转型和发展等方向。穆荣均辞任执行董事后，美团董事会将由一名执行董事（即王兴）及四名独立非执行董事组成。",
+      "publishedAt": "2026-12-31T11:21:29.000Z",
+      "summary": "新年前夕，国家主席习近平通过中央广播电视总台和互联网，发表了二〇二七年新年贺词。习近平表示，我国经济在风浪中顶压前行，彰显出强大活力和韧性，国内生产总值预计约148万亿元。科技创新和产业创新深度融合，关键核心技术接连突破。运载火箭海陆双双回收成功，“新新三样”擦亮中国���片。平陆运河通江达海，“六张网”建设如火如荼。我们持续推进绿色低碳转型，积极应对全球能源冲击，油价物价保……",
       "topics": [
-        "监管安全"
+        "模型发布",
+        "算力芯片"
       ],
-      "heat": 77,
+      "heat": 90,
+      "image": ""
+    },
+    {
+      "id": "qbitai-全球人工智能最野考场竟藏在站-还炸出了顶尖模型厂商",
+      "title": "全球人工智能最野考场竟藏在站，还炸出了顶尖模型厂商！",
+      "url": "https://www.qbitai.com/2026/12/520322.html",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-31T06:30:02.000Z",
+      "summary": "连10后都进命题组了",
+      "topics": [
+        "人工智能动态"
+      ],
+      "heat": 75,
       "image": ""
     },
     {
@@ -1553,23 +1553,7 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 69,
-      "image": ""
-    },
-    {
-      "id": "qbitai-高德发布具身仿真平台-0-打通具身仿真训练全链路-真机补拣货成功率超90",
-      "title": "高德发布具身仿真平台 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
-      "url": "https://www.qbitai.com/2026/12/520106.html",
-      "source": "量子位",
-      "sourceId": "qbitai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-30T08:09:17.000Z",
-      "summary": "近日，阿里巴巴旗下高德正式发布具身仿真平台 0",
-      "topics": [
-        "机器人"
-      ],
-      "heat": 56,
+      "heat": 68,
       "image": ""
     },
     {
@@ -1635,24 +1619,40 @@
         "监管安全",
         "端侧智能"
       ],
-      "heat": 92,
+      "heat": 91,
       "image": ""
     },
     {
-      "id": "thirty-six-kr-跨界股拿下2026年涨幅榜冠军-人工智能赛道股成交最活跃",
-      "title": "跨界股拿下2026年涨幅榜冠军，人工智能赛道股成交最活跃",
-      "url": "https://36kr.com/newsflashes/4136017143719683?f=rss",
+      "id": "thirty-six-kr-美团-穆荣均辞任公司执行董事",
+      "title": "美团：穆荣均辞任公司执行董事",
+      "url": "https://36kr.com/newsflashes/4136036208535297?f=rss",
       "source": "三十六氪",
       "sourceId": "thirty-six-kr",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-31T10:54:12.000Z",
-      "summary": "截至12月31日收盘，40只个股年内涨幅翻倍，涨幅排在前五位的是九州一轨、田中精机、行云科技、中船特气、福赛科技。九州一轨年内累计上涨259.87%，夺得涨幅榜冠军。九州一轨原主业属于传统行业，公司股价大涨与跨界收购相关。2026年公司完成对晶禧半导体的收购后，在原有减振降噪、声纹监测及智慧运维等业务基础上，进一步拓展半导体精密加工业务。成交活跃个股则高度集中于人工智能赛道。……",
+      "publishedAt": "2026-12-31T11:13:36.000Z",
+      "summary": "36氪获悉，12月31日，美团发布公告，为投入更多时间专注美团的业务发展和经营事务，公司联合创始人穆荣均辞任公司执行董事，将继续担任美团高级副总裁。穆荣均其他职务保持不变，辞任执行董事后，将聚焦于公司组织人才和文化建设、安全合规和社会责任、人工智能转型和发展等方向。穆荣均辞任执行董事后，美团董事会将由一名执行董事（即王兴）及四名独立非执行董事组成。",
       "topics": [
-        "算力芯片",
-        "端侧智能"
+        "监管安全"
       ],
-      "heat": 82,
+      "heat": 76,
+      "image": ""
+    },
+    {
+      "id": "qbitai-人工智能流形空间获超-3-亿元相关型号轮融资-构建国产-具身",
+      "title": "人工智能流形空间获超 3 亿元相关型号轮融资，构建国产「具身 」",
+      "url": "https://www.qbitai.com/2026/12/520317.html",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-31T05:28:39.000Z",
+      "summary": "人工智能流形空间宣布完成超 3 亿元相关型号轮融资",
+      "topics": [
+        "投融资",
+        "机器人"
+      ],
+      "heat": 79,
       "image": ""
     },
     {
@@ -1743,22 +1743,6 @@
       "image": ""
     },
     {
-      "id": "qbitai-小米发布-机器人-2-走向真实世界的通用机器人基座模型",
-      "title": "小米发布-机器人-2，走向真实世界的通用机器人基座模型",
-      "url": "https://www.qbitai.com/2026/12/520099.html",
-      "source": "量子位",
-      "sourceId": "qbitai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-30T07:52:09.000Z",
-      "summary": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型",
-      "topics": [
-        "机器人"
-      ],
-      "heat": 56,
-      "image": ""
-    },
-    {
       "id": "techcrunch-ai-首席执行官人形机器人成为",
       "title": "首席执行官人形机器人成为",
       "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
@@ -1842,6 +1826,23 @@
       "image": ""
     },
     {
+      "id": "qbitai-国际双榜-百曜科技发布生命科学研发智能体",
+      "title": "国际双榜！百曜科技发布生命科学研发智能体",
+      "url": "https://www.qbitai.com/2026/12/520306.html",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-31T05:21:39.000Z",
+      "summary": "的内测特别版，面向生命科学研究者、科研机构及生物医药研发团队开放邀请制内测",
+      "topics": [
+        "产品应用",
+        "研究论文"
+      ],
+      "heat": 79,
+      "image": ""
+    },
+    {
       "id": "oschina-亚马逊云科技-2026-以五层技术栈-推动智能体从演示走向生产",
       "title": "亚马逊云科技 : 2026：以五层技术栈，推动智能体从演示走向生产",
       "url": "https://www.oschina.net/news/504672",
@@ -1888,22 +1889,6 @@
         "产品应用"
       ],
       "heat": 62,
-      "image": ""
-    },
-    {
-      "id": "qbitai-站-人工智能无限竞技场-年度测评趋势-00后创作者占比超五成-生活兴趣测评更受青睐",
-      "title": "站「人工智能无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐",
-      "url": "https://www.qbitai.com/2026/12/520088.html",
-      "source": "量子位",
-      "sourceId": "qbitai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-30T06:13:28.000Z",
-      "summary": "12月30日，站「人工智能无限竞技场」发布2026 人工智能测评趋势观察，同步升级模型测评榜单",
-      "topics": [
-        "人工智能动态"
-      ],
-      "heat": 55,
       "image": ""
     },
     {
@@ -1994,6 +1979,23 @@
       "image": ""
     },
     {
+      "id": "qbitai-200-任务零样本泛化-89倍效率硬刚-具身模型-支楞-起来了",
+      "title": "200+任务零样本泛化、89倍效率硬刚！具身模型“支楞”起来了",
+      "url": "https://www.qbitai.com/2026/12/520277.html",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-31T03:41:23.000Z",
+      "summary": "来自权威公开来源的人工智能相关动态，点击原文查看完整报道。",
+      "topics": [
+        "模型发布",
+        "机器人"
+      ],
+      "heat": 85,
+      "image": ""
+    },
+    {
       "id": "cnblogs-news-黑客用人工智能转走企业1800万元",
       "title": "黑客用人工智能转走企业1800万元",
       "url": "https://news.cnblogs.com/n/848788/",
@@ -2025,7 +2027,7 @@
         "产品应用",
         "机器人"
       ],
-      "heat": 71,
+      "heat": 70,
       "image": ""
     },
     {
@@ -2043,22 +2045,6 @@
         "监管安全"
       ],
       "heat": 68,
-      "image": ""
-    },
-    {
-      "id": "qbitai-阿里发布新一代语音模型通义千问-相关型号-语音合成登顶全球第一",
-      "title": "阿里发布新一代语音模型通义千问-相关型号，语音合成登顶全球第一",
-      "url": "https://www.qbitai.com/2026/12/520085.html",
-      "source": "量子位",
-      "sourceId": "qbitai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-30T06:06:28.000Z",
-      "summary": "12月30日，阿里发布全新一代语音模型通义千问-相关型号系列",
-      "topics": [
-        "多模态"
-      ],
-      "heat": 62,
       "image": ""
     },
     {
@@ -2148,6 +2134,23 @@
       "image": ""
     },
     {
+      "id": "qbitai-威云创达-0支持-人工智能新一代模型相关型号本地部署-加速人工智能视频创作技术落地",
+      "title": "威云创达 0支持。人工智能新一代模型相关型号本地部署，加速人工智能视频创作技术落地",
+      "url": "https://www.qbitai.com/2026/12/520260.html",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-31T03:16:53.000Z",
+      "summary": "让前沿模型真正服务于生产",
+      "topics": [
+        "多模态",
+        "端侧智能"
+      ],
+      "heat": 77,
+      "image": ""
+    },
+    {
       "id": "cnblogs-news-国产图形处理器不追着大模型跑-沐曦的解法是什么",
       "title": "国产图形处理器不追着大模型跑，沐曦的解法是什么？",
       "url": "https://news.cnblogs.com/n/848784/",
@@ -2162,7 +2165,7 @@
         "算力芯片",
         "研究论文"
       ],
-      "heat": 85,
+      "heat": 84,
       "image": ""
     },
     {
@@ -2180,7 +2183,7 @@
         "产品应用",
         "多模态"
       ],
-      "heat": 78,
+      "heat": 77,
       "image": ""
     },
     {
@@ -2198,23 +2201,7 @@
         "算力芯片",
         "研究论文"
       ],
-      "heat": 73,
-      "image": ""
-    },
-    {
-      "id": "qbitai-周鸿祎-智能体将成未来网络攻防主体-360推出人工智能全自动防御体系",
-      "title": "周鸿祎：智能体将成未来网络攻防主体，360推出人工智能全自动防御体系",
-      "url": "https://www.qbitai.com/2026/12/520070.html",
-      "source": "量子位",
-      "sourceId": "qbitai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-29T09:43:52.000Z",
-      "summary": "12月29日，360集团就近期发生的银企直联系统遭人工智能攻击事件举办媒体说明会",
-      "topics": [
-        "产品应用"
-      ],
-      "heat": 50,
+      "heat": 72,
       "image": ""
     },
     {
@@ -2263,7 +2250,7 @@
       "topics": [
         "开源生态"
       ],
-      "heat": 88,
+      "heat": 87,
       "image": ""
     },
     {
@@ -2298,7 +2285,7 @@
         "模型发布",
         "监管安全"
       ],
-      "heat": 80,
+      "heat": 79,
       "image": ""
     },
     {
@@ -2314,7 +2301,7 @@
       "topics": [
         "开源生态"
       ],
-      "heat": 55,
+      "heat": 54,
       "image": ""
     },
     {
@@ -2384,7 +2371,7 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 88,
+      "heat": 87,
       "image": ""
     },
     {
@@ -2401,7 +2388,7 @@
         "模型发布",
         "多模态"
       ],
-      "heat": 80,
+      "heat": 79,
       "image": ""
     },
     {
@@ -2451,7 +2438,7 @@
       "topics": [
         "监管安全"
       ],
-      "heat": 75,
+      "heat": 74,
       "image": ""
     },
     {
@@ -2469,7 +2456,7 @@
         "产品应用",
         "投融资"
       ],
-      "heat": 87,
+      "heat": 86,
       "image": ""
     },
     {
@@ -2502,7 +2489,7 @@
       "topics": [
         "产品应用"
       ],
-      "heat": 79,
+      "heat": 78,
       "image": ""
     },
     {
@@ -2537,7 +2524,7 @@
         "产品应用",
         "开源生态"
       ],
-      "heat": 53,
+      "heat": 52,
       "image": ""
     },
     {
@@ -2571,7 +2558,7 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 52,
+      "heat": 51,
       "image": ""
     },
     {
@@ -2589,7 +2576,7 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 96,
+      "heat": 95,
       "image": ""
     },
     {
@@ -2622,7 +2609,7 @@
       "topics": [
         "算力芯片"
       ],
-      "heat": 78,
+      "heat": 77,
       "image": ""
     },
     {
@@ -2657,7 +2644,7 @@
         "模型发布",
         "产品应用"
       ],
-      "heat": 91,
+      "heat": 90,
       "image": ""
     },
     {
@@ -2726,7 +2713,7 @@
         "算力芯片",
         "端侧智能"
       ],
-      "heat": 95,
+      "heat": 94,
       "image": ""
     },
     {
@@ -2758,7 +2745,7 @@
       "topics": [
         "研究论文"
       ],
-      "heat": 77,
+      "heat": 76,
       "image": ""
     },
     {
@@ -2825,7 +2812,7 @@
       "topics": [
         "投融资"
       ],
-      "heat": 76,
+      "heat": 75,
       "image": ""
     },
     {
@@ -2841,7 +2828,7 @@
       "topics": [
         "算力芯片"
       ],
-      "heat": 84,
+      "heat": 83,
       "image": ""
     }
   ]
