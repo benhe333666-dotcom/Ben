@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2027-01-02T18:39:25.861Z",
+  "generatedAt": "2027-01-02T19:08:51.197Z",
   "cadenceMinutes": 30,
-  "nextUpdateHint": "2027-01-02T19:00:00.000Z",
+  "nextUpdateHint": "2027-01-02T19:30:00.000Z",
   "stats": {
-    "total": 127,
+    "total": 126,
     "sourceCount": 26,
     "sourcesSucceeded": 24,
     "sourcesFailed": 2,
     "windowHours": 168,
-    "latestPublishedAt": "2027-01-02T18:12:30.000Z"
+    "latestPublishedAt": "2027-01-02T18:58:56.000Z"
   },
   "topics": [
     {
@@ -18,18 +18,18 @@
     },
     {
       "name": "模型发布",
-      "count": 48,
+      "count": 47,
+      "heat": 72
+    },
+    {
+      "name": "研究论文",
+      "count": 26,
       "heat": 72
     },
     {
       "name": "监管安全",
-      "count": 24,
+      "count": 23,
       "heat": 77
-    },
-    {
-      "name": "研究论文",
-      "count": 25,
-      "heat": 71
     },
     {
       "name": "算力芯片",
@@ -39,12 +39,12 @@
     {
       "name": "人工智能动态",
       "count": 17,
-      "heat": 63
+      "heat": 64
     },
     {
       "name": "端侧智能",
       "count": 14,
-      "heat": 73
+      "heat": 72
     },
     {
       "name": "开源生态",
@@ -53,8 +53,8 @@
     },
     {
       "name": "投融资",
-      "count": 11,
-      "heat": 70
+      "count": 10,
+      "heat": 72
     },
     {
       "name": "多模态",
@@ -208,9 +208,9 @@
       "fallback": false,
       "fallbackReason": "",
       "itemCount": 10,
-      "displayedCount": 9,
-      "latestFetchedAt": "2027-01-02T18:12:30.000Z",
-      "latestDisplayedAt": "2027-01-02T18:12:30.000Z"
+      "displayedCount": 8,
+      "latestFetchedAt": "2027-01-02T18:53:25.000Z",
+      "latestDisplayedAt": "2027-01-02T18:53:25.000Z"
     },
     {
       "id": "ars-technica-ai",
@@ -268,13 +268,13 @@
       "language": "zh",
       "originLanguage": "en",
       "ok": true,
-      "liveOk": false,
-      "fallback": true,
-      "fallbackReason": "fetch failed",
+      "liveOk": true,
+      "fallback": false,
+      "fallbackReason": "",
       "itemCount": 10,
       "displayedCount": 10,
-      "latestFetchedAt": "2027-01-02T15:11:00.000Z",
-      "latestDisplayedAt": "2027-01-02T15:11:00.000Z"
+      "latestFetchedAt": "2027-01-02T18:58:56.000Z",
+      "latestDisplayedAt": "2027-01-02T18:58:56.000Z"
     },
     {
       "id": "wired-ai",
@@ -486,24 +486,41 @@
     }
   ],
   "failures": [
-    "reddit-artificial: HTTP 404",
+    "reddit-artificial: HTTP 429",
     "leiphone: HTTP 403"
   ],
   "items": [
     {
-      "id": "techcrunch-ai-面向人工智能安全公司和隐私",
-      "title": "面向人工智能安全公司和隐私",
-      "url": "https://techcrunch.com/2027/01/02/a-bad-week-for-anthropic-and-privacy/",
+      "id": "the-decoder-人工智能-1-000-向-1-百万-在",
+      "title": "人工智能 1，000，向 1 百万，在",
+      "url": "https://the-decoder.com/mathematician-geordie-williamson-estimates-ais-math-capabilities-grew-1000-to-1-million-fold-in-a-year/",
+      "source": "人工智能解码媒体",
+      "sourceId": "the-decoder",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2027-01-02T18:58:56.000Z",
+      "summary": "3，000 在问题。开放人工智能公司人工智能在只是，呼吁。向解决问题。向人工智能，生成论文。人工智能 1，000，向 1 百万，在首个在人工智能解码媒体。",
+      "topics": [
+        "产品应用",
+        "研究论文"
+      ],
+      "heat": 99,
+      "image": ""
+    },
+    {
+      "id": "techcrunch-ai-科技创投媒体人工智能发布人工智能相关动态",
+      "title": "科技创投媒体人工智能发布人工智能相关动态。",
+      "url": "https://techcrunch.com/2027/01/02/xbox-ceo-says-2027-will-be-a-year-when-gaming-advances-superintelligence/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2027-01-02T18:12:30.000Z",
-      "summary": "来自科技创投媒体人工智能的人工智能相关动态，已转写为中文摘要。",
+      "publishedAt": "2027-01-02T18:53:25.000Z",
+      "summary": "在人工智能。",
       "topics": [
-        "监管安全"
+        "人工智能动态"
       ],
-      "heat": 99,
+      "heat": 91,
       "image": ""
     },
     {
@@ -519,7 +536,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 86,
+      "heat": 85,
       "image": ""
     },
     {
@@ -536,24 +553,6 @@
         "产品应用",
         "研究论文",
         "开源生态"
-      ],
-      "heat": 99,
-      "image": ""
-    },
-    {
-      "id": "the-decoder-人工智能研究范围科学",
-      "title": "人工智能研究范围科学",
-      "url": "https://the-decoder.com/letting-ai-suggest-research-topics-could-narrow-the-scope-of-science/",
-      "source": "人工智能解码媒体",
-      "sourceId": "the-decoder",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2027-01-02T15:11:00.000Z",
-      "summary": "研究 496，000 人工智能，生成研究。在首个，来自，小型版和克劳德模型 5.2 关于作为作为论文在。模型构建在，得分。人工智能研究范围科学首个在人工智能解码媒体。",
-      "topics": [
-        "模型发布",
-        "产品应用",
-        "研究论文"
       ],
       "heat": 99,
       "image": ""
@@ -590,7 +589,7 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 96,
+      "heat": 95,
       "image": ""
     },
     {
@@ -655,7 +654,7 @@
       "topics": [
         "模型发布"
       ],
-      "heat": 75,
+      "heat": 74,
       "image": ""
     },
     {
@@ -775,6 +774,22 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg"
     },
     {
+      "id": "techcrunch-ai-面向人工智能安全公司和隐私",
+      "title": "面向人工智能安全公司和隐私",
+      "url": "https://techcrunch.com/2027/01/02/a-bad-week-for-anthropic-and-privacy/",
+      "source": "科技创投媒体人工智能",
+      "sourceId": "techcrunch-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2027-01-02T18:12:30.000Z",
+      "summary": "来自科技创投媒体人工智能的人工智能相关动态，已转写为中文摘要。",
+      "topics": [
+        "监管安全"
+      ],
+      "heat": 98,
+      "image": ""
+    },
+    {
       "id": "ithome-只是想改个耳机设置都做不到-雷蛇用户吐槽相关型号雷云吃掉约-17-吉字节内存-一度卡死-体验极差",
       "title": "只是想改个耳机设置都做不到：雷蛇用户吐槽相关型号雷云吃掉约 17 吉字节内存、一度卡死、体验极差",
       "url": "https://www.ithome.com/1/051/008.htm",
@@ -788,25 +803,25 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 98,
+      "heat": 97,
       "image": ""
     },
     {
-      "id": "the-decoder-新限制在访问向高级人工智能芯片",
-      "title": "新限制在访问向高级人工智能芯片",
-      "url": "https://the-decoder.com/new-us-limits-on-chinas-access-to-advanced-ai-chip-technology-take-effect/",
+      "id": "the-decoder-人工智能研究范围科学",
+      "title": "人工智能研究范围科学",
+      "url": "https://the-decoder.com/letting-ai-suggest-research-topics-could-narrow-the-scope-of-science/",
       "source": "人工智能解码媒体",
       "sourceId": "the-decoder",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2027-01-02T14:26:49.000Z",
-      "summary": "新访问向高级人工智能芯片信息技术。公司向芯片向。宣布向，和设置在风险。新限制在访问向高级人工智能芯片首个在人工智能解码媒体。",
+      "publishedAt": "2027-01-02T15:11:00.000Z",
+      "summary": "研究 496，000 人工智能，生成研究。在首个，来自，小型版和克劳德模型 5.2 关于作为作为论文在。模型构建在，得分。人工智能研究范围科学首个在人工智能解码媒体。",
       "topics": [
+        "模型发布",
         "产品应用",
-        "算力芯片",
-        "监管安全"
+        "研究论文"
       ],
-      "heat": 96,
+      "heat": 99,
       "image": ""
     },
     {
@@ -822,7 +837,7 @@
       "topics": [
         "机器人"
       ],
-      "heat": 78,
+      "heat": 77,
       "image": ""
     },
     {
@@ -840,23 +855,7 @@
         "端侧智能",
         "开源生态"
       ],
-      "heat": 93,
-      "image": ""
-    },
-    {
-      "id": "techcrunch-ai-科技创投媒体人工智能发布人工智能相关动态",
-      "title": "科技创投媒体人工智能发布人工智能相关动态。",
-      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
-      "source": "科技创投媒体人工智能",
-      "sourceId": "techcrunch-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2027-01-01T18:00:00.000Z",
-      "summary": "来自科技创投媒体人工智能的人工智能相关动态，已转写为中文摘要。",
-      "topics": [
-        "人工智能动态"
-      ],
-      "heat": 70,
+      "heat": 92,
       "image": ""
     },
     {
@@ -889,7 +888,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 63,
+      "heat": 62,
       "image": ""
     },
     {
@@ -1013,20 +1012,21 @@
       "image": ""
     },
     {
-      "id": "the-decoder-开放人工智能公司据报道人工智能智能体研究和科学修复",
-      "title": "开放人工智能公司据报道人工智能智能体研究和科学修复",
-      "url": "https://the-decoder.com/openai-reportedly-lets-ai-agents-research-math-and-computer-science-without-fixed-goals/",
+      "id": "the-decoder-新限制在访问向高级人工智能芯片",
+      "title": "新限制在访问向高级人工智能芯片",
+      "url": "https://the-decoder.com/new-us-limits-on-chinas-access-to-advanced-ai-chip-technology-take-effect/",
       "source": "人工智能解码媒体",
       "sourceId": "the-decoder",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2027-01-02T14:12:20.000Z",
-      "summary": "开放人工智能公司人工智能智能体问题向在和科学，向新。智能体使用呼吁向解决和。人工智能智能体，问题。开放人工智能公司据报道人工智能智能体研究和科学修复首个在人工智能解码媒体。",
+      "publishedAt": "2027-01-02T14:26:49.000Z",
+      "summary": "新访问向高级人工智能芯片信息技术。公司向芯片向。宣布向，和设置在风险。新限制在访问向高级人工智能芯片首个在人工智能解码媒体。",
       "topics": [
         "产品应用",
-        "研究论文"
+        "算力芯片",
+        "监管安全"
       ],
-      "heat": 99,
+      "heat": 96,
       "image": ""
     },
     {
@@ -1042,7 +1042,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 78,
+      "heat": 77,
       "image": ""
     },
     {
@@ -1163,21 +1163,20 @@
       "image": ""
     },
     {
-      "id": "the-decoder-开发者持续来自人工智能智能体-谷歌深度思维",
-      "title": "开发者持续来自人工智能智能体，谷歌深度思维",
-      "url": "https://the-decoder.com/developers-keep-rubber-stamping-requests-from-ai-agents-so-google-is-automating-the-checks/",
+      "id": "the-decoder-开放人工智能公司据报道人工智能智能体研究和科学修复",
+      "title": "开放人工智能公司据报道人工智能智能体研究和科学修复",
+      "url": "https://the-decoder.com/openai-reportedly-lets-ai-agents-research-math-and-computer-science-without-fixed-goals/",
       "source": "人工智能解码媒体",
       "sourceId": "the-decoder",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2027-01-02T13:14:11.000Z",
-      "summary": "谷歌深度思维新安全智能体修复规则借助语言模型向评测人工智能智能体。在在谷歌，信息技术 30 百万。规则关于。开发者持续来自人工智能智能体，谷歌深度思维首个在人工智能解码媒体。",
+      "publishedAt": "2027-01-02T14:12:20.000Z",
+      "summary": "开放人工智能公司人工智能智能体问题向在和科学，向新。智能体使用呼吁向解决和。人工智能智能体，问题。开放人工智能公司据报道人工智能智能体研究和科学修复首个在人工智能解码媒体。",
       "topics": [
-        "模型发布",
         "产品应用",
-        "监管安全"
+        "研究论文"
       ],
-      "heat": 99,
+      "heat": 98,
       "image": ""
     },
     {
@@ -1193,7 +1192,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 83,
+      "heat": 82,
       "image": ""
     },
     {
@@ -1209,7 +1208,7 @@
       "topics": [
         "端侧智能"
       ],
-      "heat": 66,
+      "heat": 65,
       "image": ""
     },
     {
@@ -1225,7 +1224,7 @@
       "topics": [
         "监管安全"
       ],
-      "heat": 71,
+      "heat": 70,
       "image": ""
     },
     {
@@ -1241,7 +1240,7 @@
       "topics": [
         "模型发布"
       ],
-      "heat": 69,
+      "heat": 68,
       "image": ""
     },
     {
@@ -1334,6 +1333,24 @@
       "image": ""
     },
     {
+      "id": "the-decoder-开发者持续来自人工智能智能体-谷歌深度思维",
+      "title": "开发者持续来自人工智能智能体，谷歌深度思维",
+      "url": "https://the-decoder.com/developers-keep-rubber-stamping-requests-from-ai-agents-so-google-is-automating-the-checks/",
+      "source": "人工智能解码媒体",
+      "sourceId": "the-decoder",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2027-01-02T13:14:11.000Z",
+      "summary": "谷歌深度思维新安全智能体修复规则借助语言模型向评测人工智能智能体。在在谷歌，信息技术 30 百万。规则关于。开发者持续来自人工智能智能体，谷歌深度思维首个在人工智能解码媒体。",
+      "topics": [
+        "模型发布",
+        "产品应用",
+        "监管安全"
+      ],
+      "heat": 99,
+      "image": ""
+    },
+    {
       "id": "ithome-中国为最大出口市场-韩国-2026-年出口额首次突破万亿美元-半导体芯片同比猛增-208",
       "title": "中国为最大出口市场：韩国 2026 年出口额首次突破万亿美元，半导体芯片同比猛增 208%",
       "url": "https://www.ithome.com/1/050/996.htm",
@@ -1347,24 +1364,7 @@
         "算力芯片",
         "投融资"
       ],
-      "heat": 88,
-      "image": ""
-    },
-    {
-      "id": "the-decoder-人工智能保护打开-来源开发者来自",
-      "title": "人工智能保护打开，来源开发者来自",
-      "url": "https://the-decoder.com/chinas-proposed-ai-law-would-protect-open-source-developers-from-liability/",
-      "source": "人工智能解码媒体",
-      "sourceId": "the-decoder",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2027-01-02T11:21:22.000Z",
-      "summary": "人工智能法案目标是向人工智能，打开，来源开发者来自，和驱动向人工智能在。信息技术问题关于和人工智能训练。人工智能保护打开，来源开发者来自首个在人工智能解码媒体。",
-      "topics": [
-        "产品应用",
-        "监管安全"
-      ],
-      "heat": 89,
+      "heat": 87,
       "image": ""
     },
     {
@@ -1380,7 +1380,7 @@
       "topics": [
         "算力芯片"
       ],
-      "heat": 71,
+      "heat": 70,
       "image": ""
     },
     {
@@ -1397,7 +1397,7 @@
         "模型发布",
         "产品应用"
       ],
-      "heat": 74,
+      "heat": 73,
       "image": ""
     },
     {
@@ -1415,7 +1415,7 @@
         "多模态",
         "端侧智能"
       ],
-      "heat": 64,
+      "heat": 63,
       "image": ""
     },
     {
@@ -1518,20 +1518,20 @@
       "image": ""
     },
     {
-      "id": "the-decoder-为什么人工智能向-向谷歌深度思维",
-      "title": "为什么人工智能向，向谷歌深度思维",
-      "url": "https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/",
+      "id": "the-decoder-人工智能保护打开-来源开发者来自",
+      "title": "人工智能保护打开，来源开发者来自",
+      "url": "https://the-decoder.com/chinas-proposed-ai-law-would-protect-open-source-developers-from-liability/",
       "source": "人工智能解码媒体",
       "sourceId": "the-decoder",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2027-01-02T09:46:41.000Z",
-      "summary": "谷歌深度思维 é 我们人工智能作为我们控制。试图向，我们人工智能风险由 :，访问，和。为什么人工智能向，向谷歌深度思维首个在人工智能解码媒体。",
+      "publishedAt": "2027-01-02T11:21:22.000Z",
+      "summary": "人工智能法案目标是向人工智能，打开，来源开发者来自，和驱动向人工智能在。信息技术问题关于和人工智能训练。人工智能保护打开，来源开发者来自首个在人工智能解码媒体。",
       "topics": [
         "产品应用",
-        "研究论文"
+        "监管安全"
       ],
-      "heat": 95,
+      "heat": 88,
       "image": ""
     },
     {
@@ -1566,7 +1566,7 @@
         "多模态",
         "开源生态"
       ],
-      "heat": 66,
+      "heat": 65,
       "image": ""
     },
     {
@@ -1667,25 +1667,24 @@
       "topics": [
         "端侧智能"
       ],
-      "heat": 82,
+      "heat": 81,
       "image": ""
     },
     {
-      "id": "the-decoder-作为人工智能和向自动化",
-      "title": "作为人工智能和向自动化",
-      "url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
+      "id": "the-decoder-为什么人工智能向-向谷歌深度思维",
+      "title": "为什么人工智能向，向谷歌深度思维",
+      "url": "https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/",
       "source": "人工智能解码媒体",
       "sourceId": "the-decoder",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2027-01-01T17:12:50.000Z",
-      "summary": "企业和政府，向服务和在。微软研究单个设置人工智能智能体向面向面向作为作为 $30。在最，安全。作为人工智能和向自动化首个在人工智能解码媒体。",
+      "publishedAt": "2027-01-02T09:46:41.000Z",
+      "summary": "谷歌深度思维 é 我们人工智能作为我们控制。试图向，我们人工智能风险由 :，访问，和。为什么人工智能向，向谷歌深度思维首个在人工智能解码媒体。",
       "topics": [
         "产品应用",
-        "监管安全",
         "研究论文"
       ],
-      "heat": 78,
+      "heat": 95,
       "image": ""
     },
     {
@@ -1822,21 +1821,21 @@
       "image": ""
     },
     {
-      "id": "the-decoder-推出-5-在借助开放人工智能公司和人工智能安全公司",
-      "title": "推出 5 在借助开放人工智能公司和人工智能安全公司",
-      "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+      "id": "the-decoder-作为人工智能和向自动化",
+      "title": "作为人工智能和向自动化",
+      "url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
       "source": "人工智能解码媒体",
       "sourceId": "the-decoder",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2027-01-01T16:01:51.000Z",
-      "summary": "5 作为新人工智能模型面向编程，和在平台，开放人工智能公司和人工智能安全公司。推出 5 在借助开放人工智能公司和人工智能安全公司首个在人工智能解码媒体。",
+      "publishedAt": "2027-01-01T17:12:50.000Z",
+      "summary": "企业和政府，向服务和在。微软研究单个设置人工智能智能体向面向面向作为作为 $30。在最，安全。作为人工智能和向自动化首个在人工智能解码媒体。",
       "topics": [
-        "模型发布",
         "产品应用",
-        "监管安全"
+        "监管安全",
+        "研究论文"
       ],
-      "heat": 85,
+      "heat": 78,
       "image": ""
     },
     {
@@ -1961,21 +1960,21 @@
       "image": ""
     },
     {
-      "id": "the-decoder-和-8-百万在-人工智能首个面向高效人工智能训练",
-      "title": "和 $8 百万在 : 人工智能首个面向高效人工智能训练",
-      "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+      "id": "the-decoder-推出-5-在借助开放人工智能公司和人工智能安全公司",
+      "title": "推出 5 在借助开放人工智能公司和人工智能安全公司",
+      "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
       "source": "人工智能解码媒体",
       "sourceId": "the-decoder",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2027-01-01T14:58:32.000Z",
-      "summary": "创业公司 2.66，模型每个打开模型信息技术。首席执行官，更快，训练作为向借助人工智能实验室持续模型，和 $8 百万在 : 人工智能首个面向高效人工智能训练首个在人工智能解码媒体。",
+      "publishedAt": "2027-01-01T16:01:51.000Z",
+      "summary": "5 作为新人工智能模型面向编程，和在平台，开放人工智能公司和人工智能安全公司。推出 5 在借助开放人工智能公司和人工智能安全公司首个在人工智能解码媒体。",
       "topics": [
         "模型发布",
         "产品应用",
-        "投融资"
+        "监管安全"
       ],
-      "heat": 77,
+      "heat": 85,
       "image": ""
     },
     {
@@ -2049,22 +2048,6 @@
       "image": ""
     },
     {
-      "id": "techcrunch-ai-人工智能向使用-和向构建-在-2027",
-      "title": "人工智能向使用，和向构建，在 2027",
-      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "source": "科技创投媒体人工智能",
-      "sourceId": "techcrunch-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-29T15:45:00.000Z",
-      "summary": "人工智能和智能，基础设施，和在实验室驱动在 2027，人工智能公司和。",
-      "topics": [
-        "投融资"
-      ],
-      "heat": 50,
-      "image": ""
-    },
-    {
       "id": "towards-data-science-克劳德模型智能聊天助手-来自-26-向-117",
       "title": "克劳德模型智能聊天助手，来自，26 向 +117",
       "url": "https://towardsdatascience.com/did-a-chatgpt-filename-hurt-the-pass-rate-it-depends-on-one-equals-sign/",
@@ -2099,21 +2082,21 @@
       "image": ""
     },
     {
-      "id": "the-decoder-开放人工智能公司应用本地代码向隐私",
-      "title": "开放人工智能公司应用本地代码向隐私",
-      "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+      "id": "the-decoder-和-8-百万在-人工智能首个面向高效人工智能训练",
+      "title": "和 $8 百万在 : 人工智能首个面向高效人工智能训练",
+      "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
       "source": "人工智能解码媒体",
       "sourceId": "the-decoder",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2027-01-01T09:01:47.000Z",
-      "summary": "开放人工智能公司应用面向智能聊天助手和智能编程工具本地代码和向用户转化。转化在。开放人工智能公司功能，人工智能安全公司，公司只是作为。开放人工智能公司应用本地代码向隐私首个在人工智能解码媒体。",
+      "publishedAt": "2027-01-01T14:58:32.000Z",
+      "summary": "创业公司 2.66，模型每个打开模型信息技术。首席执行官，更快，训练作为向借助人工智能实验室持续模型，和 $8 百万在 : 人工智能首个面向高效人工智能训练首个在人工智能解码媒体。",
       "topics": [
         "模型发布",
         "产品应用",
-        "监管安全"
+        "投融资"
       ],
-      "heat": 79,
+      "heat": 76,
       "image": ""
     },
     {
@@ -2179,7 +2162,7 @@
       "topics": [
         "开源生态"
       ],
-      "heat": 80,
+      "heat": 79,
       "image": ""
     },
     {
@@ -2229,7 +2212,7 @@
       "topics": [
         "监管安全"
       ],
-      "heat": 80,
+      "heat": 79,
       "image": ""
     },
     {
@@ -2381,7 +2364,7 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 97,
+      "heat": 96,
       "image": ""
     },
     {
@@ -2550,7 +2533,7 @@
         "研究论文",
         "端侧智能"
       ],
-      "heat": 83,
+      "heat": 82,
       "image": ""
     },
     {
@@ -2638,7 +2621,7 @@
         "产品应用",
         "研究论文"
       ],
-      "heat": 95,
+      "heat": 94,
       "image": ""
     }
   ]
