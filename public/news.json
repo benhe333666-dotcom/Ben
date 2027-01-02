@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2027-01-02T18:08:43.345Z",
+  "generatedAt": "2027-01-02T18:39:25.861Z",
   "cadenceMinutes": 30,
-  "nextUpdateHint": "2027-01-02T18:30:00.000Z",
+  "nextUpdateHint": "2027-01-02T19:00:00.000Z",
   "stats": {
     "total": 127,
     "sourceCount": 26,
     "sourcesSucceeded": 24,
     "sourcesFailed": 2,
     "windowHours": 168,
-    "latestPublishedAt": "2027-01-02T16:56:33.000Z"
+    "latestPublishedAt": "2027-01-02T18:12:30.000Z"
   },
   "topics": [
     {
@@ -24,7 +24,7 @@
     {
       "name": "监管安全",
       "count": 24,
-      "heat": 75
+      "heat": 77
     },
     {
       "name": "研究论文",
@@ -34,7 +34,7 @@
     {
       "name": "算力芯片",
       "count": 23,
-      "heat": 76
+      "heat": 75
     },
     {
       "name": "人工智能动态",
@@ -54,7 +54,7 @@
     {
       "name": "投融资",
       "count": 11,
-      "heat": 71
+      "heat": 70
     },
     {
       "name": "多模态",
@@ -209,8 +209,8 @@
       "fallbackReason": "",
       "itemCount": 10,
       "displayedCount": 9,
-      "latestFetchedAt": "2027-01-01T18:00:00.000Z",
-      "latestDisplayedAt": "2027-01-01T18:00:00.000Z"
+      "latestFetchedAt": "2027-01-02T18:12:30.000Z",
+      "latestDisplayedAt": "2027-01-02T18:12:30.000Z"
     },
     {
       "id": "ars-technica-ai",
@@ -268,9 +268,9 @@
       "language": "zh",
       "originLanguage": "en",
       "ok": true,
-      "liveOk": true,
-      "fallback": false,
-      "fallbackReason": "",
+      "liveOk": false,
+      "fallback": true,
+      "fallbackReason": "fetch failed",
       "itemCount": 10,
       "displayedCount": 10,
       "latestFetchedAt": "2027-01-02T15:11:00.000Z",
@@ -486,10 +486,26 @@
     }
   ],
   "failures": [
-    "reddit-artificial: HTTP 429",
+    "reddit-artificial: HTTP 404",
     "leiphone: HTTP 403"
   ],
   "items": [
+    {
+      "id": "techcrunch-ai-面向人工智能安全公司和隐私",
+      "title": "面向人工智能安全公司和隐私",
+      "url": "https://techcrunch.com/2027/01/02/a-bad-week-for-anthropic-and-privacy/",
+      "source": "科技创投媒体人工智能",
+      "sourceId": "techcrunch-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2027-01-02T18:12:30.000Z",
+      "summary": "来自科技创投媒体人工智能的人工智能相关动态，已转写为中文摘要。",
+      "topics": [
+        "监管安全"
+      ],
+      "heat": 99,
+      "image": ""
+    },
     {
       "id": "hacker-news-ai-向机械手编程在-2027",
       "title": ": 向机械手编程在 2027",
@@ -556,7 +572,7 @@
         "模型发布",
         "产品应用"
       ],
-      "heat": 99,
+      "heat": 98,
       "image": ""
     },
     {
@@ -590,7 +606,7 @@
       "topics": [
         "监管安全"
       ],
-      "heat": 85,
+      "heat": 84,
       "image": ""
     },
     {
@@ -607,7 +623,7 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 74,
+      "heat": 73,
       "image": ""
     },
     {
@@ -624,22 +640,6 @@
         "人工智能动态"
       ],
       "heat": 72,
-      "image": ""
-    },
-    {
-      "id": "techcrunch-ai-科技创投媒体人工智能发布人工智能相关动态",
-      "title": "科技创投媒体人工智能发布人工智能相关动态。",
-      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
-      "source": "科技创投媒体人工智能",
-      "sourceId": "techcrunch-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2027-01-01T18:00:00.000Z",
-      "summary": "来自科技创投媒体人工智能的人工智能相关动态，已转写为中文摘要。",
-      "topics": [
-        "人工智能动态"
-      ],
-      "heat": 71,
       "image": ""
     },
     {
@@ -844,6 +844,22 @@
       "image": ""
     },
     {
+      "id": "techcrunch-ai-科技创投媒体人工智能发布人工智能相关动态",
+      "title": "科技创投媒体人工智能发布人工智能相关动态。",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "source": "科技创投媒体人工智能",
+      "sourceId": "techcrunch-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2027-01-01T18:00:00.000Z",
+      "summary": "来自科技创投媒体人工智能的人工智能相关动态，已转写为中文摘要。",
+      "topics": [
+        "人工智能动态"
+      ],
+      "heat": 70,
+      "image": ""
+    },
+    {
       "id": "the-verge-ai-人工智能安全公司信息技术和数据向",
       "title": "人工智能安全公司信息技术和数据向",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
@@ -857,7 +873,7 @@
         "模型发布",
         "监管安全"
       ],
-      "heat": 82,
+      "heat": 81,
       "image": ""
     },
     {
@@ -906,23 +922,7 @@
       "topics": [
         "研究论文"
       ],
-      "heat": 62,
-      "image": ""
-    },
-    {
-      "id": "techcrunch-ai-人工智能即将推出借助",
-      "title": "人工智能即将推出借助",
-      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-      "source": "科技创投媒体人工智能",
-      "sourceId": "techcrunch-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-31T19:27:58.000Z",
-      "summary": "人工智能即将推出借助，新。",
-      "topics": [
-        "人工智能动态"
-      ],
-      "heat": 51,
+      "heat": 61,
       "image": ""
     },
     {
@@ -1059,7 +1059,7 @@
         "投融资",
         "机器人"
       ],
-      "heat": 79,
+      "heat": 78,
       "image": ""
     },
     {
@@ -1075,7 +1075,23 @@
       "topics": [
         "开源生态"
       ],
-      "heat": 62,
+      "heat": 61,
+      "image": ""
+    },
+    {
+      "id": "techcrunch-ai-人工智能即将推出借助",
+      "title": "人工智能即将推出借助",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "科技创投媒体人工智能",
+      "sourceId": "techcrunch-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-31T19:27:58.000Z",
+      "summary": "人工智能即将推出借助，新。",
+      "topics": [
+        "人工智能动态"
+      ],
+      "heat": 51,
       "image": ""
     },
     {
@@ -1093,23 +1109,6 @@
         "研究论文"
       ],
       "heat": 55,
-      "image": ""
-    },
-    {
-      "id": "techcrunch-ai-人工智能-和创业公司没有信息技术",
-      "title": "人工智能 : 和创业公司没有信息技术",
-      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-      "source": "科技创投媒体人工智能",
-      "sourceId": "techcrunch-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-31T18:30:00.000Z",
-      "summary": "来自苹果人工智能向开放人工智能公司应用推出，这里在人工智能。",
-      "topics": [
-        "产品应用",
-        "投融资"
-      ],
-      "heat": 64,
       "image": ""
     },
     {
@@ -1264,6 +1263,23 @@
       "image": ""
     },
     {
+      "id": "techcrunch-ai-人工智能-和创业公司没有信息技术",
+      "title": "人工智能 : 和创业公司没有信息技术",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source": "科技创投媒体人工智能",
+      "sourceId": "techcrunch-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-31T18:30:00.000Z",
+      "summary": "来自苹果人工智能向开放人工智能公司应用推出，这里在人工智能。",
+      "topics": [
+        "产品应用",
+        "投融资"
+      ],
+      "heat": 63,
+      "image": ""
+    },
+    {
       "id": "oschina-人工智能智能体上下文越聊越长-我给智能体腾出了-4-万词元",
       "title": "人工智能智能体上下文越聊越长？我给智能体腾出了 4 万词元",
       "url": "https://my.oschina.net/u/5783135/blog/19844775",
@@ -1279,22 +1295,6 @@
         "端侧智能"
       ],
       "heat": 64,
-      "image": ""
-    },
-    {
-      "id": "techcrunch-ai-向人工智能在谷歌向",
-      "title": "向人工智能在谷歌向",
-      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-      "source": "科技创投媒体人工智能",
-      "sourceId": "techcrunch-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-30T15:27:00.000Z",
-      "summary": "这里向向借助双子座模型向。",
-      "topics": [
-        "模型发布"
-      ],
-      "heat": 58,
       "image": ""
     },
     {
@@ -1453,6 +1453,22 @@
       "image": ""
     },
     {
+      "id": "techcrunch-ai-向人工智能在谷歌向",
+      "title": "向人工智能在谷歌向",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "source": "科技创投媒体人工智能",
+      "sourceId": "techcrunch-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-30T15:27:00.000Z",
+      "summary": "这里向向借助双子座模型向。",
+      "topics": [
+        "模型发布"
+      ],
+      "heat": 58,
+      "image": ""
+    },
+    {
       "id": "towards-data-science-数据科学实战社区发布人工智能相关动态",
       "title": "数据科学实战社区发布人工智能相关动态。",
       "url": "https://towardsdatascience.com/affine-transformations-and-homography-explained/",
@@ -1486,22 +1502,6 @@
       "image": ""
     },
     {
-      "id": "techcrunch-ai-元宇宙平台公司关于人工智能-在-人工智能",
-      "title": "元宇宙平台公司关于人工智能，在，人工智能",
-      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "source": "科技创投媒体人工智能",
-      "sourceId": "techcrunch-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-30T00:02:26.000Z",
-      "summary": "来自科技创投媒体人工智能的人工智能相关动态，已转写为中文摘要。",
-      "topics": [
-        "人工智能动态"
-      ],
-      "heat": 50,
-      "image": ""
-    },
-    {
       "id": "ithome-用电脑-烤鸡-极客玩家改造-5050-空气炸锅-主机-边玩游戏边给炸鸡保温",
       "title": "用电脑“烤鸡”：极客玩家改造 5050“空气炸锅”主机，边玩游戏边给炸鸡保温",
       "url": "https://www.ithome.com/1/050/995.htm",
@@ -1514,7 +1514,7 @@
       "topics": [
         "算力芯片"
       ],
-      "heat": 91,
+      "heat": 90,
       "image": ""
     },
     {
@@ -1549,7 +1549,7 @@
         "产品应用",
         "多模态"
       ],
-      "heat": 81,
+      "heat": 80,
       "image": ""
     },
     {
@@ -1605,6 +1605,22 @@
       "image": ""
     },
     {
+      "id": "techcrunch-ai-元宇宙平台公司关于人工智能-在-人工智能",
+      "title": "元宇宙平台公司关于人工智能，在，人工智能",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "科技创投媒体人工智能",
+      "sourceId": "techcrunch-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-30T00:02:26.000Z",
+      "summary": "来自科技创投媒体人工智能的人工智能相关动态，已转写为中文摘要。",
+      "topics": [
+        "人工智能动态"
+      ],
+      "heat": 50,
+      "image": ""
+    },
+    {
       "id": "the-verge-ai-元宇宙平台公司人工智能呼吁和-人工智能",
       "title": "元宇宙平台公司人工智能呼吁和，人工智能",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
@@ -1619,22 +1635,6 @@
         "投融资"
       ],
       "heat": 55,
-      "image": ""
-    },
-    {
-      "id": "techcrunch-ai-首席执行官人形机器人成为",
-      "title": "首席执行官人形机器人成为",
-      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "source": "科技创投媒体人工智能",
-      "sourceId": "techcrunch-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-29T20:15:00.000Z",
-      "summary": "和首席执行官科技创投媒体公司人形机器人机器人企业向生成企业向。",
-      "topics": [
-        "机器人"
-      ],
-      "heat": 50,
       "image": ""
     },
     {
@@ -1701,12 +1701,12 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 63,
+      "heat": 62,
       "image": ""
     },
     {
-      "id": "thirty-six-kr-求购垣信老股份额-求购-海微电子老股份额-资情留言板第187期",
-      "title": "求购垣信老股份额；求购��海微电子老股份额｜资情留言板第187期",
+      "id": "thirty-six-kr-求购垣信老股份额-求购上海微电子老股份额-资情留言板第187期",
+      "title": "求购垣信老股份额；求购上海微电子老股份额｜资情留言板第187期",
       "url": "https://36kr.com/p/4069176073343879?f=rss",
       "source": "三十六氪",
       "sourceId": "thirty-six-kr",
@@ -1757,6 +1757,22 @@
       "image": ""
     },
     {
+      "id": "techcrunch-ai-首席执行官人形机器人成为",
+      "title": "首席执行官人形机器人成为",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "source": "科技创投媒体人工智能",
+      "sourceId": "techcrunch-ai",
+      "sourceType": "media",
+      "language": "zh",
+      "publishedAt": "2026-12-29T20:15:00.000Z",
+      "summary": "和首席执行官科技创投媒体公司人形机器人机器人企业向生成企业向。",
+      "topics": [
+        "机器人"
+      ],
+      "heat": 50,
+      "image": ""
+    },
+    {
       "id": "towards-data-science-质量人工智能借助大语言模型",
       "title": "质量人工智能借助大语言模型",
       "url": "https://towardsdatascience.com/estimating-the-true-quality-of-your-ai-application-with-an-imperfect-llm-judge/",
@@ -1770,24 +1786,6 @@
         "产品应用"
       ],
       "heat": 48,
-      "image": ""
-    },
-    {
-      "id": "techcrunch-ai-英伟达创业公司-2023-来自人工智能实验室向机器人",
-      "title": "英伟达创业公司 2023，来自人工智能实验室向机器人",
-      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "source": "科技创投媒体人工智能",
-      "sourceId": "techcrunch-ai",
-      "sourceType": "media",
-      "language": "zh",
-      "publishedAt": "2026-12-29T16:05:00.000Z",
-      "summary": "英伟达使用向在 100 人工智能创业公司。这里投资。",
-      "topics": [
-        "算力芯片",
-        "投融资",
-        "机器人"
-      ],
-      "heat": 68,
       "image": ""
     },
     {
@@ -1820,7 +1818,7 @@
         "产品应用",
         "算力芯片"
       ],
-      "heat": 95,
+      "heat": 94,
       "image": ""
     },
     {
@@ -1911,19 +1909,21 @@
       "image": ""
     },
     {
-      "id": "techcrunch-ai-人工智能向使用-和向构建-在-2027",
-      "title": "人工智能向使用，和向构建，在 2027",
-      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "id": "techcrunch-ai-英伟达创业公司-2023-来自人工智能实验室向机器人",
+      "title": "英伟达创业公司 2023，来自人工智能实验室向机器人",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-29T15:45:00.000Z",
-      "summary": "人工智能和智能，基础设施，和在实验室驱动在 2027，人工智能公司和。",
+      "publishedAt": "2026-12-29T16:05:00.000Z",
+      "summary": "英伟达使用向在 100 人工智能创业公司。这里投资。",
       "topics": [
-        "投融资"
+        "算力芯片",
+        "投融资",
+        "机器人"
       ],
-      "heat": 50,
+      "heat": 68,
       "image": ""
     },
     {
@@ -1957,7 +1957,7 @@
         "模型发布",
         "产品应用"
       ],
-      "heat": 95,
+      "heat": 94,
       "image": ""
     },
     {
@@ -2049,17 +2049,17 @@
       "image": ""
     },
     {
-      "id": "techcrunch-ai-人工智能向在-2027-安全向",
-      "title": "人工智能向在 2027 安全向",
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "id": "techcrunch-ai-人工智能向使用-和向构建-在-2027",
+      "title": "人工智能向使用，和向构建，在 2027",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
       "source": "科技创投媒体人工智能",
       "sourceId": "techcrunch-ai",
       "sourceType": "media",
       "language": "zh",
-      "publishedAt": "2026-12-28T22:30:28.000Z",
-      "summary": "人工智能，信息技术和，需求面向向。",
+      "publishedAt": "2026-12-29T15:45:00.000Z",
+      "summary": "人工智能和智能，基础设施，和在实验室驱动在 2027，人工智能公司和。",
       "topics": [
-        "监管安全"
+        "投融资"
       ],
       "heat": 50,
       "image": ""
@@ -2095,7 +2095,7 @@
         "算力芯片",
         "端侧智能"
       ],
-      "heat": 86,
+      "heat": 85,
       "image": ""
     },
     {
@@ -2280,7 +2280,7 @@
         "模型发布",
         "监管安全"
       ],
-      "heat": 93,
+      "heat": 92,
       "image": ""
     },
     {
@@ -2330,7 +2330,7 @@
         "多模态",
         "端侧智能"
       ],
-      "heat": 85,
+      "heat": 84,
       "image": ""
     },
     {
@@ -2414,7 +2414,7 @@
       "topics": [
         "人工智能动态"
       ],
-      "heat": 79,
+      "heat": 78,
       "image": ""
     },
     {
@@ -2449,7 +2449,7 @@
         "研究论文",
         "机器人"
       ],
-      "heat": 84,
+      "heat": 83,
       "image": ""
     },
     {
@@ -2484,7 +2484,7 @@
         "算力芯片",
         "投融资"
       ],
-      "heat": 97,
+      "heat": 96,
       "image": ""
     },
     {
@@ -2585,7 +2585,7 @@
         "研究论文",
         "开源生态"
       ],
-      "heat": 96,
+      "heat": 95,
       "image": ""
     },
     {
@@ -2602,7 +2602,7 @@
         "产品应用",
         "监管安全"
       ],
-      "heat": 83,
+      "heat": 82,
       "image": ""
     },
     {
